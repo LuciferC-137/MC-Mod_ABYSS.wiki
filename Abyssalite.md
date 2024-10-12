@@ -16,4 +16,7 @@ Abyssalite can be found anywhere on the abyss below the level 56 and until level
 
 ## Usage
 
-Abyssalite is only a decorative block.
+Decorative block.
+
+| Can be used to craft other abyssalite variants: |<img width="299" alt="abyssalite_stone_cutting" src="https://github.com/user-attachments/assets/0180fa14-c82a-42e3-8e82-1cc682c4b074">|
+|-|-|

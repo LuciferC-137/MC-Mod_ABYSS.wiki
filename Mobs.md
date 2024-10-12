@@ -1,0 +1,21 @@
+# Animals
+
+[Deep Lurker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Lurker)
+
+[Pale Wanderer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-Wanderer)
+
+# Neutral Mob
+
+[Temper](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Temper)
+
+# Monster
+
+[Parasyte](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Parasyte)
+
+# Boss
+
+[Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation)
+
+# Other
+
+[Protector](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector)

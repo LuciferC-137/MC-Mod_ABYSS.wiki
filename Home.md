@@ -6,5 +6,7 @@ Welcome on the wiki of the ABYSS Minecraft mod !
 
 [Mobs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mobs)
 
+[Structures](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Structures)
+
 
 _This mod is under development. Those pages are currently updated._

@@ -7,6 +7,8 @@
 
 Deep Forest are dark glowing forest. Distorted Dark Tree spawns there, and they are covered with sculk.
 
+Structures such as cristal ruins, explorer house and surface ancient city can generate in this biome.
+
 # Spawns
 
 Deep Lurkers can spawn in the deep forest. Allays can also be found rarely.

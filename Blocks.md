@@ -6,6 +6,16 @@
 
 [Abyssalite Bricks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Bricks)
 
+[Abyssalite Bricks Slabs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Bricks-Slab)
+
+[Abyssalite Bricks Stairs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Bricks-Stairs)
+
+[Abyssalite Bricks Wall](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Bricks-Wall)
+
+[Chiseled Abyssalite](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Chiseled-Abyssalite)
+
+[Cracked Abyssalite Bricks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks)
+
 ## Abyssalite ores
 
 [Abyssalite Coal Ore](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Coal-Ore)

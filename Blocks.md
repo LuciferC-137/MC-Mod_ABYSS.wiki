@@ -34,6 +34,8 @@
 
 [Darkgrass](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dark-Grass)
 
+[Tall Darkgrass](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Tall-Darkgrass)
+
 [Deepflower](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepflower)
 
 [Darktree Sapling](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Sapling)

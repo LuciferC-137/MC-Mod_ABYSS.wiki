@@ -1,3 +1,9 @@
+# Dirt
+
+[Darkdirt](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkdirt)
+
+[Darkgrass Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkgrass-Block)
+
 # Abyssalite blocks
 
 ## Abyssalite stone variants

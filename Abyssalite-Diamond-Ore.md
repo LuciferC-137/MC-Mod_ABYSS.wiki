@@ -1,6 +1,6 @@
 # Abyssalite Diamond Ore
 
-| This block is the diamond ore found in the depths of the abyss. | ![abyssalite_diamond_ore](https://github.com/user-attachments/assets/5c7abbda-a474-4361-a8f2-c3ec197f6509)|
+| This block is the diamond ore found in the depths of the abyss. | <img width="290" alt="bricks_stone_cutting" src="https://github.com/user-attachments/assets/5c7abbda-a474-4361-a8f2-c3ec197f6509">|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe

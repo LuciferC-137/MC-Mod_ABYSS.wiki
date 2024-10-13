@@ -74,6 +74,8 @@
 
 [White Torchflower](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Torchflower)
 
+[Whitetree Sapling](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Sapling)
+
 ## Wood
 
 [Whitetree Log](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Log)

@@ -151,3 +151,11 @@
 [Radiance Cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Cristal)
 
 [Deepcristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepcristal)
+
+# Miscellaneous
+
+[Deepblock](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepblock)
+
+[Dysfunctionning Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dysfunctionning-Catalyst)
+
+[Liquid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Liquid-Corruption)

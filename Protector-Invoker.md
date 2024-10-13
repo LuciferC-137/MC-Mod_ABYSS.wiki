@@ -1,0 +1,32 @@
+# Protector Invoker
+
+| The Protector Invoker is a special block that is used to summon a Protector. | ![protector_invoker](https://github.com/user-attachments/assets/ffc6a88a-f2a3-40ec-a686-7411f30dd23f)|
+| - | - |
+| | Stackable: Yes (64)
+| | Tool: Pickaxe
+| | Hardness: 5
+| | Blast Resistance: 15
+| | Luminous: Yes (10)
+| | Transparent: Yes
+| | Flammable: No
+
+## Obtaining
+
+This block is always dropped when broken.
+
+| Crafts | |
+| - | - |
+| Crafted from something in the future | _No craft yet_ |
+
+| Item model | <img width="100" alt="protector invoker" src="https://github.com/user-attachments/assets/922534f2-0126-4ec7-8fc3-0e4d082f686d">|
+| - | - |
+
+## Usage
+
+Using a protector heart on this block will place the heart inside it. Once a heart is inside, the Invoker emits lights rays and render the heart and the health of the protector summoned. If the health of the Protector decreases to 0, the protector heart item is replaced with a dying protector heart and the invoker does not emit light anymore.
+
+## Protector Next to its Invoker
+
+<img width="640" alt="protector_and_invoker" src="https://github.com/user-attachments/assets/f1ce103b-6112-4e18-95fe-6a7364c3b218">
+
+

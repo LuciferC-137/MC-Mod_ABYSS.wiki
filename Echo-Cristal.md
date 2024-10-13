@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-This block is generated naturally in the Cristal Cave. Silk Touch must be used to pick up this block, otherwise it will drop between 2 and 4 echo shards (+1 per level of Fortune).
+This block is generated naturally in the Cristal Cave. Silk Touch must be used to pick up this block, otherwise it will drop between 1 and 2 echo shards (+1 per level of Fortune).
 
 | Crafts | |
 | - | - |

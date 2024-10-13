@@ -121,3 +121,23 @@
 [Malachite Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Malachite-Block)
 
 [Ruby Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ruby-Block)
+
+## Crystal buds
+
+### Neutral Crystals
+
+[Echo Cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Echo-Cristal)
+
+[Pale Cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-Cristal)
+
+[Citrine](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Citrine)
+
+[Malachite](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Malachite)
+
+[Ruby](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ruby)
+
+### Power Crystals
+
+[Radiance Cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Cristal)
+
+[Deepcristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepcristal)

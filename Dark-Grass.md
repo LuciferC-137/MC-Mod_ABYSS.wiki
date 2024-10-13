@@ -14,6 +14,9 @@
 
 This block can be found in deep forest and obtained using shears.
 
+| Item model |<img width="100" alt="dark grass" src="https://github.com/user-attachments/assets/e0b6e5d9-5dc7-48eb-88c5-1104987f0f19">|
+| - | - |
+
 ## Usage
 
 Decorative block.

@@ -1,6 +1,6 @@
 # Abyssalite Bricks Slab
 
-| This block is a decorative block crafted from the abyssalite bricks. |![abyssalite_slab](https://github.com/user-attachments/assets/f249d980-0172-4eba-9db2-361b436c0e98)|
+| This block is a decorative block crafted from the abyssalite bricks. |<img width="290" alt="bricks_stone_cutting" src="https://github.com/user-attachments/assets/f249d980-0172-4eba-9db2-361b436c0e98">|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe

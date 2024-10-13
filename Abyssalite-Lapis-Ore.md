@@ -1,0 +1,19 @@
+# Abyssalite Lapis Ore
+
+| This block is the lapis-lazuli ore found in the depths of the abyss. |![abyssalite_lapis_ore](https://github.com/user-attachments/assets/fb53bece-9cb3-4703-94f0-4950655ead4c)|
+| - | - |
+| | Stackable: Yes (64)
+| | Tool: Pickaxe
+| | Hardness: 5
+| | Blast Resistance: 8
+| | Luminous: No
+| | Transparent: No
+| | Flammable: No
+
+## Obtaining
+
+This block can be found in the abyss under the level 64 where the abyssalite begins to generate. Lapis-lazuli can be found even higher in the abyss than in the overworld. This block requires silk touch to obtain, otherwise it will drop between 4 and 9 lapis-lazuli, increasing with Fortune.
+
+## Usage
+
+This block is used as a source for Lapis-Lazuli in the abyss.

@@ -16,6 +16,9 @@
 | - | - |
 | name | craft |
 
+| Item model | image |
+| - | - |
+
 ## Usage
 
 | Crafts | |

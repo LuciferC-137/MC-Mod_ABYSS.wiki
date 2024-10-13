@@ -152,10 +152,24 @@
 
 [Deepcristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepcristal)
 
-# Miscellaneous
+# Other
+
+## Functional Blocks
+
+[Protector Invoker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Invoker)
+
+[Radiance Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Catalyst)
+
+## Miscellaneous
 
 [Deepblock](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepblock)
+
+[Solid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Solid-Corruption)
+
+## Not obtainable
 
 [Dysfunctionning Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dysfunctionning-Catalyst)
 
 [Liquid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Liquid-Corruption)
+
+[Abyss Portal Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Portal-Block)

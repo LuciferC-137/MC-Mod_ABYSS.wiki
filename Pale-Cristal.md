@@ -6,7 +6,7 @@
 | | Tool: Pickaxe
 | | Hardness: 3
 | | Blast Resistance: 6
-| | Luminous: Yes (3)
+| | Luminous: Yes (8)
 | | Transparent: No
 | | Flammable: No
 

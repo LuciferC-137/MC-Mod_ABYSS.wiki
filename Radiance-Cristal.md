@@ -4,8 +4,8 @@
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
-| | Hardness: 3
-| | Blast Resistance: 6
+| | Hardness: 20
+| | Blast Resistance: 700
 | | Luminous: Yes (11)
 | | Transparent: No
 | | Flammable: No

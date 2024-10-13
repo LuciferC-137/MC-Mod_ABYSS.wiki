@@ -12,5 +12,12 @@
 
 ## Obtaining
 
+| Crafts | |
+| - | - |
+| name | craft |
 
 ## Usage
+
+| Crafts | |
+| - | - |
+| name | craft |

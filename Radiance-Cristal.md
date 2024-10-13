@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-This block is generated in Cristal Ruins and Tree Sanctuaries. Silk Touch must be used to pick up this block, otherwise it will drop between 1 and 2 radiance fragments (+1 per level of Fortune).
+This block is generated in Cristal Ruins and Tree Sanctuaries. Silk Touch must be used to pick up this block, otherwise it will drop between 1 and 2 radiance fragments (+1 per level of Fortune). In any case, a diamond pickaxe is required.
 
 | Crafts | |
 | - | - |

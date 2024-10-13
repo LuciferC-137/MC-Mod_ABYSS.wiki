@@ -28,6 +28,8 @@
 
 Cannot be obtained. However, a block of Solid Corruption will randomly turned into Liquid Corruption if its not in contact with another fluid (Water or Lava).
 
+Cannot be harvested in a bucket or any fluid holder.
+
 When exposed to Water or Lava, Liquid Corruption instantly turns into Solid Corruption.
 
 ## Usage

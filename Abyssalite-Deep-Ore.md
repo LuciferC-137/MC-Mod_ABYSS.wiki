@@ -1,6 +1,6 @@
 # Abyssalite Deep Ore
 
-| This block is the ore of deep cristal, found at the bottom of the abyss.|![abyssalite_deep_ore](https://github.com/user-attachments/assets/f002f01e-2049-4fdc-80e6-9a5c9d87be9c)|
+| This block is the ore of deep cristal, found at the bottom of the abyss.|<img width="290" alt="bricks_stone_cutting" src="https://github.com/user-attachments/assets/f002f01e-2049-4fdc-80e6-9a5c9d87be9c">|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe

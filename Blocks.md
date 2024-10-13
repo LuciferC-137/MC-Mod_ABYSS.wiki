@@ -52,10 +52,12 @@
 
 [Darktree Door](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Door)
 
+[Darktree Trapdoor](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Trapdoor)
+
 [Darktree Fence](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Fence)
 
 [Darktree Fence Gate](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Fence-Gate)
 
 [Darktree Button](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Button)
 
-[Darktree Trapdoor](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Trapdoor)
+[Darktree Pressure Plate](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Pressure-Plate)

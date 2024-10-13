@@ -14,6 +14,9 @@
 
 This block can be found in deep forest and obtained using shears.
 
+| Item model | <img width="100" alt="blue bush" src="https://github.com/user-attachments/assets/5b06058b-254e-4455-8ebf-e66573f35c66">|
+| - | - |
+
 ## Usage
 
 Decorative block.

@@ -2,7 +2,7 @@
 
 | short | image |
 | - | - |
-| | Stackable:
+| | Stackable: Yes (64)
 | | Tool: 
 | | Hardness: 
 | | Blast Resistance: 

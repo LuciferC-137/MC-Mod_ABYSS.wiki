@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-Obtained be using shears of a silf touch tool. Otherwise, it will drop:
+Obtained be using shears of a silk touch tool. Otherwise, it will drop:
 
 | Drop | Fortune I | Fortune II | Fortune III | Fortune IV |
 | - | - | - | - | - |

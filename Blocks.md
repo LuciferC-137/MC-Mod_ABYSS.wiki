@@ -46,6 +46,10 @@
 
 [Darktree Wood](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Wood)
 
+[Stripped Darktree Log](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Stripped-Darktree-Log)
+
+[Stripped Darktree Wood](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Stripped-Darktree-Wood)
+
 [Darktree Planks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Planks)
 
 [Darktree Slabs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Slab)

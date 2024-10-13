@@ -1,0 +1,26 @@
+# Pale Cristal
+
+| Pale Cristal is a crystal found in the Cristal Caves. | ![pale_cristal](https://github.com/user-attachments/assets/d3fdd555-9aa3-46ba-9ccc-4bf137d6376f)|
+| - | - |
+| | Stackable: Yes (64)
+| | Tool: Pickaxe
+| | Hardness: 3
+| | Blast Resistance: 6
+| | Luminous: Yes (3)
+| | Transparent: No
+| | Flammable: No
+
+## Obtaining
+
+This block is generated naturally in the Cristal Cave. Silk Touch must be used to pick up this block, otherwise it will drop between 2 and 4 pale shards (+1 per level of Fortune).
+
+| Crafts | |
+| - | - |
+| Crafted from pale shards |<img width="238" alt="pale_cristal" src="https://github.com/user-attachments/assets/7cb67345-6851-4482-8d04-0a37bd33cf92"> |
+
+| Item Model |<img width="100" alt="pale cristal" src="https://github.com/user-attachments/assets/199e1b31-5412-49ec-b327-cedfa0788913"> |
+| - | - |
+
+## Usage
+
+Decorative Block.

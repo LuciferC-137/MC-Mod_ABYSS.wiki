@@ -16,15 +16,15 @@ Obtained be using shears of a silk touch tool. Otherwise, it will drop:
 
 | Drop | Fortune I | Fortune II | Fortune III | Fortune IV |
 | - | - | - | - | - |
-| darktree sapling | 5% | 6.25% | 8.33% | 10% |
-| deepfruit | 2% | 2.2% | 2.5% | 3.3% | 10% |
+| [darktree sapling](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Sapling) | 5% | 6.25% | 8.33% | 10% |
+| [deepfruit](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepfruit)| 2% | 2.2% | 2.5% | 3.3% | 10% |
 
 
 
 ## Usage
 
-Mainly decorative. Can be used to craft the wind whisperer.
+Mainly decorative. Can be used to craft the [wind whisperer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Wind-Whisperer).
 
 | Craft | |
 | - | - |
-| Wind Whisperer | <img width="238" alt="wind_whisperer" src="https://github.com/user-attachments/assets/2bf013aa-d3cc-46fc-a484-76f43b2151d9"> |
+| [Wind Whisperer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Wind-Whisperer) | <img width="238" alt="wind_whisperer" src="https://github.com/user-attachments/assets/2bf013aa-d3cc-46fc-a484-76f43b2151d9"> |

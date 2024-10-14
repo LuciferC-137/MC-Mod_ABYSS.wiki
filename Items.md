@@ -44,7 +44,7 @@
 |[Citrine fragment](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Citrine-fragment)|<img width="50" alt="citrine fragment" src="https://github.com/user-attachments/assets/1b14095d-5a42-48ef-aee9-49fb5490c49f">|
 |[Malachite fragment](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Malachite-fragment)|<img width="50" alt="malachite fragment" src="https://github.com/user-attachments/assets/24d1d33d-d88e-44b4-80a2-090f3e46e6cf">|
 |[Ruby fragment](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ruby-fragment)|<img width="50" alt="ruby fragment" src="https://github.com/user-attachments/assets/5f2ef32c-def3-4553-ad1f-d3c8884aff4b">|
-|[Pale fragment](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-fragment)|<img width="50" alt="pale fragment" src="https://github.com/user-attachments/assets/0412af1e-c1d7-4c9f-979a-ca7718be0f58">|
+|[Pale shard](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-shard)|<img width="50" alt="pale fragment" src="https://github.com/user-attachments/assets/0412af1e-c1d7-4c9f-979a-ca7718be0f58">|
 
 # Materials
 

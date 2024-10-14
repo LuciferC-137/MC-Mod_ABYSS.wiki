@@ -2,7 +2,7 @@
 
 This page spoils the story of the abyss as every quote from the Wind is written here.
 
-___Please do not read if you intend to play to the mod___
+___Please consider not reading if you intend to play to the mod___
 
 # The Whispers of the Wind
 

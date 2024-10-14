@@ -1,0 +1,17 @@
+# Radiant Staff
+
+| This staff is used to open the portals from the ancient city. | ![radiant_staff_3D](https://github.com/user-attachments/assets/6c985ef2-f47a-41da-a98b-abe270c7afee)|
+| - | - |
+
+| Item Model |<img width="100" alt="radiant staff" src="https://github.com/user-attachments/assets/9ddb893d-d0d9-4000-8d3c-ebb164341d4c"> |
+| - | - |
+
+## Obtaining
+
+This item is not obtainable yet.
+
+## Usage
+
+When used on a portal frame made of reinforced deepslate, all the inside of the frame will be replaced with Abyss Portal Blocks. When an entity touches this block, it is teleport in front of the portal of an ancient city in the other dimension.
+
+Each use of this staff uses 1 of its 20 of durability.

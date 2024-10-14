@@ -14,5 +14,7 @@ Those pages describe the dimension "Abyss" added through this mod and all the ne
 
 [Blocks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Blocks)
 
+[Items](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Items)
+
 
 _This mod is under development. Those pages are currently updated._

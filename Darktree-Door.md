@@ -10,6 +10,9 @@
 | | Transparent: Yes
 | | Flammable: Yes
 
+| Item model | <img width="100" alt="darktree door" src="https://github.com/user-attachments/assets/d9262af2-9459-4b58-be25-67fdedbd3dea"> |
+| - | - |
+
 ## Obtaining
 
 | Crafts | |

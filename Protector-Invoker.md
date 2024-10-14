@@ -1,6 +1,6 @@
 # Protector Invoker
 
-| The Protector Invoker is a special block that is used to summon a Protector. | ![protector_invoker](https://github.com/user-attachments/assets/ffc6a88a-f2a3-40ec-a686-7411f30dd23f)|
+| The Protector Invoker is a special block that is used to summon a [Protector](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector). | ![protector_invoker](https://github.com/user-attachments/assets/ffc6a88a-f2a3-40ec-a686-7411f30dd23f)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -23,7 +23,7 @@ This block is always dropped when broken.
 
 ## Usage
 
-Using a protector heart on this block will place the heart inside it. Once a heart is inside, the Invoker emits lights rays and render the heart and the health of the protector summoned. If the health of the Protector decreases to 0, the protector heart item is replaced with a dying protector heart and the invoker does not emit light anymore.
+Using a [protector heart](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Heart) on this block will place the heart inside it. Once a heart is inside, the Invoker emits lights rays and render the heart and the health of the protector summoned. If the health of the [Protector](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector) decreases to 0, the [protector heart](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Heart) item is replaced with a [dying protector heart](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dying-Protector-Heart) and the invoker does not emit light anymore.
 
 ## Protector Next to its Invoker
 

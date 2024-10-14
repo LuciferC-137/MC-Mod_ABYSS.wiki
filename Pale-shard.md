@@ -1,11 +1,11 @@
-# Pale fragment
+# Pale shard
 
-| Pale fragment is dropped when mining Pale Cristal.| <img width="100" alt="pale fragment" src="https://github.com/user-attachments/assets/f96d504c-0e35-4c34-ba66-ee690204f081"> |
+| Pale shard is dropped when mining Pale Cristal.| <img width="100" alt="pale fragment" src="https://github.com/user-attachments/assets/f96d504c-0e35-4c34-ba66-ee690204f081"> |
 | - | - |
 
 ## Obtaining
 
-Mining Pale Cristal drops between 1 and 2 pale fragments (+1 per level of Fortune).
+Mining Pale Cristal drops between 1 and 2 pale shard (+1 per level of Fortune).
 
 | Crafts | |
 | - | - |

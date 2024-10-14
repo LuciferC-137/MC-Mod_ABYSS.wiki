@@ -5,7 +5,7 @@
 
 ## Obtaining
 
-Mining Pale Cristal drops between 1 and 2 pale shard (+1 per level of Fortune).
+Mining Pale Cristal drops between 1 and 2 pale shards (+1 per level of Fortune).
 
 | Crafts | |
 | - | - |

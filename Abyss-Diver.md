@@ -26,3 +26,5 @@ This item can be used on some sculk-related blocks to teleport in or out of the 
 | Deep Cristal |
 | Deepblock |
 | Solid Corruption |
+
+Each use of this staff uses 1 of its 20 of durability.

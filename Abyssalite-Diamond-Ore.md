@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-This block can be found in the abyss under the level 64 where the [abyssalite](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite) begins to generate. Diamond Ore is more frequent in the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension)than in the overworld. This block requires silk touch to obtain, otherwise it will drop one diamond, (between 1-2 with Fortune I, between 1-3 with Fortune II, etc).
+This block can be found in the abyss under the level 64 where the [abyssalite](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite) begins to generate. Diamond Ore is more frequent in the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension) than in the overworld. This block requires silk touch to obtain, otherwise it will drop one diamond, (between 1-2 with Fortune I, between 1-3 with Fortune II, etc).
 
 ## Usage
 

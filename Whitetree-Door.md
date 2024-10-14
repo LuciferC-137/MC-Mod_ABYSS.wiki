@@ -10,6 +10,9 @@
 | | Transparent: No
 | | Flammable: Yes
 
+| Item model | <img width="100" alt="whitetree door" src="https://github.com/user-attachments/assets/144e453c-8b98-4f3d-81d7-86cf3efcb711"> |
+| - | - |
+
 ## Obtaining
 
 | Crafts | |

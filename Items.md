@@ -61,25 +61,6 @@
 | - | - |
 |[Darkstick](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkstick)|<img width="50" alt="dark stick" src="https://github.com/user-attachments/assets/fc79f9ef-d864-47cf-9142-a2062900d4a6">|
 
-
-# Boats
-
-## Darktree
-
-| | |
-| - | - |
-|[Darktree Boat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-boat)|<img width="50" alt="darktree boat" src="https://github.com/user-attachments/assets/202266e2-6e44-44a6-ae5c-98f7968248e6">|
-|[Darktree Chestboat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Chestboat)|<img width="50" alt="darktree chestboat" src="https://github.com/user-attachments/assets/f624e8c4-4425-4597-a77c-23dac797af62">|
-
-
-## Whitetree
-
-| | |
-| - | - |
-|[Whitetree Boat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Boat)|<img width="50" alt="whitetree boat" src="https://github.com/user-attachments/assets/46e523dd-3338-4e08-b443-9f385fc53772">|
-|[Whitetree Chestboat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Chestboat)|<img width="50" alt="whitetree chestboat" src="https://github.com/user-attachments/assets/3679ab32-ccc2-4697-a246-332d01453960">|
-
-
 # Essences & Related
 
 ## Essences
@@ -107,17 +88,29 @@
 |[Pure Vessel](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pure-Vessel)|<img width="50" alt="pure vessel" src="https://github.com/user-attachments/assets/0ed72862-9c30-41a1-a103-6d88558ad830">|
 
 
-## Core
+## Other
 
 | | |
 | - | - |
 |[Radiant Core](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiant-Core)|<img width="50" alt="radiant core" src="https://github.com/user-attachments/assets/a6b872b8-2781-4ca4-ab86-c79379ded613">|
+|[Wind Whisperer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Wind-Whisperer)|<img width="50" alt="wind whisperer" src="https://github.com/user-attachments/assets/d63e816a-deb6-4b09-85e8-3e920755aefb">|
 
+# Boats
 
-# Others
+## Darktree
 
 | | |
 | - | - |
-|[Wind Whisperer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Wind-Whisperer)|<img width="50" alt="wind whisperer" src="https://github.com/user-attachments/assets/d63e816a-deb6-4b09-85e8-3e920755aefb">|
+|[Darktree Boat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-boat)|<img width="50" alt="darktree boat" src="https://github.com/user-attachments/assets/202266e2-6e44-44a6-ae5c-98f7968248e6">|
+|[Darktree Chestboat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Chestboat)|<img width="50" alt="darktree chestboat" src="https://github.com/user-attachments/assets/f624e8c4-4425-4597-a77c-23dac797af62">|
+
+
+## Whitetree
+
+| | |
+| - | - |
+|[Whitetree Boat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Boat)|<img width="50" alt="whitetree boat" src="https://github.com/user-attachments/assets/46e523dd-3338-4e08-b443-9f385fc53772">|
+|[Whitetree Chestboat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Chestboat)|<img width="50" alt="whitetree chestboat" src="https://github.com/user-attachments/assets/3679ab32-ccc2-4697-a246-332d01453960">|
+
 
 

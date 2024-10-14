@@ -1,6 +1,6 @@
 # Echo Block
 
-| Echo Block is a crystal block found in the Cristal Caves. |![echo_block](https://github.com/user-attachments/assets/24f2c659-ed18-4b35-9ffc-a7db7ebe0d5f) |
+| Echo Block is a crystal block found in the [Cristal Caves](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cristal-Cave). |![echo_block](https://github.com/user-attachments/assets/24f2c659-ed18-4b35-9ffc-a7db7ebe0d5f) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-This block is generated naturally in the Cristal Cave.
+This block is generated naturally in the [Cristal Caves](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cristal-Cave).
 
 | Crafts | |
 | - | - |

@@ -1,6 +1,6 @@
 # Darktree boat
 
-| This item is used as any wooden boat and is crafted from darktree planks. | <img width="290" alt="darktree boat" src="https://github.com/user-attachments/assets/516a31fb-d3dc-49d0-a07c-4c9b8fd7784a">|
+| This item is used as any wooden boat and is crafted from darktree planks. | <img width="100" alt="darktree boat" src="https://github.com/user-attachments/assets/c6563154-970f-4a71-a2e0-523d86defbc3">|
 | - | - |
 
 ## Obtaining

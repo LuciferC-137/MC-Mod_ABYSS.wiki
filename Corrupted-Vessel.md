@@ -13,4 +13,5 @@
 
 | Crafts | |
 | - | - |
-| Used to craft the abyss diver | <img width="238" alt="abyss_diver" src="https://github.com/user-attachments/assets/916a4ae3-7c01-49fe-a44a-2c13116bf71a"> |
+| Abyss diver | <img width="238" alt="abyss_diver" src="https://github.com/user-attachments/assets/916a4ae3-7c01-49fe-a44a-2c13116bf71a"> |
+| Wind Whisperer | <img width="238" alt="wind_whisperer" src="https://github.com/user-attachments/assets/c612c6bd-d6aa-48ca-b450-655cac3bab5a"> |

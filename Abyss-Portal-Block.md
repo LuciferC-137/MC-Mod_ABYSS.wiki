@@ -16,6 +16,6 @@ Not obtainable.
 
 ## Usage
 
-Any entity touching this block is instantly teleported in front of the portal of an ancient city in the other dimension.
+Any entity touching this block is instantly teleport in front of the portal of an ancient city in the other dimension.
 
 Breaking any block of the portal breaks the whole portal.

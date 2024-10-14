@@ -47,6 +47,6 @@ If you have in your hotbar the Wind Whisperer and if you are in the abyss, the `
 |No hope. No light. Only infinite nothingness, watched by aimless wardens.|
 |I fly in the sky, I dive into caves, I hurl on the Void, and yet, you are more free than I will ever be.|
 |Do you think he could perform the reactivation ritual ?|
-|Their was all sort of crystals, each with its own energy. But we tried to harvest the power of the forbidden one.|
+|There was all sort of crystals, each with its own energy. But we tried to harvest the power of the forbidden one.|
 |Soon after the incident, the contagion begun to rise from the depths.|
 

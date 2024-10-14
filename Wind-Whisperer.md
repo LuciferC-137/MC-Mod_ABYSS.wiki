@@ -13,4 +13,4 @@
 
 When this item is in the hotbar of a player in the abyss, some messages will randomly be displayed in the chat from the "Wind".
 
-If you want to know more about those messages, click here.
+If you want to know more about those messages, [click here](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/The-Whispers-of-the-Wind).

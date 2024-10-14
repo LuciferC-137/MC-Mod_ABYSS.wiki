@@ -1,6 +1,6 @@
 # Darkdirt
 
-| Darkdirt is the dirt of the abyss. |![darkdirt](https://github.com/user-attachments/assets/e9ad48dc-8aba-4608-8f93-510f4daf15ab) |
+| Darkdirt is the dirt of the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension). |![darkdirt](https://github.com/user-attachments/assets/e9ad48dc-8aba-4608-8f93-510f4daf15ab) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shovel
@@ -12,8 +12,8 @@
 
 ## Obtaining
 
-Abundant in the abyss.
+Abundant in the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension).
 
 ## Usage
 
-This block can be used as a dirt block to place plants. It cannot be turned into farmland nor grow grass to transform into a Darkgrass block.
+This block can be used as a dirt block to place plants. It cannot be turned into farmland nor grow grass to transform into a [Darkgrass Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkgrass-Block).

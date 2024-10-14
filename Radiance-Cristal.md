@@ -25,7 +25,7 @@ This block is generated in Cristal Ruins and Tree Sanctuaries. Silk Touch must b
 
 Used to obtain radiance fragment.
 
-Can power Radiance Catalyst.
+Can power Radiance Catalyst providing 250 energy.
 
 Used to obtain radiant ingots.
 

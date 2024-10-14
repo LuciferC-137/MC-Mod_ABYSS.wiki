@@ -10,3 +10,5 @@ This effect triggers when the player wear all radiance armor pieces. It stays as
 ## Effect
 
 Every 20 seconds, if the player has less than 3 Temper that follow them, they will get a new one. The Temper will be automatically tamed and linked to that player, defending them and fighting for them.
+
+The delay between two Temper spawn is divided by 2 for each level of effect.

@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-This block can be found in [deep forests](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Forest). It can drop between one and two deepflowers item.
+This block can be found in [deep forests](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Forest). It can drop between zero and two deepflowers item.
 
 | Item model |<img width="100" alt="deepflower" src="https://github.com/user-attachments/assets/dc3e7831-7d9e-42de-b497-d856fa79d34a">|
 | - | - |

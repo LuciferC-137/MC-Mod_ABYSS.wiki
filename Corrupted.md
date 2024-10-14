@@ -1,13 +1,13 @@
 # Corrupted
 
-| This effect is given to any entity that enters Liquid Corruption or stands on Solid Corruption and deals damage as poison. | <img width="200" alt="Corrupted_effect" src="https://github.com/user-attachments/assets/0e9bb1c9-2a5b-47c1-bd6d-19c1bebf9c8f">|
+| This effect is given to any entity that enters [Liquid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Liquid-Corruption) or stands on [Solid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Solid-Corruption) and deals damage as poison. | <img width="200" alt="Corrupted_effect" src="https://github.com/user-attachments/assets/0e9bb1c9-2a5b-47c1-bd6d-19c1bebf9c8f">|
 | - | - |
 
 ## Trigger
 
-This effect is given to any entity that enters Liquid Corruption or stands on Solid Corruption and deals damage as poison.
+This effect is given to any entity that enters [Liquid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Liquid-Corruption) or stands on [Solid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Solid-Corruption) and deals damage as poison.
 
-Entering Liquid Corruption gives this effect at level II for 20 seconds, and standing and Solid Corruption gives it at level I for 2 seconds.
+Entering [Liquid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Liquid-Corruption) gives this effect at level II for 20 seconds, and standing and [Solid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Solid-Corruption) gives it at level I for 2 seconds.
 
 ## Effect
 

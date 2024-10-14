@@ -1,6 +1,6 @@
 # WARNING 
 
-This page spoil the story of the abyss as every quote from the Wind is written here.
+This page spoils the story of the abyss as every quote from the Wind is written here.
 
 ___Please do not read if you intend to play to the mod___
 

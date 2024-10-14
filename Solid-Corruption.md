@@ -17,3 +17,5 @@ This block can be obtain by mining it with a diamond pickaxe. It is naturally fo
 ## Usage
 
 This block can be used to harvest liquid corruption.
+
+Stepping on Solid Corruption gives the Corrupted effect for 2 seconds.

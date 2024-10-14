@@ -1,0 +1,20 @@
+# Darktree boat
+
+| This item is used as any wooden boat and is crafted from darktree planks. | <img width="290" alt="darktree boat" src="https://github.com/user-attachments/assets/516a31fb-d3dc-49d0-a07c-4c9b8fd7784a">|
+| - | - |
+
+## Obtaining
+
+When a darktree boat is broken, it drops an item of darktree boat.
+
+| Crafts | |
+| - | - |
+| Crafted from darktree planks. | <img width="238" alt="darktree_boat" src="https://github.com/user-attachments/assets/3b648921-ccc2-43cd-9751-0482a3ea6e19">|
+
+## Usage
+
+When this item is used, it will place a darktree boat.
+
+| Crafts | |
+| - | - |
+| Darktree Chestboat | <img width="239" alt="darktree_chestboat" src="https://github.com/user-attachments/assets/90cba80b-95ff-4987-84ed-40faa7fa2f16">|

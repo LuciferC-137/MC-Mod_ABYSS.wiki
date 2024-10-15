@@ -5,7 +5,7 @@
 
 ## Obtaining
 
-Mining Ruby](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ruby) drops between 1 and 2 ruby fragments (+1 per level of Fortune).
+Mining [Ruby](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ruby) drops between 1 and 2 ruby fragments (+1 per level of Fortune).
 
 | Crafts | |
 | - | - |

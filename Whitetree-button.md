@@ -1,6 +1,6 @@
 # Whitetree button
 
-| Whitetree button act like any other wooden button and are crafted from [whitetree planks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Planks)s. |![whitetree_button](https://github.com/user-attachments/assets/0efdcd13-88b7-44e2-87e1-69cf3f51d52d)|
+| Whitetree button act like any other wooden button and are crafted from [whitetree planks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Planks). |![whitetree_button](https://github.com/user-attachments/assets/0efdcd13-88b7-44e2-87e1-69cf3f51d52d)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe

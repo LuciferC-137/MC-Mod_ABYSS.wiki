@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-Obtained in White Forest.
+Obtained in [White Forest](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Forest).
 
 ## Usage
 

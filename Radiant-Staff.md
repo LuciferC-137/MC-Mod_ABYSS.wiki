@@ -12,6 +12,6 @@ This item is not obtainable yet.
 
 ## Usage
 
-When used on a portal frame made of reinforced deepslate, all the inside of the frame will be replaced with Abyss Portal Blocks. When an entity touches this block, it is teleport in front of the portal of an ancient city in the other dimension.
+When used on a portal frame made of reinforced deepslate, all the inside of the frame will be replaced with [Abyss Portal Blocks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Portal-Block). When an entity touches this block, it is teleport in front of the portal of an ancient city in the other dimension.
 
 Each use of this staff uses 1 of its 20 of durability.

@@ -166,6 +166,8 @@
 
 [Solid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Solid-Corruption)
 
+[Black Lantern](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Black-Lantern)
+
 ## Not obtainable
 
 [Dysfunctionning Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dysfunctionning-Catalyst)

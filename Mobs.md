@@ -8,6 +8,12 @@
 
 [Temper](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Temper)
 
+[Protector](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector)
+
+# Tamable
+
+
+
 # Monster
 
 [Parasyte](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Parasyte)
@@ -15,7 +21,3 @@
 # Boss
 
 [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation)
-
-# Other
-
-[Protector](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector)

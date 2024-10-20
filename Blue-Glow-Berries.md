@@ -13,4 +13,4 @@ When consumed, this item restores 4 points of hunger, gives a saturation of 3 an
 
 | Crafts | |
 | - | - |
-| Craft the noctilure treat | <img width="237" alt="noctilure_treat" src="https://github.com/user-attachments/assets/c71a1751-0386-478e-ab2c-424765688164"> |
+| Craft the [noctilure treat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Noctilure-Treat) | <img width="237" alt="noctilure_treat" src="https://github.com/user-attachments/assets/c71a1751-0386-478e-ab2c-424765688164"> |

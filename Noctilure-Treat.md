@@ -1,6 +1,6 @@
 # Noctilure Treat
 
-| The Noctilure Treat is used to tame Noctilures. It is crafted from [Blue Glow Berries](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Blue-Glow-Berries), [Deepfruit](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepfruit) and sugar. | <img width="100" alt="noctilure treat" src="https://github.com/user-attachments/assets/0e16d185-b2d8-42ef-a1b1-9c1c91aca308">|
+| The Noctilure Treat is used to tame Noctilures. It is crafted from [Blue Glow Berries](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Blue-Glow-Berries), [Deepfruit](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepfruit) and sugar. | <img width="100" alt="noctilure treat" src="https://github.com/user-attachments/assets/e7778660-22c1-49df-8d78-0dafadb887ab">|
 | - | - |
 
 ## Obtaining

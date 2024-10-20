@@ -12,7 +12,7 @@
 
 # Tamable
 
-
+[Noctilure](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Noctilure)
 
 # Monster
 

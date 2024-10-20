@@ -105,6 +105,12 @@
 | [White Seed](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Seed) | <img width="50" alt="white seed" src="https://github.com/user-attachments/assets/b1e1ecdb-c158-44ea-8828-f54a6fccf59a"> |
 | [Blue Glow Berries](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Blue-Glow-Berries) | <img width="50" alt="blue glow berries" src="https://github.com/user-attachments/assets/c12d6154-a36e-41f7-a5ad-0549f10b8fbd">
 
+## Entities consumable
+
+| | |
+| - | - |
+| [Noctilure Treat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Noctilure-Treat) | <img width="50" alt="noctilure treat" src="https://github.com/user-attachments/assets/e7778660-22c1-49df-8d78-0dafadb887ab"> |
+
 # Boats
 
 ## Darktree

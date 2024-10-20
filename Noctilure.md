@@ -22,7 +22,7 @@ They can be tamed using [Noctilure Treat](https://github.com/LuciferC-137/MC-Mod
 
 Note that a noctilure does not follow its owner.
 
-Noctilures do not take fall damages and don't emit vibrations.
+Noctilures do not take fall damage and don't emit vibrations.
 
 ## Ride control
 

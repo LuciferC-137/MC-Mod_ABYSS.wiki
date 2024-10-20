@@ -95,6 +95,13 @@
 |[Radiant Core](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiant-Core)|<img width="50" alt="radiant core" src="https://github.com/user-attachments/assets/a6b872b8-2781-4ca4-ab86-c79379ded613">|
 |[Wind Whisperer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Wind-Whisperer)|<img width="50" alt="wind whisperer" src="https://github.com/user-attachments/assets/d63e816a-deb6-4b09-85e8-3e920755aefb">|
 
+# Foods
+
+| | |
+| - | - |
+| [Deepfruit](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepfruit) | <img width="50" alt="deepfruit" src="https://github.com/user-attachments/assets/de36cc12-e5c2-4741-a78d-a9da3497364a"> |
+| [White Seed](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Seed) | <img width="50" alt="white seed" src="https://github.com/user-attachments/assets/b1e1ecdb-c158-44ea-8828-f54a6fccf59a"> |
+
 # Boats
 
 ## Darktree

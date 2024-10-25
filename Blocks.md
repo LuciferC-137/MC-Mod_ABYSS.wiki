@@ -22,9 +22,9 @@
 
 [Cracked Abyssalite Bricks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks)
 
-[Cracked Abyssalite Bricks Stairs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks-Stairs)
-
 [Cracked Abyssalite Bricks Slab](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks-Slab)
+
+[Cracked Abyssalite Bricks Stairs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks-Stairs)
 
 [Cracked Abyssalite Bricks Wall](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks-Wall)
 

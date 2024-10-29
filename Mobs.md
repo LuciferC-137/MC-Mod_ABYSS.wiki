@@ -18,6 +18,8 @@
 
 [Parasyte](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Parasyte)
 
+[Shadow](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Shadow)
+
 # Boss
 
 [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation)

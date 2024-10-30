@@ -8,7 +8,9 @@
 
 ## Obtaining
 
-This item is not obtainable yet.
+| Crafts | |
+| - | - |
+| Crafted from a [pure vessel](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pure-Vessel) and [dark sticks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkstick) | <img width="238" alt="radiant_staff" src="https://github.com/user-attachments/assets/0fac3474-8757-4cc5-9409-63012a8ce77b">|
 
 ## Usage
 

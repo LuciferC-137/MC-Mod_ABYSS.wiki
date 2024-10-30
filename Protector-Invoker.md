@@ -16,7 +16,7 @@ This block is always dropped when broken.
 
 | Crafts | |
 | - | - |
-| Crafted from something in the future | _No craft yet_ |
+| Crafted from a [pure vessel](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pure-Vessel), [darksticks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkstick) and [whitetree planks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Planks) | <img width="240" alt="protector_invoker" src="https://github.com/user-attachments/assets/83b92abe-c69b-47be-b03d-8d73415f721c"> |
 
 | Item model | <img width="100" alt="protector invoker" src="https://github.com/user-attachments/assets/922534f2-0126-4ec7-8fc3-0e4d082f686d">|
 | - | - |

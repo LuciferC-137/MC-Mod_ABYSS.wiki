@@ -1,6 +1,6 @@
 # Darkstick
 
-| Darksticks are used to craft the [abyss diver](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Diver). | <img width="100" alt="dark stick" src="https://github.com/user-attachments/assets/fe59b20a-65f9-4ce9-8bbc-340d4144405e"> |
+| Darksticks are used to craft the [abyss diver](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Diver), the [radiant staff](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiant-Staff) and the [protector invoker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Invoker) | <img width="100" alt="dark stick" src="https://github.com/user-attachments/assets/fe59b20a-65f9-4ce9-8bbc-340d4144405e"> |
 | - | - |
 
 ## Obtaining

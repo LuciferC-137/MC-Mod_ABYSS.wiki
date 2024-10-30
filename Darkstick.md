@@ -14,3 +14,4 @@
 | Crafts | |
 | - | - |
 | [Abyss Diver](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Diver) | <img width="238" alt="abyss_diver" src="https://github.com/user-attachments/assets/11930197-2690-42dd-9bdf-5444bb5e471c"> |
+| [Radiant Staff](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiant-Staff) | <img width="238" alt="radiant_staff" src="https://github.com/user-attachments/assets/0fac3474-8757-4cc5-9409-63012a8ce77b"> |

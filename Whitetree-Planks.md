@@ -32,4 +32,4 @@ This block is used to obtain every wood derivatives. Such as any other planks, i
 | [Whitetree button](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-button) |<img width="239" alt="whitetree_button" src="https://github.com/user-attachments/assets/d6ddce09-d375-40e7-bcdf-3ac015393019"> |
 | [Whitetree pressure plate](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Pressure-Plate) | <img width="238" alt="whitetree_pressure_plate" src="https://github.com/user-attachments/assets/a60d0472-a617-40fb-b310-24d01707260f">|
 | [Whitetree boat](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Boat) | <img width="239" alt="whitetree_boat" src="https://github.com/user-attachments/assets/5afb0ea3-703b-4161-a72b-afd1c6c2c586">|
-
+| [Protector Invoker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Invoker) | <img width="240" alt="protector_invoker" src="https://github.com/user-attachments/assets/83b92abe-c69b-47be-b03d-8d73415f721c"> |

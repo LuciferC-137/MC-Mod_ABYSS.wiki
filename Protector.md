@@ -22,7 +22,7 @@ When a Protector is summoned using a [Protector Invoker](https://github.com/Luci
 
 A Protector always attacks surrounding hostile mobs when it sees one. A Protector summoned with a [Protector Invoker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Invoker) will stay within 20 blocks from it and patrol around. If the Protector is dragged more than 100 blocks away from its invoker, it can teleport back to it.
 
-A Protector will never heart the player.
+A Protector will never hurt the player.
 
 ## Protector Next to its Invoker
 

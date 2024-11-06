@@ -10,9 +10,13 @@
 
 The Contagion Incarnation does not spawn naturally. It can be summoned using a spawn egg from the creative menu or using the command `\summon wardentools:contagion_incarnation`.
 
-## Drops
+## Death
 
-Drops nothing.
+When the Contagion Incarnation is killed, an animation will light rays and particles effects trigger. When this animation is over, a new entity spawns in place of the contagion: its corpse.
+
+<img width="600" alt="contagion corpse" src="https://github.com/user-attachments/assets/07b05a28-e46c-461c-9eb5-8b5f4e782be4">
+
+The Skeleton of the Incarnation cannot be moved, and do not interact physically in any way except for gravity. When destroying the corpse, a skull is dropped.
 
 ## Behavior
 

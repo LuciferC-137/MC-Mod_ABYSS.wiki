@@ -16,7 +16,7 @@ When the Contagion Incarnation is killed, an animation will light rays and parti
 
 <img width="600" alt="contagion corpse" src="https://github.com/user-attachments/assets/07b05a28-e46c-461c-9eb5-8b5f4e782be4">
 
-The Skeleton of the Incarnation cannot be moved, and do not interact physically in any way except for gravity. When destroying the corpse, a skull is dropped.
+The Skeleton of the Incarnation cannot be moved, and do not interact physically in any way except for gravity. When destroying the corpse, a skull is dropped: the [Contagion Incarnation Skull](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation-Skull) that can be used as a trophy.
 
 ## Behavior
 

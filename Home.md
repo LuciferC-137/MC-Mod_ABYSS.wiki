@@ -7,7 +7,8 @@ Those pages describe the dimension "Abyss" added through this mod and all the ne
 |[Abyss Dimension](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension)|[Biomes](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Biomes) | [Mobs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mobs) | [Structures](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Structures) | [Blocks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Blocks) | [Items](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Items)| [Mob Effects](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mob-Effects) |
 | - | - | - | - | - | - | - |
 
-<img width="790" alt="Capture d’écran 2024-09-01 111217" src="https://github.com/user-attachments/assets/a062a732-60cc-4f4d-9e63-0822cf5548cc">
+<img width="790" alt="showcase_1" src="https://github.com/user-attachments/assets/e1f28834-b403-4a2b-87b4-a2ba25d0a15a">
+
 
 This mod adds a new dimension revolving around the ancient city ambiance, adding unique lore and
 gameplay mechanics. The new dimension **Abyss** is intended to be reached after the End to offer the player

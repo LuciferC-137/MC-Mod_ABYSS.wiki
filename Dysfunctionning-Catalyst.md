@@ -12,8 +12,17 @@
 
 ## Obtaining
 
-This block is not obtainable yet.
+This block is not obtainable.
 
 ## Usage
 
-Will be used to summon the [contagion incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation) in the future.
+Will be used to summon the [contagion incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation).
+To do so, one of each neutral crystal must be placed inside it. When all progression bars from all crystals reach the center part, the [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation) awakes.
+
+## Screens
+
+| Screen without crystals | Screen with crystals |
+| - | - |
+| <img width="250" alt="dysfunctionning_catalyst_menu_empty" src="https://github.com/user-attachments/assets/d08b79e1-6294-4896-8bba-2ac6537bc115">|<img width="250" alt="dysfunctionning_catalyst_menu" src="https://github.com/user-attachments/assets/ceab2c1d-b9d1-45e2-a32f-f8d63ccd45e9"> |
+
+

@@ -12,7 +12,11 @@
 
 ## Obtaining
 
-This block is not obtainable in survival for now. It can be retrieved in the creative menu.
+This block is only drops when mined with silk touch. Otherwise, it drops 1-3 echo shards and 1-3 [pale shards](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-shard)
+
+|Craft| |
+| - | - |
+| From echo shard, [pale shard](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-shard), and iron nugget | <img width="236" alt="black_lantern" src="https://github.com/user-attachments/assets/404c135a-ea68-4048-a168-39442ba8963e">|
 
 ## Usage
 

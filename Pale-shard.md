@@ -17,3 +17,4 @@ Mining [Pale Cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-Cri
 | - | - |
 | [Pale Cristal Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-cristal-Block) | <img width="238" alt="pale_block" src="https://github.com/user-attachments/assets/457ba212-bda5-423f-915e-9044efdc53e1"> |
 | [Pale Cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-Cristal) | <img width="238" alt="pale_cristal" src="https://github.com/user-attachments/assets/89d1867f-6b11-4923-bbf6-7d58a1f8d555"> |
+| [Black Lantern](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Black-Lantern) | <img width="236" alt="black_lantern" src="https://github.com/user-attachments/assets/404c135a-ea68-4048-a168-39442ba8963e"> |

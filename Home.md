@@ -1,6 +1,6 @@
-# ABYSS WIKI
-
-*Welcome on the wiki of the ABYSS Minecraft mod !*
+ # ABYSS WIKI
+|<img width="100" alt="showcase_1" src="https://github.com/user-attachments/assets/9b9b492d-bb08-4a7e-ae2b-a1db84434f71"> | *Welcome on the wiki of the ABYSS Minecraft mod !* |
+| - | - |
 
 Those pages describe the dimension "Abyss" added through this mod and all the new features it includes.
 

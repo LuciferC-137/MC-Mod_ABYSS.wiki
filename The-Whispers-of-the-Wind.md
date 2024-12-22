@@ -49,4 +49,8 @@ If you have in your hotbar the Wind Whisperer and if you are in the abyss, the `
 |Do you think he could perform the reactivation ritual ?|
 |There was all sort of crystals, each with its own energy. But we tried to harvest the power of the forbidden one.|
 |Soon after the incident, the contagion begun to rise from the depths.|
-
+|They thought they could control it. They thought they could be safe in their underground Citadel.|
+|Crystals were growing everywhere. They were beautiful, but they were also dangerous.|
+|Entire cities would run thanks to the energy of the crystals.|
+|They began to worship the corrupted crystals. They began to worship the Void.|
+|Once the corruption took over, they created a Beast from it. An Incarnation of destruction.|

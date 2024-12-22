@@ -18,7 +18,7 @@ If you have in your hotbar the Wind Whisperer and if you are in the abyss, the `
 |If you listen very carefully, you might be able to hear the whispers of the Void.|
 |It is hidding in the space between two silences...|
 |Have you fallen here by chance ?|
-|Where are you from ? Ave you ever seen the light ?|
+|Where are you from ? Have you ever seen the light ?|
 |There is an End to everything. But you have fallen here right before reaching it...|
 |Are you dreaming ?|
 |Would you really listen to the wind ?|

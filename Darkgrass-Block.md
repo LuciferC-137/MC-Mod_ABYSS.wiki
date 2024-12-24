@@ -14,7 +14,7 @@
 
 Can be obtained using a silk touch tool, otherwise drops [darkdirt](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkdirt).
 
-[Darkdirt](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkdirt) cannot naturally grow grass on top of itself to become a darkgrass block.
+[Darkdirt](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkdirt) can naturally grow grass on top of itself to become a darkgrass block.
 
 ## Usage
 

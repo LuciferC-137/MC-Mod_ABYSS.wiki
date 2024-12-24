@@ -16,4 +16,4 @@ Abundant in the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-
 
 ## Usage
 
-This block can be used as a dirt block to place plants. It cannot be turned into farmland nor grow grass to transform into a [Darkgrass Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkgrass-Block).
+This block can be used as a dirt block to place plants. Randomly turns into [Darkgrass Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkgrass-Block) when there is not full-block above it, without the need for light.

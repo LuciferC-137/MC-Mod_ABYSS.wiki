@@ -178,6 +178,8 @@
 
 [Contagion Incarnation Skull](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation-Skull)
 
+[Wind Whisperer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Wind-Whisperer)
+
 ## Not obtainable
 
 [Dysfunctionning Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dysfunctionning-Catalyst)

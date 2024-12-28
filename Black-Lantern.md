@@ -1,6 +1,6 @@
 # Black Lantern
 
-| The Black Lantern is a light block not obtainable in survival yet. |![black_lantern_lit](https://github.com/user-attachments/assets/322621b8-0a61-42ab-8c77-f4bde07e4952)|
+| The Black Lantern is a light block found in the [Ancient Citadel](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ancient-Citadel)|![black_lantern_lit](https://github.com/user-attachments/assets/322621b8-0a61-42ab-8c77-f4bde07e4952)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe

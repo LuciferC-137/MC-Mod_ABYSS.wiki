@@ -185,3 +185,5 @@
 [Liquid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Liquid-Corruption)
 
 [Abyss Portal Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Portal-Block)
+
+[Soul Spawner](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Soul-Spawner)

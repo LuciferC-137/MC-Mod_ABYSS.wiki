@@ -174,6 +174,8 @@
 
 [Black Lantern](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Black-Lantern)
 
+[Reinforced Glass](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Reinforced-Glass)
+
 [Contagion Incarnation Skull](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation-Skull)
 
 ## Not obtainable

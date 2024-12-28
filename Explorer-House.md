@@ -17,4 +17,4 @@ An Explorer House consists of one house with one entrance on the front. Inside, 
 
 Additionally, some [deepcristals](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepcristal) can spawn inside.
 
-This structure can located using the command: `\locate structure wardentools:abandonned_explorer_house`
+This structure can be located using the command: `\locate structure wardentools:abandonned_explorer_house`

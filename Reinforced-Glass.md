@@ -1,6 +1,6 @@
 # Reinforced Glass
 
-| Reinforced Glass is a strong translucent block found in the Ancient Citadel. | ![reinforced_glass](https://github.com/user-attachments/assets/4e2caf61-dea1-4a2e-a1ea-a2836c47f956) |
+| Reinforced Glass is a strong translucent block found in the Ancient Citadel. | <img width="290" alt="reinforced_glass" src="https://github.com/user-attachments/assets/4e2caf61-dea1-4a2e-a1ea-a2836c47f956"> |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: None

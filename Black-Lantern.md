@@ -20,7 +20,7 @@ This block is only drops when mined with silk touch. Otherwise, it drops 1-3 ech
 
 ## Usage
 
-Decorative block. Randomly switch between "on" and "off" as if it was blinking, changing texture and light level.
+Decorative block. Randomly blinks, changing texture and light level.
 
 | Lit | Not lit |
 | - | - |

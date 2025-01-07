@@ -16,7 +16,7 @@ The surface is mainly covered with[Deep Forest](https://github.com/LuciferC-137/
 
 You can encounter ancient cities on the surface, various ruins with some valuable treasures, secret sanctuaries, and more.
 
-Some creatures survived in the abyss, such as [Deep Lurkers](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Lurker) or [Pale Wanderers](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-Wanderer). They learnt how to escape de danger.
+Some creatures survived in the abyss, such as [Deep Lurkers](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Lurker) or [Pale Wanderers](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-Wanderer). They learnt how to escape danger.
 
 To enter the Abyss, there are three way:
 * Jump into the Void

@@ -10,4 +10,4 @@ There are four exclusive musics in the abyss mod. Each has an associated disc.
 |White Forest Music|<img width="50" alt="Music Disc WhiteForest" src="https://github.com/user-attachments/assets/500b06fa-81bb-4e75-9a48-fc2887eea2d0" />| This is the theme of the White Forest |
 
 
-All musics are original creation and the property of their author.
+*All musics are original creations and the property of their author.*

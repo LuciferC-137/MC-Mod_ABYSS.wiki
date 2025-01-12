@@ -5,7 +5,7 @@
 Those pages describe the dimension "Abyss" added through this mod and all the new features it includes.
 
 |[Abyss Dimension](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension)|[Biomes](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Biomes) | [Mobs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mobs) | [Structures](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Structures) | [Blocks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Blocks) | [Items](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Items) |
-| - | - | - | - | - | - | - |
+| - | - | - | - | - | - |
 
 | [Mob Effects](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mob-Effects) | [Weather Events](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Weather-Events) | [Paintings](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Paintings) | [Enchantments](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Enchantments) |
 | - | - | - | - |

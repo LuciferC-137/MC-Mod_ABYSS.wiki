@@ -7,7 +7,7 @@ Those pages describe the dimension "Abyss" added through this mod and all the ne
 |[Abyss Dimension](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension)|[Biomes](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Biomes) | [Mobs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mobs) | [Structures](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Structures) | [Blocks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Blocks) | [Items](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Items) |
 | - | - | - | - | - | - |
 
-| [Mob Effects](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mob-Effects) | [Weather Events](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Weather-Events) | [Paintings](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Paintings) | [Enchantments](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Enchantments) | Musics |
+| [Mob Effects](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mob-Effects) | [Weather Events](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Weather-Events) | [Paintings](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Paintings) | [Enchantments](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Enchantments) | [Musics](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Discs)|
 | - | - | - | - | - |
 
 <img width="790" alt="showcase_1" src="https://github.com/user-attachments/assets/e1f28834-b403-4a2b-87b4-a2ba25d0a15a">

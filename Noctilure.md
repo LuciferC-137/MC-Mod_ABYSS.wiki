@@ -24,6 +24,8 @@ Note that a noctilure does not follow its owner.
 
 Noctilures do not take fall damage and don't emit vibrations.
 
+Using a [Whistle](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whistle), a player can call for all tamed Noctilures in a radius of 100 blocks. They will then try to reach the player by flying. If the noctilure is too far away (>40 blocks), it can teleport directly to its owner. A Noctilure in an unloaded-chunk is not called.
+
 ## Ride control
 
 Players can control Noctilures using their usual keys when the animal is on the ground.

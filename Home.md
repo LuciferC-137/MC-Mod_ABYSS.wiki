@@ -22,3 +22,19 @@ new structures.
 Where does the corruption come from ? What is the Radiance that seems to fight the darkness ?
 
 Will you choose to fight the darkness or to become a part of it ?
+
+## Versions
+
+| [First Release](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/First-Release) | 1.0 |
+| - | - |
+
+## Specifications
+
+| Minecraft: 1.20.4 | ModLoader: Forge |
+| - | - |
+
+**Available langages**: English ; Français 
+
+*More recent versions will be added when the first release is out.*
+
+*New content is already in progress... Stay tuned!*

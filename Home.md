@@ -19,5 +19,3 @@ new structures.
 Where does the corruption come from ? What is the Radiance that seems to fight the darkness ?
 
 Will you choose to fight the darkness or to become a part of it ?
-
-_This mod is under development. Those pages are currently updated._

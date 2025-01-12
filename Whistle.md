@@ -13,3 +13,5 @@
 ## Usage
 
 When this item is used, it will call for all [Noctilures](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Noctilure)that have been tamed by the player in a radius of 100 blocks. If the [Noctilure](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Noctilure) is an unloaded-chunk, nothing happens. When a [Noctilure](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Noctilure) is called, it tries to join the player by flying. If it is too far away, it can teleport.
+
+Whistles have no durability, but they can't be stacked and have a cooldown of 5s.

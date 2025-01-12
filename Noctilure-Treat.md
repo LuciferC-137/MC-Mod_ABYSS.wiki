@@ -12,3 +12,5 @@
 ## Usage
 
 When used on a Noctilure, this item is consumed and has a 1/5 chance to tame the Noctilure.
+
+When used on a tamed Noctilure, it heals 2 hearts (4 damages).

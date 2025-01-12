@@ -26,6 +26,12 @@
 |[Abyss Diver](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Diver)|<img width="50" alt="abyss diver" src="https://github.com/user-attachments/assets/4f1670a1-b661-4bb3-8a5e-238cb16b62c9">|
 |[Radiant Staff](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiant-Staff)|<img width="50" alt="radiant staff" src="https://github.com/user-attachments/assets/cb67ea55-28ee-43e7-98ec-8c214d867838">|
 
+# Weapons
+
+| | |
+| - | - |
+| [Abyssal Scythe](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssal-Scythe) | <img width="50" alt="Abyssal Scythe" src="https://github.com/user-attachments/assets/7ee4107d-7676-476f-a3d1-64074e148e7f" /> |
+
 
 # Crystals fragments
 

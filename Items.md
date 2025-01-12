@@ -19,19 +19,27 @@
 |[Radiance Boots](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Boots)|<img width="50" alt="radiance boots" src="https://github.com/user-attachments/assets/dbdd324f-1eec-420a-8349-1243862c20cd">|
 
 
-# Staff
+# Tools
+
+## Staffs
 
 | | |
 | - | - |
 |[Abyss Diver](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Diver)|<img width="50" alt="abyss diver" src="https://github.com/user-attachments/assets/4f1670a1-b661-4bb3-8a5e-238cb16b62c9">|
 |[Radiant Staff](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiant-Staff)|<img width="50" alt="radiant staff" src="https://github.com/user-attachments/assets/cb67ea55-28ee-43e7-98ec-8c214d867838">|
 
-# Weapons
+## Weapons
 
 | | |
 | - | - |
 | [Abyssal Scythe](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssal-Scythe) | <img width="50" alt="Abyssal Scythe" src="https://github.com/user-attachments/assets/7ee4107d-7676-476f-a3d1-64074e148e7f" /> |
 | [Radiant Spear](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiant-Spear) | <img width="50" alt="Radiant Spear" src="https://github.com/user-attachments/assets/a224cd88-0b29-4710-a96e-b6a13c84e103" />|
+
+## Other
+
+| | |
+| - | - |
+| [Whistle](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whistle) | <img width="50" alt="whistle" src="https://github.com/user-attachments/assets/1650ca3e-2d95-4915-931c-2bd8778aac9b" /> |
 
 
 # Crystals fragments

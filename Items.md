@@ -31,6 +31,7 @@
 | | |
 | - | - |
 | [Abyssal Scythe](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssal-Scythe) | <img width="50" alt="Abyssal Scythe" src="https://github.com/user-attachments/assets/7ee4107d-7676-476f-a3d1-64074e148e7f" /> |
+| [Radiant Spear](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiant-Spear) | <img width="50" alt="Radiant Spear" src="https://github.com/user-attachments/assets/a224cd88-0b29-4710-a96e-b6a13c84e103" />|
 
 
 # Crystals fragments

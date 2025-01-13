@@ -3,7 +3,7 @@
 ## Blue Storm
 
 Often in the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension), you can encounter blue storms. A thick fog rise, and blue lightning light up the sky. Blue Lightnings cannot harm the player or perform any other actions regular lightnings do.
-There is two forms of blue lightnings: the regular vanilla lightning but blue, and unique electric-shaped lightning high in the sky.
+There are two forms of blue lightnings: the regular vanilla lightning but blue, and unique electric-shaped lightning high in the sky.
 
 A blue storm can be summoned using the command `\weather thunder` or `\weather rain` in the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension). It can be stopped using `\weather clear`.
 

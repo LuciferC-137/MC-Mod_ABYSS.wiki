@@ -11,11 +11,14 @@ First release update! The first release comes with exciting [new content](https:
 
 ## 0.1.2
 
-Few bug fixing for a more stable game.
+- Fixed Noctilure's speed in water
+- Fixed mounts & portal interactions
+- Fixed title screen music
 
 ## 0.1.1
 
-Musics bug fixing. Added mod musics to the main menu.
+- Musics bug fixing.
+- Added mod musics to the main menu.
 
 ## 0.1.0
 

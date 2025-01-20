@@ -48,7 +48,7 @@
 
 #### Deep Armor
 
-<img width="306" alt="spread_the_corruption" src="https://github.com/user-attachments/assets/fcbcf686-7aa8-43c3-b2e2-005f61619867" />
+<img width="401" alt="embrace_the_curse_of_the_depth" src="https://github.com/user-attachments/assets/b84cef74-c051-4539-8ffa-cca300b43972" />
 
 #### Corrupted
 
@@ -64,4 +64,4 @@
 
 ##### Choose the Corruption
 
-<img width="401" alt="embrace_the_curse_of_the_depth" src="https://github.com/user-attachments/assets/b84cef74-c051-4539-8ffa-cca300b43972" />
+<img width="306" alt="spread_the_corruption" src="https://github.com/user-attachments/assets/fcbcf686-7aa8-43c3-b2e2-005f61619867" />

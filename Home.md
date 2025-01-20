@@ -28,6 +28,8 @@ Will you choose to fight the darkness or to become a part of it ?
 | [First Release](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/First-Release) | 1.0 |
 | - | - |
 
+[See all patch notes](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Patch-Notes)
+
 ## Specifications
 |ModLoader: Forge |
 | - |

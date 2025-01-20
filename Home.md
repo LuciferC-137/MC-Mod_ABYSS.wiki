@@ -29,12 +29,16 @@ Will you choose to fight the darkness or to become a part of it ?
 | - | - |
 
 ## Specifications
+|ModLoader: Forge |
+| - |
 
-| Minecraft: 1.20.4 | ModLoader: Forge |
-| - | - |
+| Minecraft versions |
+| - |
+| 1.20.6 |
+| 1.20.4 |
 
 **Available langages**: English ; Français 
 
-*More recent versions will be added when the first release is out.*
+*More recent versions will be added soon.*
 
 *New content is already in progress... Stay tuned!*

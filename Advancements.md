@@ -1,4 +1,4 @@
-<img width="468" alt="full" src="https://github.com/user-attachments/assets/182bea2a-91f7-4241-82d8-e654d847de43" />
+<img width="700" alt="full" src="https://github.com/user-attachments/assets/182bea2a-91f7-4241-82d8-e654d847de43" />
 
 # Abyss Advancements
 

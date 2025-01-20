@@ -23,7 +23,7 @@ Where does the corruption come from ? What is the Radiance that seems to fight t
 
 Will you choose to fight the darkness or to become a part of it ?
 
-## Versions
+## Mod Versions
 
 | [First Release](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/First-Release) | 1.0 |
 | - | - |

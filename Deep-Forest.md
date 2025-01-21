@@ -11,4 +11,4 @@ Structures such as [cristal ruins](https://github.com/LuciferC-137/MC-Mod_ABYSS/
 
 # Spawns
 
-[Deep Lurkers](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Lurker) can spawn in the deep forest. Allays can also be found rarely.
+[Deep Lurkers](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Lurker) and [Noctilure](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Noctilure) can spawn in the deep forest.

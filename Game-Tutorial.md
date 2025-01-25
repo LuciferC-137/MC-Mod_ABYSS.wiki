@@ -18,7 +18,7 @@ Another way is to tame local animals once in the abyss. The [Noctilure](https://
 
 To come back from the abyss, you need to have an [abyss diver](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Diver) or a [radiant staff](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiant-Staff). The easiest to get is the first. To craft it, you need glass (that you **MUST** bring from the overworld), [pale cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-Cristal) and [corrupted essence](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Corrupted-Essence). The crystals are found in the crystal biome discussed below, and the essence can be obtained from killing a Warden. You will probably want to kill the warden *before* going to the abyss, it would be easier to get your stuff back if you die in the overworld fighting the Warden.
 
-# What do to in the Abyss
+# What to do in the Abyss
 
 ## Biome overview
 

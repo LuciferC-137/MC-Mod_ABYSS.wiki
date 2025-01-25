@@ -30,7 +30,7 @@ The most common one is the [Deep Forest](https://github.com/LuciferC-137/MC-Mod_
 
 ### White Forest
 
-[White Forests](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Forest) as very rare. They can also contain [cristal ruin](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cristal-Ruin), but also [Sanctuary trees](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Tree-Sanctuary). They are decorative but can be very exciting to see from afar.
+[White Forests](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Forest) are very rare. They can also hold [cristal ruin](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cristal-Ruin), but also [Sanctuary trees](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Tree-Sanctuary). They are decorative but can be very exciting to see from afar.
 
 ### Wasteland
 
@@ -39,7 +39,7 @@ There is nothing to do in [wastelands](https://github.com/LuciferC-137/MC-Mod_AB
 
 ### Cristal Caves
 
-The biome [Cristal Cave](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cristal-Cave) is common in the depth. Neutral crystals are generated everywhere there. This biome is interesting as it can give you those neutral cristals. They are usefull only in [Ancient Citadels](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ancient-Citadel), but you need very few of them, so you'll probably have some when you need them anyway.
+The biome [Cristal Cave](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cristal-Cave) is common in the depth. Neutral crystals are generated everywhere there. This biome is interesting as it can give you those neutral cristals. They are useful only in [Ancient Citadels](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ancient-Citadel), but you need very few of them, so you'll probably have some when you need them anyway.
 
 ## The Goal in the Abyss
 
@@ -57,7 +57,7 @@ First, you can craft a [radiance catalyst](https://github.com/LuciferC-137/MC-Mo
 
 To follow and learn the story of the abyss, you will need to find an [Ancient Citadel](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ancient-Citadel). They are generated in the depth, at the [Liquid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Liquid-Corruption) level (which replace lava in the abyss).
 
-There lies the final boss of the dimension: [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation). It has more life than any monster in all of Vanilla Minecraft, so be prepared.
+There lies the final boss of the dimension: the [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation). It has more life than any monster in all of Vanilla Minecraft, so be prepared.
 
 You can also find a [Wind Whisperer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Wind-Whisperer) in the [Hall of Glass](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ancient-Citadel#hall-of-glass) of this structure. The Wind Whisperer allows you to hear the wind. From time to time, a piece of information about the story of the abyss will be displayed in the chat.
 

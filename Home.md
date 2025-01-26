@@ -39,6 +39,7 @@ Will you choose to fight the darkness or to become a part of it ?
 
 | Minecraft versions |
 | - |
+| 1.21.1 |
 | 1.21 |
 | 1.20.6 |
 | 1.20.4 |

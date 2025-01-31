@@ -46,12 +46,10 @@ Will you choose to fight the darkness or to become a part of it ?
 
 **Available langages**: English ; Français
 
-## Linked
+## Links
 
-[CurseForge](https://www.curseforge.com/minecraft/mc-mods/dive-into-the-abyss)
+| Download | Forums |
+| - | - |
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/dive-into-the-abyss) |[Planet Minecraft](https://www.planetminecraft.com/mod/dive-into-the-abyss/) |
+| [Modrinth](https://modrinth.com/mod/dive-into-the-abyss) | [Minecraft.fr](https://minecraft.fr/forum/threads/mod-1-0-0-dive-into-the-abyss.276752/)|
 
-[Planet Minecraft](https://www.planetminecraft.com/mod/dive-into-the-abyss/)
-
-[Minecraft.fr](https://minecraft.fr/forum/threads/mod-1-0-0-dive-into-the-abyss.276752/)
-
-[Modrinth](https://modrinth.com/mod/dive-into-the-abyss)

@@ -53,3 +53,5 @@ Will you choose to fight the darkness or to become a part of it ?
 [Planet Minecraft](https://www.planetminecraft.com/mod/dive-into-the-abyss/)
 
 [Minecraft.fr](https://minecraft.fr/forum/threads/mod-1-0-0-dive-into-the-abyss.276752/)
+
+[Modrinth](https://modrinth.com/mod/dive-into-the-abyss)

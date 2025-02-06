@@ -4,6 +4,12 @@ This page describe where to begin in the abyss. If you are lost, if you want to 
 
 The abyss is a dangerous place. There is sculk everywhere, so Wardens can appear all around. Moreover, just like in the End, you cannot respawn in the abyss yet. You can go there straight away, sneaking around, but there are better ways to survive.
 
+## How to enter the Abyss
+
+To go to the Abyss for the first time in survival, you will need to find your way to the void. The only way without using glitches is to go to the End, and jump into the void.
+
+This method teleports you in the Abyss, high in the sky, meaning you **will die** if you don't take any precaution. You can try to use a bucket of water or elytra to survive, but if your computer is too slow to load the world, you might die before having the chance to react. The safest way then is to use a potion of slow falling.
+
 ## How to be safe
 
 ### Stealth

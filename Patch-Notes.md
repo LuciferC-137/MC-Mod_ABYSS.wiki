@@ -1,5 +1,34 @@
 # First Release 1.0
 
+## 1.0.2
+- Fixed stealth full armor effect
+- Made dysfunctionning catalyst unbreakable in all versions
+- Made shadow wake up when a player touches them
+- Put back the crystal in the Tree Sanctuary
+- Fixed the achievement of summoning a protector
+- Added a sound effect for the wind
+- Added a centralized "wind" message factory to avoid lore-spaming
+- Fixed disc name for deepforest and whiteforest musics
+- Fixed armor stacking (except for 1.21)
+- Fixed french spelling in wind message for storm
+- Fixed entity jump in 1.21+
+- Added random orientation to shadow spawned by soul spawner
+- Added tags "mineable with pickaxe" for pale cristal and deep ore
+- Soul Spawner are now faster to break
+- Changeed the "LARGE" amethyst to amethyst bud
+- Tamed animals are new immune to laser attack from their owner
+- Fixed craft of boats
+- Made the sound of the Warden Heart local instead of global
+- Fog now disappears normally for clients when hosted by another Server
+- New smooth music transitions between biomes
+- Reduced Protector's speed
+- Relocated all particle effects outside the rendering classes
+- The radiant spear now use the animation "SPEAR"
+- The dysfuntctionning catalyst new checks that it is in the right place before spawning an incarnation
+- Prevented the Incarnation from chocking in walls (and improve its navigation if able)
+- Prevented the portal to break in the ancient laboratory when a block updates nearby
+- Fixed the Liquid corruption fog effect
+
 ## 1.0.1
 - Fixed a major issue with fog in the abyss & in liquids
 - Fixed Noctilure's animations

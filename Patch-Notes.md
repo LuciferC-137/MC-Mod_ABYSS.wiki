@@ -28,6 +28,7 @@
 - Prevented the Incarnation from chocking in walls (and improve its navigation if able)
 - Prevented the portal to break in the ancient laboratory when a block updates nearby
 - Fixed the Liquid corruption fog effect
+- Removed culling from the contagion incarnation
 
 ## 1.0.1
 - Fixed a major issue with fog in the abyss & in liquids

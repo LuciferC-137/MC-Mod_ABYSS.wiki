@@ -16,7 +16,7 @@
 - Added tags "mineable with pickaxe" for pale cristal and deep ore
 - Soul Spawner are now faster to break
 - Changed the "LARGE" amethyst to amethyst cluster
-- Tamed animals are new immune to laser attack from their owner
+- Tamed animals are now immune to laser attack from their owner
 - Fixed craft of boats
 - Made the sound of the Warden Heart local instead of global
 - Fog now disappears normally for clients when hosted by another Server

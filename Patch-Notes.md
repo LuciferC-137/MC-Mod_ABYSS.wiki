@@ -9,7 +9,7 @@
 - Added a sound effect for the wind
 - Added a centralized "wind" message factory to avoid lore-spaming
 - Fixed disc name for deepforest and whiteforest musics
-- Fixed armor stacking (except for 1.21)
+- Fixed armor stacking
 - Fixed french spelling in wind message for storm
 - Fixed entity jump in 1.21+
 - Added random orientation to shadow spawned by soul spawner

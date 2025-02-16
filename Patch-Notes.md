@@ -15,7 +15,7 @@
 - Added random orientation to shadow spawned by soul spawner
 - Added tags "mineable with pickaxe" for pale cristal and deep ore
 - Soul Spawner are now faster to break
-- Changeed the "LARGE" amethyst to amethyst bud
+- Changed the "LARGE" amethyst to amethyst cluster
 - Tamed animals are new immune to laser attack from their owner
 - Fixed craft of boats
 - Made the sound of the Warden Heart local instead of global

@@ -31,7 +31,7 @@ Many [Soul Spawners](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Soul-Spaw
 
 <img width="290" alt="librairy" src="https://github.com/user-attachments/assets/62e2478d-02f9-4353-a199-982c7e773aa5">
 
-The Librairy is a part of the Ancient Citadel can can randomly generate. Inside, chests with interesting are found, such as crystals, enchanted books, diamonds tools and armors, corrupted essence, enchanted golden apple, etc.
+The Librairy is a part of the Ancient Citadel can can randomly generate. Inside, chests with interesting loot are found, such as crystals, enchanted books, diamonds tools and armors, corrupted essence, enchanted golden apple, etc.
 
 ### Tesseract
 

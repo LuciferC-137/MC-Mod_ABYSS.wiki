@@ -9,7 +9,7 @@ This structure can generate in [Deep Forests](https://github.com/LuciferC-137/MC
 
 ## Mobs
 
-Numerous [Soul Spawner](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Soul-Spawner) can generate in the Ancient Citadel, in pathways and in the Ancient Laboratory. Therefore, many shadows can be found there. The main room that is always generated in this structure is the Ancient Laboratory. It contains the [Dysfunctionning Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dysfunctionning-Catalyst) that can be used to summon the [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation).
+Numerous [Soul Spawner](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Soul-Spawner) can generate in the Ancient Citadel, in pathways and in the Ancient Laboratory. Therefore, many [shadows](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Shadow) can be found there. The main room that is always generated in this structure is the Ancient Laboratory. It contains the [Dysfunctionning Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dysfunctionning-Catalyst) that can be used to summon the [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation).
 
 ## Structure
 

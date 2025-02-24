@@ -51,3 +51,8 @@ The Hall of glass is an interesting part of the Ancient Citadel that can randoml
 
 The crystal ring is a massive multicolored structure around which a ring drain power from it. The crystal tower is filled with [liquid corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Liquid-Corruption), and some radiance cristals or deep cristals can be found on it.
 
+### Hothouse
+
+<img width="290" alt="hothouse" src="https://github.com/user-attachments/assets/25df53d1-8027-4b75-b17d-5fffb5c7c10d">
+
+The Hothouse is a half-sphere containing trees and vegetation. The crystal in its center is deeply corrupted, being filled with liquid corruption flowing from it. You can find some power crystals there (deep cristal or radiance cristal).

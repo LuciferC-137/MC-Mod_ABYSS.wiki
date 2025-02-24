@@ -43,7 +43,7 @@ The tesseract is a container for many crystals. It has many radiance and deep cr
 
 <img width="290" alt="hall_of_glass" src="https://github.com/user-attachments/assets/557a0552-e0a9-491a-b7ab-6cf1da52db7d">
 
-The Hall of glass is an interesting part of the Ancient Citadel that can randomly generate. It contains a variety of different modules, one among which is a lectern with some story about the ancients. In the center of the Hall of glass, a Wind Whisperer can always be found.
+The Hall of glass is an interesting part of the Ancient Citadel that can randomly generate. It contains a variety of different modules, one among which is a lectern with some story about the ancients. In the center of the Hall of glass, a [Wind Whisperer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Wind-Whisperer) can always be found.
 
 ### Crystal Ring
 

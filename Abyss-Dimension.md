@@ -2,6 +2,8 @@
 
 The Abyss is a new dimension introduced in this mod based on the ancient cities.
 
+For a starter guide on what you can do in the abyss, see the **[Game Tutorial](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Game-Tutorial)**
+
 *Explore the desolated lands of the abyss, dive into the depths of its caves and unravel the mysteries of this corrupted realm.*
 
 The Abyss is composed of three surface biomes:
@@ -12,7 +14,7 @@ The Abyss is composed of three surface biomes:
 And one underground biome:
 * The [Cristal Cave](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cristal-Cave)
 
-The surface is mainly covered with[Deep Forest](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Forest), and [White Forests](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Forest) are very rare.
+The surface is mainly covered with [Deep Forest](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Forest), and [White Forests](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Forest) are very rare.
 
 You can encounter ancient cities on the surface, various ruins with some valuable treasures, secret sanctuaries, and more.
 

@@ -1,191 +1,191 @@
 # Dirt
 
-[Darkdirt](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkdirt)
+[Darkdirt](Darkdirt)
 
-[Darkgrass Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkgrass-Block)
+[Darkgrass Block](Darkgrass-Block)
 
 # Abyssalite blocks
 
 ## Abyssalite stone variants
 
-[Abyssalite](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite)
+[Abyssalite](Abyssalite)
 
-[Abyssalite Bricks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Bricks)
+[Abyssalite Bricks](Abyssalite-Bricks)
 
-[Abyssalite Bricks Slabs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Bricks-Slab)
+[Abyssalite Bricks Slabs](Abyssalite-Bricks-Slab)
 
-[Abyssalite Bricks Stairs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Bricks-Stairs)
+[Abyssalite Bricks Stairs](Abyssalite-Bricks-Stairs)
 
-[Abyssalite Bricks Wall](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Bricks-Wall)
+[Abyssalite Bricks Wall](Abyssalite-Bricks-Wall)
 
-[Chiseled Abyssalite](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Chiseled-Abyssalite)
+[Chiseled Abyssalite](Chiseled-Abyssalite)
 
-[Cracked Abyssalite Bricks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks)
+[Cracked Abyssalite Bricks](Cracked-Abyssalite-Bricks)
 
-[Cracked Abyssalite Bricks Slab](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks-Slab)
+[Cracked Abyssalite Bricks Slab](Cracked-Abyssalite-Bricks-Slab)
 
-[Cracked Abyssalite Bricks Stairs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks-Stairs)
+[Cracked Abyssalite Bricks Stairs](Cracked-Abyssalite-Bricks-Stairs)
 
-[Cracked Abyssalite Bricks Wall](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Cracked-Abyssalite-Bricks-Wall)
+[Cracked Abyssalite Bricks Wall](Cracked-Abyssalite-Bricks-Wall)
 
 ## Abyssalite ores
 
-[Abyssalite Coal Ore](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Coal-Ore)
+[Abyssalite Coal Ore](Abyssalite-Coal-Ore)
 
-[Abyssalite Deep Ore](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Deep-Ore)
+[Abyssalite Deep Ore](Abyssalite-Deep-Ore)
 
-[Abyssalite Diamond Ore](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Diamond-Ore)
+[Abyssalite Diamond Ore](Abyssalite-Diamond-Ore)
 
-[Abyssalite Lapis Ore](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyssalite-Lapis-Ore)
+[Abyssalite Lapis Ore](Abyssalite-Lapis-Ore)
 
 # Deep Forest Vegetation
 
 ## Vegetation
 
-[Blue Bush](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Blue-Bush)
+[Blue Bush](Blue-Bush)
 
-[Darkgrass](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dark-Grass)
+[Darkgrass](Dark-Grass)
 
-[Tall Darkgrass](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Tall-Darkgrass)
+[Tall Darkgrass](Tall-Darkgrass)
 
-[Deepflower](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepflower)
+[Deepflower](Deepflower)
 
-[Darktree Sapling](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Sapling)
+[Darktree Sapling](Darktree-Sapling)
 
-[Darktree Leaves](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Leaves)
+[Darktree Leaves](Darktree-Leaves)
 
 ## Wood
 
-[Darktree Log](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Log)
+[Darktree Log](Darktree-Log)
 
-[Darktree Wood](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Wood)
+[Darktree Wood](Darktree-Wood)
 
-[Stripped Darktree Log](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Stripped-Darktree-Log)
+[Stripped Darktree Log](Stripped-Darktree-Log)
 
-[Stripped Darktree Wood](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Stripped-Darktree-Wood)
+[Stripped Darktree Wood](Stripped-Darktree-Wood)
 
-[Darktree Planks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Planks)
+[Darktree Planks](Darktree-Planks)
 
-[Darktree Slabs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Slab)
+[Darktree Slabs](Darktree-Slab)
 
-[Darktree Stairs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Stairs)
+[Darktree Stairs](Darktree-Stairs)
 
-[Darktree Door](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Door)
+[Darktree Door](Darktree-Door)
 
-[Darktree Trapdoor](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Trapdoor)
+[Darktree Trapdoor](Darktree-Trapdoor)
 
-[Darktree Fence](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Fence)
+[Darktree Fence](Darktree-Fence)
 
-[Darktree Fence Gate](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Fence-Gate)
+[Darktree Fence Gate](Darktree-Fence-Gate)
 
-[Darktree Button](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Button)
+[Darktree Button](Darktree-Button)
 
-[Darktree Pressure Plate](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Pressure-Plate)
+[Darktree Pressure Plate](Darktree-Pressure-Plate)
 
 # White Forest Vegetation
 
 ## Vegetation
 
-[White Grass](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Grass)
+[White Grass](White-Grass)
 
-[Tall White Grass](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Tall-White-Grass)
+[Tall White Grass](Tall-White-Grass)
 
-[White Torchflower](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/White-Torchflower)
+[White Torchflower](White-Torchflower)
 
-[Whitetree Sapling](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Sapling)
+[Whitetree Sapling](Whitetree-Sapling)
 
-[Whitetree Leaves](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Leaves)
+[Whitetree Leaves](Whitetree-Leaves)
 
 ## Wood
 
-[Whitetree Log](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Log)
+[Whitetree Log](Whitetree-Log)
 
-[Whitetree Wood](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Wood)
+[Whitetree Wood](Whitetree-Wood)
 
-[Stripped Whitetree Log](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Stripped-Whitetree-Log)
+[Stripped Whitetree Log](Stripped-Whitetree-Log)
 
-[Stripped Whitetree Wood](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Stripped-Whitetree-Wood)
+[Stripped Whitetree Wood](Stripped-Whitetree-Wood)
 
-[Whitetree Planks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Planks)
+[Whitetree Planks](Whitetree-Planks)
 
-[Whitetree Slabs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Slabs)
+[Whitetree Slabs](Whitetree-Slabs)
 
-[Whitetree Stairs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Stairs)
+[Whitetree Stairs](Whitetree-Stairs)
 
-[Whitetree Door](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Door)
+[Whitetree Door](Whitetree-Door)
 
-[Whitetree Trapdoor](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Trapdoor)
+[Whitetree Trapdoor](Whitetree-Trapdoor)
 
-[Whitetree Fence](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Fence)
+[Whitetree Fence](Whitetree-Fence)
 
-[Whitetree Fence Gate](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Fence-Gate)
+[Whitetree Fence Gate](Whitetree-Fence-Gate)
 
-[Whitetree Button](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-button)
+[Whitetree Button](Whitetree-button)
 
-[Whitetree Pressure Plate](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Whitetree-Pressure-Plate)
+[Whitetree Pressure Plate](Whitetree-Pressure-Plate)
 
 # Crystals
 
 ## Crystal Blocks
 
-[Echo Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Echo-Block)
+[Echo Block](Echo-Block)
 
-[Pale cristal Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-cristal-Block)
+[Pale cristal Block](Pale-cristal-Block)
 
-[Citrine Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Citrine-Block)
+[Citrine Block](Citrine-Block)
 
-[Malachite Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Malachite-Block)
+[Malachite Block](Malachite-Block)
 
-[Ruby Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ruby-Block)
+[Ruby Block](Ruby-Block)
 
 ## Crystal buds
 
 ### Neutral Crystals
 
-[Echo Cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Echo-Cristal)
+[Echo Cristal](Echo-Cristal)
 
-[Pale Cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-Cristal)
+[Pale Cristal](Pale-Cristal)
 
-[Citrine](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Citrine)
+[Citrine](Citrine)
 
-[Malachite](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Malachite)
+[Malachite](Malachite)
 
-[Ruby](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ruby)
+[Ruby](Ruby)
 
 ### Power Crystals
 
-[Radiance Cristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Cristal)
+[Radiance Cristal](Radiance-Cristal)
 
-[Deepcristal](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepcristal)
+[Deepcristal](Deepcristal)
 
 # Other
 
 ## Functional Blocks
 
-[Protector Invoker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Invoker)
+[Protector Invoker](Protector-Invoker)
 
-[Radiance Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Catalyst)
+[Radiance Catalyst](Radiance-Catalyst)
 
 ## Miscellaneous
 
-[Deepblock](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deepblock)
+[Deepblock](Deepblock)
 
-[Solid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Solid-Corruption)
+[Solid Corruption](Solid-Corruption)
 
-[Black Lantern](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Black-Lantern)
+[Black Lantern](Black-Lantern)
 
-[Reinforced Glass](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Reinforced-Glass)
+[Reinforced Glass](Reinforced-Glass)
 
-[Contagion Incarnation Skull](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation-Skull)
+[Contagion Incarnation Skull](Contagion-Incarnation-Skull)
 
-[Wind Whisperer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Wind-Whisperer)
+[Wind Whisperer](Wind-Whisperer)
 
 ## Not obtainable
 
-[Dysfunctionning Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dysfunctionning-Catalyst)
+[Dysfunctionning Catalyst](Dysfunctionning-Catalyst)
 
-[Liquid Corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Liquid-Corruption)
+[Liquid Corruption](Liquid-Corruption)
 
-[Abyss Portal Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Portal-Block)
+[Abyss Portal Block](Abyss-Portal-Block)
 
-[Soul Spawner](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Soul-Spawner)
+[Soul Spawner](Soul-Spawner)

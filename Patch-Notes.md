@@ -35,7 +35,7 @@
 - Fixed Noctilure's animations
 
 ## 1.0.0
-First release update! The first release comes with exciting [new content](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/First-Release)!
+First release update! The first release comes with exciting [new content](First-Release)!
 
 # Beta
 

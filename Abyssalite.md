@@ -1,6 +1,6 @@
 # Abyssalite
 
-| Abyssalite is the stone from the depth of the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension), such as deepslate is for the overworld. | ![abyssalite](https://github.com/user-attachments/assets/073020da-26d0-4d37-895b-84176d286b9f)|
+| Abyssalite is the stone from the depth of the [abyss](Abyss-Dimension), such as deepslate is for the overworld. | ![abyssalite](https://github.com/user-attachments/assets/073020da-26d0-4d37-895b-84176d286b9f)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-Abyssalite can be found anywhere on the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension) below the level 56 and until level 64.
+Abyssalite can be found anywhere on the [abyss](Abyss-Dimension) below the level 56 and until level 64.
 
 ## Usage
 

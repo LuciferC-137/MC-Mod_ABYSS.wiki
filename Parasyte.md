@@ -8,7 +8,7 @@
 
 ## Apparition
 
-Parasyte are only summoned during the sonic strike attack of the [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation).
+Parasyte are only summoned during the sonic strike attack of the [Contagion Incarnation](Contagion-Incarnation).
 
 Parasyte do not spawn naturally. They can be summoned using a spawn egg in the creative menu or using the command `\summon wardentools:parasyte`
 

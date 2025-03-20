@@ -1,25 +1,25 @@
 # Animals
 
-[Deep Lurker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Lurker)
+[Deep Lurker](Deep-Lurker)
 
-[Pale Wanderer](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-Wanderer)
+[Pale Wanderer](Pale-Wanderer)
 
 # Neutral Mob
 
-[Temper](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Temper)
+[Temper](Temper)
 
-[Protector](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector)
+[Protector](Protector)
 
 # Tamable
 
-[Noctilure](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Noctilure)
+[Noctilure](Noctilure)
 
 # Monster
 
-[Parasyte](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Parasyte)
+[Parasyte](Parasyte)
 
-[Shadow](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Shadow)
+[Shadow](Shadow)
 
 # Boss
 
-[Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation)
+[Contagion Incarnation](Contagion-Incarnation)

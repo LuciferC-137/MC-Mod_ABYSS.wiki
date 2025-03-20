@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-This block is generated naturally in the Ancient Citadel. Silk Touch must be used to drop this block, otherwise it drops from 0 to 2 [pale shards](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-shard), 0 to 2 echo shards, and 0 to 3 iron nuggets.
+This block is generated naturally in the Ancient Citadel. Silk Touch must be used to drop this block, otherwise it drops from 0 to 2 [pale shards](Pale-shard), 0 to 2 echo shards, and 0 to 3 iron nuggets.
 
 It can also be obtained from the chests in the librairy of the Ancient Citadel.
 

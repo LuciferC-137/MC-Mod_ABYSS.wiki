@@ -10,10 +10,10 @@
 
 | Crafts | |
 | - | - |
-| Crafted from a [pure vessel](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pure-Vessel) and [dark sticks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkstick) | <img width="238" alt="radiant_staff" src="https://github.com/user-attachments/assets/0fac3474-8757-4cc5-9409-63012a8ce77b">|
+| Crafted from a [pure vessel](Pure-Vessel) and [dark sticks](Darkstick) | <img width="238" alt="radiant_staff" src="https://github.com/user-attachments/assets/0fac3474-8757-4cc5-9409-63012a8ce77b">|
 
 ## Usage
 
-When used on a portal frame made of reinforced deepslate, all the inside of the frame will be replaced with [Abyss Portal Blocks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Portal-Block). When an entity touches this block, it is teleport in front of the portal of an ancient city in the other dimension.
+When used on a portal frame made of reinforced deepslate, all the inside of the frame will be replaced with [Abyss Portal Blocks](Abyss-Portal-Block). When an entity touches this block, it is teleport in front of the portal of an ancient city in the other dimension.
 
 Each use of this staff uses 1 of its 20 of durability.

@@ -1,6 +1,6 @@
 # Abyssal Scythe
 
-| The Abyssal Scythe is a weapon crafted from [deep ingots](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Ingots) | ![abyssal_scythe_3d](https://github.com/user-attachments/assets/52a18cbb-d8ab-420c-8889-e338061b5de6) |
+| The Abyssal Scythe is a weapon crafted from [deep ingots](Deep-Ingots) | ![abyssal_scythe_3d](https://github.com/user-attachments/assets/52a18cbb-d8ab-420c-8889-e338061b5de6) |
 | - | - |
 | damage | 13 |
 | attack speed | 1 |
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [deep ingots](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Deep-Ingots) and [darksticks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkstick) | <img width="240" alt="abyssal scythe" src="https://github.com/user-attachments/assets/426cabd5-29f9-44a6-82ab-d785bcf0105d" />|
+| Crafted from [deep ingots](Deep-Ingots) and [darksticks](Darkstick) | <img width="240" alt="abyssal scythe" src="https://github.com/user-attachments/assets/426cabd5-29f9-44a6-82ab-d785bcf0105d" />|
 
 ## Usage
 

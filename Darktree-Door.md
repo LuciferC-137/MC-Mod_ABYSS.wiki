@@ -1,6 +1,6 @@
 # Darktree Door
 
-| Darktree doors are like any other wood door and are crafted from [darktree planks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Planks). |![darktree_door](https://github.com/user-attachments/assets/7fdac46a-0f17-45ec-a595-562f4eaed652)|
+| Darktree doors are like any other wood door and are crafted from [darktree planks](Darktree-Planks). |![darktree_door](https://github.com/user-attachments/assets/7fdac46a-0f17-45ec-a595-562f4eaed652)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -17,7 +17,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [darktree planks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darktree-Planks) |<img width="239" alt="darktree_door" src="https://github.com/user-attachments/assets/e6be4ce7-a01e-46ce-8164-fd53b43c72d1">|
+| Crafted from [darktree planks](Darktree-Planks) |<img width="239" alt="darktree_door" src="https://github.com/user-attachments/assets/e6be4ce7-a01e-46ce-8164-fd53b43c72d1">|
 
 ## Usage
 

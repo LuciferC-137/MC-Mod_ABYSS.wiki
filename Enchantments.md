@@ -12,4 +12,4 @@ Stealth is an enchantment can be put on any piece of armor. It produces the foll
 
 Having a full armor of Stealth will **prevent all vibrations** from the player.
 
-_Note: Dampening vibrations of an action means that sculk sensors, Wardens, [Shadows](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Shadow) and any other block or entity that listens to sounds will no longer be able to hear the action_
+_Note: Dampening vibrations of an action means that sculk sensors, Wardens, [Shadows](Shadow) and any other block or entity that listens to sounds will no longer be able to hear the action_

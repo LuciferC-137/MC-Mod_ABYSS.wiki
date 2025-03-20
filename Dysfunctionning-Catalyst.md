@@ -1,6 +1,6 @@
 # Dysfunctionning Catalyst
 
-| The Dysfunctionning Catalyst is the corrupted version of the [Radiance Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Catalyst). | ![dysfunctionning_catalyst](https://github.com/user-attachments/assets/b1857c8f-b1fd-4d7b-93e0-9ffcec0d2c6f) |
+| The Dysfunctionning Catalyst is the corrupted version of the [Radiance Catalyst](Radiance-Catalyst). | ![dysfunctionning_catalyst](https://github.com/user-attachments/assets/b1857c8f-b1fd-4d7b-93e0-9ffcec0d2c6f) |
 | - | - |
 | | Stackable: No
 | | Tool: None
@@ -12,14 +12,14 @@
 
 ## Obtaining
 
-This block is not obtainable. It can be found in the [Ancient Citadel](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ancient-Citadel), at its center.
+This block is not obtainable. It can be found in the [Ancient Citadel](Ancient-Citadel), at its center.
 
 ## Usage
 
-This block is used to summon the [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation).
-To do so, one of each neutral crystal must be placed inside it. When all progression bars from all crystals reach the center part, the [Contagion Incarnation](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Contagion-Incarnation) awakes and rise from the center fountain under the room of the Catalyst.
+This block is used to summon the [Contagion Incarnation](Contagion-Incarnation).
+To do so, one of each neutral crystal must be placed inside it. When all progression bars from all crystals reach the center part, the [Contagion Incarnation](Contagion-Incarnation) awakes and rise from the center fountain under the room of the Catalyst.
 
-The Catalyst is responsible for closing the gates and placing the [solid corruption](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Solid-Corruption) blocks in the fountain. Hence, placing and activating a Dysfunctionning Catalyst elsewhere than its intended place could cause some unwanted behavior.
+The Catalyst is responsible for closing the gates and placing the [solid corruption](Solid-Corruption) blocks in the fountain. Hence, placing and activating a Dysfunctionning Catalyst elsewhere than its intended place could cause some unwanted behavior.
 
 ## Screens
 

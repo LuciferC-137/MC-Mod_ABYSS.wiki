@@ -1,6 +1,6 @@
 # Darkdirt
 
-| Darkdirt is the dirt of the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension). |![darkdirt](https://github.com/user-attachments/assets/e9ad48dc-8aba-4608-8f93-510f4daf15ab) |
+| Darkdirt is the dirt of the [abyss](Abyss-Dimension). |![darkdirt](https://github.com/user-attachments/assets/e9ad48dc-8aba-4608-8f93-510f4daf15ab) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shovel
@@ -12,8 +12,8 @@
 
 ## Obtaining
 
-Abundant in the [abyss](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension).
+Abundant in the [abyss](Abyss-Dimension).
 
 ## Usage
 
-This block can be used as a dirt block to place plants. Randomly turns into [Darkgrass Block](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Darkgrass-Block) when there is no full-block above it, without the need for light.
+This block can be used as a dirt block to place plants. Randomly turns into [Darkgrass Block](Darkgrass-Block) when there is no full-block above it, without the need for light.

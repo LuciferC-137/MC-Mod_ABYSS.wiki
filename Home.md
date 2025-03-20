@@ -4,10 +4,10 @@
 
 Those pages describe the dimension "Abyss" added through this mod and all the new features it includes.
 
-|[Abyss Dimension](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Abyss-Dimension)|[Biomes](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Biomes) | [Mobs](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mobs) | [Structures](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Structures) | [Blocks](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Blocks) | [Items](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Items) |
+|[Abyss Dimension](Abyss-Dimension)|[Biomes](Biomes) | [Mobs](Mobs) | [Structures](Structures) | [Blocks](Blocks) | [Items](Items) |
 | - | - | - | - | - | - |
 
-|[Advancements](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Advancements)| [Mob Effects](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Mob-Effects) | [Weather Events](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Weather-Events) | [Paintings](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Paintings) | [Enchantments](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Enchantments) | [Musics](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Discs)|
+|[Advancements](Advancements)| [Mob Effects](Mob-Effects) | [Weather Events](Weather-Events) | [Paintings](Paintings) | [Enchantments](Enchantments) | [Musics](Discs)|
 | - | - | - | - | - | - |
 
 <img width="790" alt="showcase_1" src="https://github.com/user-attachments/assets/e1f28834-b403-4a2b-87b4-a2ba25d0a15a">
@@ -23,15 +23,15 @@ Where does the corruption come from ? What is the Radiance that seems to fight t
 
 Will you choose to fight the darkness or to become a part of it ?
 
-|[Read the Game Tutorial](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Game-Tutorial) |
+|[Read the Game Tutorial](Game-Tutorial) |
 |-|
 
 ## Mod Versions
 
-| [First Release](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/First-Release) | 1.0 |
+| [First Release](First-Release) | 1.0 |
 | - | - |
 
-[See all patch notes](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Patch-Notes)
+[See all patch notes](Patch-Notes)
 
 ## Specifications
 |ModLoader: Forge |

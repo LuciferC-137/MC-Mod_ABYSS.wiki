@@ -1,6 +1,6 @@
 # Black Lantern
 
-| The Black Lantern is a light block found in the [Ancient Citadel](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Ancient-Citadel)|![black_lantern_lit](https://github.com/user-attachments/assets/322621b8-0a61-42ab-8c77-f4bde07e4952)|
+| The Black Lantern is a light block found in the [Ancient Citadel](Ancient-Citadel)|![black_lantern_lit](https://github.com/user-attachments/assets/322621b8-0a61-42ab-8c77-f4bde07e4952)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -12,11 +12,11 @@
 
 ## Obtaining
 
-This block is only drops when mined with silk touch. Otherwise, it drops 1-3 echo shards and 1-3 [pale shards](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-shard)
+This block is only drops when mined with silk touch. Otherwise, it drops 1-3 echo shards and 1-3 [pale shards](Pale-shard)
 
 |Craft| |
 | - | - |
-| From echo shard, [pale shard](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Pale-shard), and iron nugget | <img width="236" alt="black_lantern" src="https://github.com/user-attachments/assets/404c135a-ea68-4048-a168-39442ba8963e">|
+| From echo shard, [pale shard](Pale-shard), and iron nugget | <img width="236" alt="black_lantern" src="https://github.com/user-attachments/assets/404c135a-ea68-4048-a168-39442ba8963e">|
 
 ## Usage
 

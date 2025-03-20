@@ -1,6 +1,6 @@
 # Radiant Spear
 
-| The Radiant Spear is a weapon crafted from [radiance ingots](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Ingots) |![Radiant Spear3D](https://github.com/user-attachments/assets/64c86e65-d106-40a0-847c-3ef5999f4cd3)|
+| The Radiant Spear is a weapon crafted from [radiance ingots](Radiance-Ingots) |![Radiant Spear3D](https://github.com/user-attachments/assets/64c86e65-d106-40a0-847c-3ef5999f4cd3)|
 | - | - |
 | damage | 11 |
 | attack speed | 1 |
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [radiance ingots](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Ingots) | <img width="239" alt="radiant_spear" src="https://github.com/user-attachments/assets/9f08d082-4bd3-411f-b810-e96178564ccd" />|
+| Crafted from [radiance ingots](Radiance-Ingots) | <img width="239" alt="radiant_spear" src="https://github.com/user-attachments/assets/9f08d082-4bd3-411f-b810-e96178564ccd" />|
 
 ## Usage
 

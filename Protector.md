@@ -10,17 +10,17 @@
 
 ## Apparition
 
-In survival mode, Protectors can only be summoned using a [Protector Heart](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Heart) on a [Protector Invoker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Invoker). They can also be summoned using the spawn egg in the creative menu or the command `\summon wardentools:protector`.
+In survival mode, Protectors can only be summoned using a [Protector Heart](Protector-Heart) on a [Protector Invoker](Protector-Invoker). They can also be summoned using the spawn egg in the creative menu or the command `\summon wardentools:protector`.
 
 ## Drops
 
 A Protector drops nothing on death.
 
-When a Protector is summoned using a [Protector Invoker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Invoker) dies, the [Protector Heart](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Heart) inside becomes a [Dying Protector Heart](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Dying-Protector-Heart) and can be restored in a [Radiance Catalyst](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Radiance-Catalyst) to be able to summon a new full-health Protector.
+When a Protector is summoned using a [Protector Invoker](Protector-Invoker) dies, the [Protector Heart](Protector-Heart) inside becomes a [Dying Protector Heart](Dying-Protector-Heart) and can be restored in a [Radiance Catalyst](Radiance-Catalyst) to be able to summon a new full-health Protector.
 
 ## Behavior
 
-A Protector always attacks surrounding hostile mobs when it sees one. A Protector summoned with a [Protector Invoker](https://github.com/LuciferC-137/MC-Mod_ABYSS/wiki/Protector-Invoker) will stay within 20 blocks from it and patrol around. If the Protector is dragged more than 100 blocks away from its invoker, it can teleport back to it.
+A Protector always attacks surrounding hostile mobs when it sees one. A Protector summoned with a [Protector Invoker](Protector-Invoker) will stay within 20 blocks from it and patrol around. If the Protector is dragged more than 100 blocks away from its invoker, it can teleport back to it.
 
 A Protector will never hurt the player.
 

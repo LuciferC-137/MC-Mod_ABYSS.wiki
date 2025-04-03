@@ -34,16 +34,14 @@ Will you choose to fight the darkness or to become a part of it ?
 [See all patch notes](Patch-Notes)
 
 ## Specifications
-|ModLoader: Forge |
-| - |
+| Minecraft Version | Forge |Neoforge|
+| - | - | - |
+| 1.21.3 | :white_check_mark: | :x: |
+| 1.21.1 | :white_check_mark: | :white_check_mark: |
+| 1.21   | :white_check_mark: | :x: |
+| 1.20.6 | :white_check_mark: | :x: |
+| 1.20.4 | :white_check_mark: | :x: |
 
-| Minecraft versions |
-| - |
-| 1.21.3 |
-| 1.21.1 |
-| 1.21 |
-| 1.20.6 |
-| 1.20.4 |
 
 **Available langages**: English ; Français
 

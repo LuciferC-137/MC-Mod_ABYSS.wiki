@@ -1,5 +1,11 @@
 # First Release 1.0
 
+## 1.0.3
+**Only available for neoforge on Minecraft 1.21.1**
+- Server-compatibility
+- Fixed incarnation emerge sound
+- Fixed warden heart item foil effect
+
 ## 1.0.2
 - Fixed stealth full armor effect
 - Made dysfunctionning catalyst unbreakable in all versions

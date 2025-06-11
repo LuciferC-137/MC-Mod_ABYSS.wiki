@@ -7,7 +7,7 @@ Those pages describe the dimension "Abyss" added through this mod and all the ne
 |[Abyss Dimension](Abyss-Dimension)|[Biomes](Biomes) | [Mobs](Mobs) | [Structures](Structures) | [Blocks](Blocks) | [Items](Items) |
 | - | - | - | - | - | - |
 
-|[Advancements](Advancements)| [Mob Effects](Mob-Effects) | [Weather Events](Weather-Events) | [Paintings](Paintings) | [Enchantments](Enchantments) | [Musics](Discs)|
+|[Advancements](Advancements)| [Mob Effects](Mob-Effects) | [Weather Events](Weather-Events) | [Paintings](Paintings) | [Enchantments](Enchantments) | [Musics](Musics)|
 | - | - | - | - | - | - |
 
 <img width="790" alt="showcase_1" src="https://github.com/user-attachments/assets/e1f28834-b403-4a2b-87b4-a2ba25d0a15a">

@@ -1,6 +1,6 @@
 # Contagion Incarnation
 
-| The Contagion Incarnation is the final boss of the [abyss](Abyss-Dimension). The fight of the Contagion Incarnation is not implemented yet. |![ContagionIncarnation](https://github.com/user-attachments/assets/f3842253-1dcb-48f2-b572-bb946df76e21)|
+| The Contagion Incarnation is the final boss of the [abyss](Abyss-Dimension). It can be invoked through the [Dysfunctionning Catalyst](Dysfunctionning-Catalyst) found in a [Ancient Citadel](Ancient-Citadel) |![ContagionIncarnation](https://github.com/user-attachments/assets/f3842253-1dcb-48f2-b572-bb946df76e21)|
 | - | - |
 | | Health: 1000
 | | Damage: 10

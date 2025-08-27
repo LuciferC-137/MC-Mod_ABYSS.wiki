@@ -42,6 +42,7 @@ Will you choose to fight the darkness or to become a part of it ?
 | 1.20.6 | :white_check_mark: | :x: |
 | 1.20.4 | :white_check_mark: | :x: |
 
+**WARNING**: Only Abyss $\geq$ 1.0.3 for Neoforge 1.21.1 supports Minecraft servers. You can still play on local networks with other versions of the mod.
 
 **Available langages**: English ; Français
 

@@ -2,7 +2,7 @@
 
 
 
-| Pale Wanderers are harmless animals living in the [White Forests](White-Forest). | ![PaleWanderer](assets/mobs/palewanderer.png)|
+| Pale Wanderers are harmless animals living in the [White Forests](biomes/White-Forest.md). | ![PaleWanderer](assets/mobs/palewanderer.png)|
 | - | - |
 | | Health: 10
 | | Damage: 2
@@ -10,7 +10,7 @@
 
 ## Apparition
 
-Pale Wanderers spawn naturally in [White Forests](White-Forest) where they wander randomly.
+Pale Wanderers spawn naturally in [White Forests](biomes/White-Forest.md) where they wander randomly.
 
 
 ## Drops

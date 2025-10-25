@@ -7,12 +7,12 @@ This version is the first non-beta version of the mod. It comes with some new ex
 
 - New enchantment: [Stealth](Enchantments#stealth)
 
-- New item: [Whistle](Whistle)
+- New item: [Whistle](items/Whistle.md)
 
 - New weather event: [Blue Storm](Weather-Events#blue-storm)
 
-- New weapons: [Abyssal Scythe](Abyssal-Scythe) and [Radiant Spear](Radiant-Spear)
+- New weapons: [Abyssal Scythe](items/Abyssal-Scythe.md) and [Radiant Spear](items/Radiant-Spear.md)
 
-- New music discs featuring the original abyss musics: [Discs](Discs)
+- New music discs featuring the original abyss musics: [Discs](general/Discs.md)
 
 - New glowing textures for all mobs of the abyss !

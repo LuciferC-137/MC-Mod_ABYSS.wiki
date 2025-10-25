@@ -1,6 +1,6 @@
 # Radiant Spear
 
-| The Radiant Spear is a weapon crafted from [radiance ingots](Radiance-Ingots.md) |![Radiant Spear3D](../assets/items/radiant_spear3d.png)|
+| The Radiant Spear is a weapon crafted from [radiance ingots](Radiance-Ingots.md) |![Radiant Spear3D](../assets/items/3d/radiant_spear3d.png)|
 | - | - |
 | damage | 11 |
 | attack speed | 1 |

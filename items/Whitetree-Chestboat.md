@@ -1,6 +1,6 @@
 # Whitetree Chestboat
 
-| This item is used as any wooden chestboat and is crafted from [whitetree boat](Whitetree-Boat.md). | <img width="100" alt="whitetree chestboat" src="../assets/items/whitetree_chestboat.png"> |
+| This item is used as any wooden chestboat and is crafted from [whitetree boat](Whitetree-Boat.md). | <img width="100" alt="whitetree chestboat" src="../assets/items/whitetree_chest_boat.png"> |
 | - | - |
 
 ## Obtaining

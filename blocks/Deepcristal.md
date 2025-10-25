@@ -10,7 +10,7 @@
 | | Transparent: No
 | | Flammable: No
 
-| Item Model |<img width="100" alt="deep cristal" src="../assets/items/deep_cristal.png">|
+| Item Model |<img width="100" alt="deep cristal" src="../assets/items/deepcristal.png">|
 | - | - |
 
 ## Obtaining

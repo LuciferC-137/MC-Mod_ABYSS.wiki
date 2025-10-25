@@ -1,6 +1,6 @@
 # Deep Ingots
 
-| Deep Ingots are obtained from [deepcristals](../blocks/Deepcristal.md) and are used to craft deep armors. |<img width="100" alt="deep ingots" src="../assets/items/deep_ingots.png"> |
+| Deep Ingots are obtained from [deepcristals](../blocks/Deepcristal.md) and are used to craft deep armors. |<img width="100" alt="deep ingots" src="../assets/items/deepingots.png"> |
 | - | - |
 
 ## Obtaining

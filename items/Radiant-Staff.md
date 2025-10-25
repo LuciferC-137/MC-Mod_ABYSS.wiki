@@ -1,6 +1,6 @@
 # Radiant Staff
 
-| This staff is used to open the portals from the ancient city. | ![radiant_staff_3D](../assets/items/radiant_staff_3d.png)|
+| This staff is used to open the portals from the ancient city. | ![radiant_staff_3D](../assets/items/3d/radiant_staff_3d.png)|
 | - | - |
 
 | Item Model |<img width="100" alt="radiant staff" src="../assets/items/radiant_staff.png"> |

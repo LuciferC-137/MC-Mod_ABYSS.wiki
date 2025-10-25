@@ -20,4 +20,4 @@ When this block is in the abyss and is in a loaded chunk, it will send a message
 
 When this item is in the hotbar of a player in the [abyss](../general/Abyss-Dimension.md), some messages will also be randomly be displayed in the chat from the "Wind", only for the player holding it.
 
-If you want to know more about those messages, [click here](The-Whispers-of-the-Wind).
+If you want to know more about those messages, [click here](../general/The-Whispers-of-the-Wind.md).

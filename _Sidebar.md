@@ -9,7 +9,7 @@
 
 ---
 
-## Registries (General)
+## Features
 
 - [Abyss Dimension](Abyss-Dimension)
 - [Advancements](Advancements)
@@ -23,16 +23,16 @@
 - [Musics](Musics)
 - [Paintings](Paintings)
 - [Structures](Structures)
-- [The Whispers of the Wind](The-Whispers-of-the-Wind)
 - [Weather Events](Weather-Events)
 
 ---
 
-## Quick Links
+## Downloads and other links
 
-- [See all patch notes](Patch-Notes)
 - [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/dive-into-the-abyss)
 - [Modrinth](https://modrinth.com/mod/dive-into-the-abyss)
+- [Planet Minecraft](https://www.planetminecraft.com/mod/dive-into-the-abyss/)
+- [Minecraft.fr](https://minecraft.fr/forum/threads/mod-1-0-0-dive-into-the-abyss.276752/)
 
 ---
 

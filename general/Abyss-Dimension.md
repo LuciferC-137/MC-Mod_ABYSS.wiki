@@ -1,5 +1,7 @@
 # Abyss Dimension
 
+![abyss](assets/screenshots/abyss.png)
+
 The Abyss is a new dimension introduced in this mod based on the ancient cities.
 
 For a starter guide on what you can do in the abyss, see the **[Game Tutorial](Game-Tutorial)**

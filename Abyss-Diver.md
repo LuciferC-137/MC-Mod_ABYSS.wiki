@@ -3,14 +3,14 @@
 | The Abyss Diver is a staff crafted from [corrupted essence](Corrupted-Essence) and used to teleport in and out of the [abyss](Abyss-Dimension). | ![abyss_diver3D](assets/items/abyss_diver3d.png)|
 | - | - |
 
-| Item Model | <img width="100" alt="abyss diver" src="assets/items/abyss_diver.png"> |
+| Item Model | <img width="100" alt="abyss diver" src="assets/crafts/abyss_diver.png"> |
 | - | - |
 
 ## Obtaining
 
 | Crafts | |
 | - | - |
-| Crafted from [corrupted vessel](Corrupted-Vessel) and [darksticks](Darkstick)|<img width="238" alt="abyss_diver" src="assets/items/abyss_diver.png"> |
+| Crafted from [corrupted vessel](Corrupted-Vessel) and [darksticks](Darkstick)|<img width="238" alt="abyss_diver" src="assets/crafts/abyss_diver.png"> |
 
 ## Usage
 

@@ -7,7 +7,7 @@
 
 | Crafts | |
 | - | - |
-| Smelted from [radiance cristal](Radiance-Cristal) | <img width="170" alt="radiance_ingots_smelting" src="assets/items/radiance_ingots.png">|
+| Smelted from [radiance cristal](Radiance-Cristal) | <img width="170" alt="radiance_ingots_smelting" src="assets/crafts/radiance_ingots_smelting.png">|
 
 ## Usage
 
@@ -15,7 +15,7 @@ This ingot is used to craft the Radiance Armor.
 
 | Crafts | |
 | - | - |
-| [Radiance Helmet](Radiance-Helmet) | <img width="238" alt="radiance_cristal_helmet" src="assets/items/radiance_ingots.png">|
-| [Radiance Chestplate](Radiance-Chestplate) |<img width="238" alt="radiance_cristal_chestplate" src="assets/items/radiance_ingots.png">  |
-| [Radiance Leggings](Radiance-Leggings) | <img width="238" alt="radiance_cristal_leggings" src="assets/items/radiance_ingots.png"> |
-| [Radiance Boots](Radiance-Boots) |<img width="238" alt="radiance_cristal_boots" src="assets/items/radiance_ingots.png"> |
+| [Radiance Helmet](Radiance-Helmet) | <img width="238" alt="radiance_cristal_helmet" src="assets/crafts/radiance_ingots_smelting.png">|
+| [Radiance Chestplate](Radiance-Chestplate) |<img width="238" alt="radiance_cristal_chestplate" src="assets/crafts/radiance_ingots_smelting.png">  |
+| [Radiance Leggings](Radiance-Leggings) | <img width="238" alt="radiance_cristal_leggings" src="assets/crafts/radiance_ingots_smelting.png"> |
+| [Radiance Boots](Radiance-Boots) |<img width="238" alt="radiance_cristal_boots" src="assets/crafts/radiance_ingots_smelting.png"> |

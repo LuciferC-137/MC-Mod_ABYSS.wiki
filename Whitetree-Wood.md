@@ -1,6 +1,6 @@
 # Whitetree Wood
 
-| Whitetree wood is obtained from [whitetree logs](Whitetree-Log). |![whitetree_wood](assets/crafts/whitetree_wood.png)|
+| Whitetree wood is obtained from [whitetree logs](Whitetree-Log). |![whitetree_wood](assets/blocks/whitetree_wood.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe

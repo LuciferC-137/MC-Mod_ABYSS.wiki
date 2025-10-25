@@ -20,6 +20,6 @@ Using an axe on this block will transform it into [stripped darktree log](Stripp
 
 | Crafts | |
 | - | - |
-| Used to obtain [darktree planks](Darktree-Planks)| <img width="239" alt="darktree_planks" src="assets/blocks/darktree_planks.png">|
-| Used to craft [darktree wood](Darktree-Wood) | <img width="238" alt="darktree_wood" src="assets/blocks/darktree_wood.png">|
+| Used to obtain [darktree planks](Darktree-Planks)| <img width="239" alt="darktree_planks" src="assets/crafts/darktree_planks.png">|
+| Used to craft [darktree wood](Darktree-Wood) | <img width="238" alt="darktree_wood" src="assets/crafts/darktree_wood.png">|
 

@@ -1,6 +1,6 @@
 # Whitetree Chestboat
 
-| This item is used as any wooden chestboat and is crafted from [whitetree boat](Whitetree-Boat). | <img width="100" alt="whitetree chestboat" src="assets/crafts/whitetree_chestboat.png"> |
+| This item is used as any wooden chestboat and is crafted from [whitetree boat](Whitetree-Boat). | <img width="100" alt="whitetree chestboat" src="assets/items/whitetree_chestboat.png"> |
 | - | - |
 
 ## Obtaining
@@ -9,7 +9,7 @@ When a whitetree chestboat is broken, it drops an item of whitetree chestboat.
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree boat](Whitetree-Boat). |<img width="239" alt="whitetree_chestboat" src="assets/crafts/whitetree_chestboat.png"> |
+| Crafted from [whitetree boat](Whitetree-Boat). |<img width="239" alt="whitetree_chestboat" src="assets/items/whitetree_chestboat.png"> |
 
 ## Usage
 

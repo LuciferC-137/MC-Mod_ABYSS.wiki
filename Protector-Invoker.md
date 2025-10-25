@@ -1,6 +1,6 @@
 # Protector Invoker
 
-| The Protector Invoker is a special block that is used to summon a [Protector](Protector). | ![protector_invoker](assets/crafts/protector_invoker.png)|
+| The Protector Invoker is a special block that is used to summon a [Protector](Protector). | ![protector_invoker](assets/blocks/protector_invoker.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,9 +16,9 @@ This block is always dropped when broken.
 
 | Crafts | |
 | - | - |
-| Crafted from a [pure vessel](Pure-Vessel), [darksticks](Darkstick) and [whitetree planks](Whitetree-Planks) | <img width="240" alt="protector_invoker" src="assets/crafts/protector_invoker.png"> |
+| Crafted from a [pure vessel](Pure-Vessel), [darksticks](Darkstick) and [whitetree planks](Whitetree-Planks) | <img width="240" alt="protector_invoker" src="assets/blocks/protector_invoker.png"> |
 
-| Item model | <img width="100" alt="protector invoker" src="assets/crafts/protector_invoker.png">|
+| Item model | <img width="100" alt="protector invoker" src="assets/blocks/protector_invoker.png">|
 | - | - |
 
 ## Usage
@@ -27,6 +27,6 @@ Using a [protector heart](Protector-Heart) on this block will place the heart in
 
 ## Protector Next to its Invoker
 
-<img width="640" alt="protector_and_invoker" src="assets/crafts/protector_invoker.png">
+<img width="640" alt="protector_and_invoker" src="assets/blocks/protector_invoker.png">
 
 

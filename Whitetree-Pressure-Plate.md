@@ -1,6 +1,6 @@
 # Whitetree Pressure Plate
 
-| Whitetree Pressure Plates act like wooden pressure plates and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_pressure_plate](assets/blocks/whitetree_pressure_plate.png)|
+| Whitetree Pressure Plates act like wooden pressure plates and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_pressure_plate](assets/crafts/whitetree_pressure_plate.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree planks](Whitetree-Planks) | <img width="238" alt="whitetree_pressure_plate" src="assets/blocks/whitetree_pressure_plate.png">|
+| Crafted from [whitetree planks](Whitetree-Planks) | <img width="238" alt="whitetree_pressure_plate" src="assets/crafts/whitetree_pressure_plate.png">|
 
 
 ## Usage

@@ -1,6 +1,6 @@
 # Darktree Door
 
-| Darktree doors are like any other wood door and are crafted from [darktree planks](Darktree-Planks). |![darktree_door](assets/blocks/darktree_door.png)|
+| Darktree doors are like any other wood door and are crafted from [darktree planks](Darktree-Planks). |![darktree_door](assets/crafts/darktree_door.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -17,7 +17,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [darktree planks](Darktree-Planks) |<img width="239" alt="darktree_door" src="assets/blocks/darktree_door.png">|
+| Crafted from [darktree planks](Darktree-Planks) |<img width="239" alt="darktree_door" src="assets/crafts/darktree_door.png">|
 
 ## Usage
 

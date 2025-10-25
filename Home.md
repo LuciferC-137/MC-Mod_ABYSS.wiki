@@ -28,10 +28,10 @@ Will you choose to fight the darkness or to become a part of it ?
 
 ## Mod Versions
 
-| [First Release](First-Release) | 1.0 |
+| [First Release](patch/First-Release.md) | 1.0 |
 | - | - |
 
-[See all patch notes](Patch-Notes)
+[See all patch notes](patch/Patch-Notes.md)
 
 ## Specifications
 | Minecraft Version | Forge |Neoforge|

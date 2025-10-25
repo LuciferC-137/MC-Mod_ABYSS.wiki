@@ -41,7 +41,7 @@
 - Fixed Noctilure's animations
 
 ## 1.0.0
-First release update! The first release comes with exciting [new content](First-Release)!
+First release update! The first release comes with exciting [new content](First-Release.md)!
 
 # Beta
 

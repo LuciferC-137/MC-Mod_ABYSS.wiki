@@ -12,5 +12,5 @@ This item is obtained in [Radiance Catalyst](Radiance-Catalyst) by purifying a [
 
 | Crafts | |
 | - | - |
-| [Radiant Staff](Radiant-Staff) | <img width="238" alt="radiant_staff" src="assets/items/pure_vessel.png"> |
-| [Protector Invoker](Protector-Invoker) | <img width="240" alt="protector_invoker" src="assets/items/pure_vessel.png"> |
+| [Radiant Staff](Radiant-Staff) | <img width="238" alt="radiant_staff" src="assets/crafts/radiant_staff.png"> |
+| [Protector Invoker](Protector-Invoker) | <img width="240" alt="protector_invoker" src="assets/crafts/protector_invoker.png"> |

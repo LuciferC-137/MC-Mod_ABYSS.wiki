@@ -15,4 +15,4 @@ This fragment can be used in [Radiance Catalyst](Radiance-Catalyst) to charge 50
 
 | Crafts | |
 | - | - |
-| [Radiance Cristal](Radiance-Cristal) | <img width="237" alt="radiance_cristal" src="assets/items/radiance_fragment.png"> |
+| [Radiance Cristal](Radiance-Cristal) | <img width="237" alt="radiance_cristal" src="assets/crafts/radiance_cristal.png"> |

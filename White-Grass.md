@@ -14,7 +14,7 @@
 
 This block can be found in [white forests](White-Forest) and obtained using shears.
 
-| Item model | <img width="100" alt="white grass" src="assets/blocks/white_grass.png">|
+| Item model | <img width="100" alt="white grass" src="assets/items/white_grass.png">|
 | - | - |
 
 ## Usage

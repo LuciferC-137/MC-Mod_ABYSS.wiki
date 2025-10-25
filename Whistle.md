@@ -8,7 +8,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [Darktree Planks](Darktree-Planks)  |<img width="238" alt="whistle" src="assets/items/whistle.png" /> |
+| Crafted from [Darktree Planks](Darktree-Planks)  |<img width="238" alt="whistle" src="assets/crafts/whistle.png" /> |
 
 ## Usage
 

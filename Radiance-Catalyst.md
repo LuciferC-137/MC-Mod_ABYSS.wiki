@@ -16,7 +16,7 @@ The Radiance Catalyst always drops when broken. It also keeps its level of energ
 
 | Crafts | |
 | - | - |
-| Crafted from glass, iron ingots and [radiant core](Radiant-Core). | <img width="237" alt="radiance_catalyst" src="assets/blocks/radiance_catalyst.png">|
+| Crafted from glass, iron ingots and [radiant core](Radiant-Core). | <img width="237" alt="radiance_catalyst" src="assets/crafts/radiance_catalyst.png">|
 
 
 ## Usage
@@ -32,20 +32,20 @@ When the catalyst is at maximum energy, it emits radiance particles. When it is 
 | Energy | | Value |
 | - | - | - |
 | Maximum | | 1000 |
-| [Radiance Fragment](Radiance-fragment) | <img width="50" alt="radiance fragment" src="assets/blocks/radiance_catalyst.png">| 50 |
-| [Radiance Cristal](Radiance-Cristal) | <img width="50" alt="radiance cristal" src="assets/blocks/radiance_catalyst.png">| 250 |
+| [Radiance Fragment](Radiance-fragment) | <img width="50" alt="radiance fragment" src="assets/items/radiance_fragment.png">| 50 |
+| [Radiance Cristal](Radiance-Cristal) | <img width="50" alt="radiance cristal" src="assets/items/radiance_cristal.png">| 250 |
 
 ### Item purification
 
 | Item | | Energy Cost | Result | |
 | - | - | - | - | - |
-| [Corrupted Essence](Corrupted-Essence) | <img width="50" alt="corrupted_essence" src="assets/blocks/radiance_catalyst.png"> | 100 | [Pure Essence](Pure-Essence) | <img width="50" alt="pure essence" src="assets/blocks/radiance_catalyst.png"> |
-| [Warden Heart](Warden-Heart) | <img width="50" alt="warden heart" src="assets/blocks/radiance_catalyst.png"> | 900 | [Protector Heart](Protector-Heart) | <img width="50" alt="protector heart" src="assets/blocks/radiance_catalyst.png"> |
-| [Corrupted Vessel](Corrupted-Vessel) | <img width="50" alt="corrupted vessel" src="assets/blocks/radiance_catalyst.png"> | 100 | [Pure Vessel](Pure-Vessel) | <img width="50" alt="pure vessel" src="assets/blocks/radiance_catalyst.png"> |
-| [Dying Protector Heart](Dying-Protector-Heart) | <img width="50" alt="dying protector heart" src="assets/blocks/radiance_catalyst.png"> | 600 | [Protector Heart](Protector-Heart) |<img width="50" alt="protector heart" src="assets/blocks/radiance_catalyst.png"> |
+| [Corrupted Essence](Corrupted-Essence) | <img width="50" alt="corrupted_essence" src="assets/items/corrupted_essence.png"> | 100 | [Pure Essence](Pure-Essence) | <img width="50" alt="pure essence" src="assets/items/pure_essence.png"> |
+| [Warden Heart](Warden-Heart) | <img width="50" alt="warden heart" src="assets/items/warden_heart.png"> | 900 | [Protector Heart](Protector-Heart) | <img width="50" alt="protector heart" src="assets/items/protector_heart.png"> |
+| [Corrupted Vessel](Corrupted-Vessel) | <img width="50" alt="corrupted vessel" src="assets/items/corrupted_vessel.png"> | 100 | [Pure Vessel](Pure-Vessel) | <img width="50" alt="pure vessel" src="assets/items/pure_vessel.png"> |
+| [Dying Protector Heart](Dying-Protector-Heart) | <img width="50" alt="dying protector heart" src="assets/items/dying_protector_heart.png"> | 600 | [Protector Heart](Protector-Heart) |<img width="50" alt="protector heart" src="assets/items/protector_heart.png"> |
 
 ## Radiance Catalyst Menu
 
-<img width="334" alt="radiance_catalyst_menu" src="assets/blocks/radiance_catalyst.png">
+<img width="334" alt="radiance_catalyst_menu" src="assets/screenshots/radiance_catalyst_menu.png">
 
 _radiance catalyst menu fully charged_

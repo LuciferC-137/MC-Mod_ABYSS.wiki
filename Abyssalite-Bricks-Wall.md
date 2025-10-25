@@ -15,8 +15,8 @@
 | Crafts | |
 | - | - |
 | Crafted from the [abyssalite bricks](Abyssalite-Bricks) |<img width="238" alt="bricks_to_wall" src="assets/crafts/bricks_to_wall.png">|
-| From the [abyssalite bricks](Abyssalite-Bricks) in a stone cutter | <img width="298" alt="bricks_stone_cutting" src="assets/crafts/bricks_to_wall.png">|
-| From the [abyssalite](Abyssalite) in a stone cutter |<img width="299" alt="abyssalite_stone_cutting" src="assets/crafts/bricks_to_wall.png">|
+| From the [abyssalite bricks](Abyssalite-Bricks) in a stone cutter | <img width="298" alt="bricks_stone_cutting" src="assets/crafts/bricks_stone_cutting.png">|
+| From the [abyssalite](Abyssalite) in a stone cutter |<img width="299" alt="abyssalite_stone_cutting" src="assets/crafts/abyssalite_stone_cutting.png">|
 
 ## Usage
 

@@ -11,4 +11,4 @@ Mining [Deepcristal](Deepcristal) drops between 1 and 2 deep fragments (+1 per l
 
 | Crafts | |
 | - | - |
-| [Deepcristal](Deepcristal) | <img width="236" alt="deepcristal" src="assets/items/deep_fragment.png"> |
+| [Deepcristal](Deepcristal) | <img width="236" alt="deepcristal" src="assets/crafts/deepcristal.png"> |

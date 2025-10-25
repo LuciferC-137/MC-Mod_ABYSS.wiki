@@ -7,7 +7,7 @@
 | durability | 2031 | 
 
 
-| Item Model | <img width="100" alt="Abyssal Scythe" src="assets/crafts/abyssal_scythe.png" /> |
+| Item Model | <img width="100" alt="Abyssal Scythe" src="assets/items/abyssal_scythe.png" /> |
 | - | - |
 
 ## Obtaining

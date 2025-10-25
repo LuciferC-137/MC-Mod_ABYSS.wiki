@@ -16,8 +16,8 @@
 | - | - |
 | From [abyssalite bricks](Abyssalite-Bricks)|<img width="241" alt="bricks_to_stairs" src="assets/crafts/bricks_to_stairs.png">
 t |
-| From the [abyssalite bricks](Abyssalite-Bricks) in a stone cutter | <img width="298" alt="bricks_stone_cutting" src="assets/crafts/bricks_to_stairs.png">|
-| From the [abyssalite](Abyssalite) in a stone cutter |<img width="299" alt="abyssalite_stone_cutting" src="assets/crafts/bricks_to_stairs.png">|
+| From the [abyssalite bricks](Abyssalite-Bricks) in a stone cutter | <img width="298" alt="bricks_stone_cutting" src="assets/crafts/bricks_stone_cutting.png">|
+| From the [abyssalite](Abyssalite) in a stone cutter |<img width="299" alt="abyssalite_stone_cutting" src="assets/crafts/abyssalite_stone_cutting.png">|
 
 ## Usage
 

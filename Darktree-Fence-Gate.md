@@ -1,6 +1,6 @@
 # Darktree Fence Gate
 
-| Darktree fence gate are like any other fence gate and crafted from [darktree planks](Darktree-Planks). |![darktree_fence_gate](assets/crafts/darktree_fence_gate.png)|
+| Darktree fence gate are like any other fence gate and crafted from [darktree planks](Darktree-Planks). |![darktree_fence_gate](assets/blocks/darktree_fence_gate.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe

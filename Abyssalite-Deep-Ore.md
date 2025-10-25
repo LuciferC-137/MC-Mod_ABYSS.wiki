@@ -1,6 +1,6 @@
 # Abyssalite Deep Ore
 
-| This block is the ore of [deepcristal](Deepcristal), found at the bottom of the [abyss](Abyss-Dimension).|<img width="290" alt="bricks_stone_cutting" src="assets/crafts/bricks_stone_cutting.png">|
+| This block is the ore of [deepcristal](Deepcristal), found at the bottom of the [abyss](Abyss-Dimension).|<img width="290" alt="deep_ore" src="assets/blocks/abyssalite_deep_ore.png">|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe

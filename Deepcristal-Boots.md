@@ -1,6 +1,6 @@
 # Deepcristal Boots
 
-| Deepcristal Boots are crafted from [deep ingots](Deep-Ingots) | <img width="100" alt="deepcristal boots" src="assets/crafts/deepcristal_boots.png"> |
+| Deepcristal Boots are crafted from [deep ingots](Deep-Ingots) | <img width="100" alt="deepcristal boots" src="assets/items/deepcristal_boots.png"> |
 | - | - |
 
 

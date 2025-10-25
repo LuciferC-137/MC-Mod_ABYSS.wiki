@@ -22,6 +22,6 @@ Decorative block used to obtain other cracked variants.
 
 | Crafts | |
 | - | - |
-| [Cracked Abyssalite Bricks Slab](Cracked-Abyssalite-Bricks-Slab) | <img width="239" alt="cracked_abyssalite_bricks_slab" src="assets/crafts/cracked_brick_furnace.png">|
-| [Cracked Abyssalite Bricks Stairs](Cracked-Abyssalite-Bricks-Stairs) | <img width="237" alt="cracked_abyssalite_bricks_stairs" src="assets/crafts/cracked_brick_furnace.png">|
-| [Cracked Abyssalite Bricks Wall](Cracked-Abyssalite-Bricks-Wall) |<img width="236" alt="cracked_abyssalite_bricks_wall" src="assets/crafts/cracked_brick_furnace.png"> |
+| [Cracked Abyssalite Bricks Slab](Cracked-Abyssalite-Bricks-Slab) | <img width="239" alt="cracked_abyssalite_bricks_slab" src="assets/crafts/cracked_abyssalite_bricks_slab.png">|
+| [Cracked Abyssalite Bricks Stairs](Cracked-Abyssalite-Bricks-Stairs) | <img width="237" alt="cracked_abyssalite_bricks_stairs" src="assets/crafts/cracked_abyssalite_bricks_stairs.png">|
+| [Cracked Abyssalite Bricks Wall](Cracked-Abyssalite-Bricks-Wall) |<img width="236" alt="cracked_abyssalite_bricks_wall" src="assets/crafts/cracked_abyssalite_bricks_wall.png"> |

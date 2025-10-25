@@ -14,7 +14,7 @@
 
 Dropped from [whitetree leaves](Whitetree-Leaves) with a 5% chance (6.25% with Fortune I, 8,33% with Fortune II and 10% with Fortune III)
 
-| Item model |<img width="100" alt="whitetree sapling" src="assets/blocks/whitetree_sapling.png">|
+| Item model |<img width="100" alt="whitetree sapling" src="assets/items/whitetree_sapling.png">|
 | - | - |
 
 ## Usage

@@ -19,5 +19,5 @@ Obtained in [White Forest](White-Forest).
 | Crafts | |
 | - | - |
 | Used to obtain [whitetree planks](Whitetree-Planks)| <img width="237" alt="whitetree_planks" src="assets/crafts/whitetree_planks.png">|
-| Used to craft [whitetree wood](Whitetree-Wood) | <img width="237" alt="whitetree_wood" src="assets/crafts/whitetree_planks.png">|
+| Used to craft [whitetree wood](Whitetree-Wood) | <img width="237" alt="whitetree_wood" src="assets/crafts/whitetree_wood.png">|
 

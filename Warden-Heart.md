@@ -1,6 +1,6 @@
 # Warden Heart
 
-| The Warden Heart is dropped when a warden is killed. It is used to obtain [corrupted essence](Corrupted-Essence) | <img width="100" alt="warden heart" src="assets/crafts/warden_heart.png">|
+| The Warden Heart is dropped when a warden is killed. It is used to obtain [corrupted essence](Corrupted-Essence) | <img width="100" alt="warden heart" src="assets/items/warden_heart.png">|
 | - | - |
 
 ## Obtaining
@@ -21,6 +21,6 @@ This Laser deals 38 damage, has a radius of 3 blocks around its center and a len
 
 | Crafts | |
 | - | - |
-| Used to obtain [corrupted essence](Corrupted-Essence) |<img width="239" alt="corrupted_essence" src="assets/crafts/warden_heart.png">  |
+| Used to obtain [corrupted essence](Corrupted-Essence) |<img width="239" alt="corrupted_essence" src="assets/crafts/corrupted_essence.png">  |
 
 The Warden Heart can also be purified in a [Radiance Catalyst](Radiance-Catalyst) for a cost of 900 energies to obtain a [Protector Heart](Protector-Heart).

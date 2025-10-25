@@ -1,6 +1,6 @@
 # Corruption Vessel
 
-| The Corruption Vessel is given to a player wearing a full deepcristal armor. | <img width="200" alt="Corruption Vessel" src="assets/items/corrupted_vessel.png"> |
+| The Corruption Vessel is given to a player wearing a full deepcristal armor. | <img width="200" alt="Corruption Vessel" src="assets/effects/corruption.png"> |
 | - | - |
 
 ## Trigger
@@ -9,4 +9,4 @@ This effect triggers when a player wears all pieces of the Deepcristal Armor.
 
 ## Effect
 
-This effect has no effect for now.
+This effect allow the player to shoot warden laser when right-clicking with a [Warden Heart](Warden-Heart) in hand.

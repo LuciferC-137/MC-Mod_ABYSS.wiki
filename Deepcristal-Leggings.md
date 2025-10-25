@@ -1,6 +1,6 @@
 # Deepcristal Leggings
 
-| Deepcristal Leggings are crafted from [deep ingots](Deep-Ingots) | <img width="100" alt="deepcristal leggings" src="assets/crafts/deepcristal_leggings.png"> |
+| Deepcristal Leggings are crafted from [deep ingots](Deep-Ingots) | <img width="100" alt="deepcristal leggings" src="assets/items/deepcristal_leggings.png"> |
 | - | - |
 
 

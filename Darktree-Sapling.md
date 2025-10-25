@@ -14,7 +14,7 @@
 
 Dropped from [darktree leaves](Darktree-Leaves) with a 5% chance (6.25% with Fortune I, 8,33% with Fortune II and 10% with Fortune III)
 
-| Item model |<img width="100" alt="darktree sapling" src="assets/blocks/darktree_sapling.png">|
+| Item model |<img width="100" alt="darktree sapling" src="assets/items/darktree_sapling.png">|
 | - | - |
 
 ## Usage

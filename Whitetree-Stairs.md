@@ -13,7 +13,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree planks](Whitetree-Planks). |<img width="239" alt="whitetree_stairs" src="assets/blocks/whitetree_stairs.png"> |
+| Crafted from [whitetree planks](Whitetree-Planks). |<img width="239" alt="whitetree_stairs" src="assets/crafts/whitetree_stairs.png"> |
 
 
 ## Usage

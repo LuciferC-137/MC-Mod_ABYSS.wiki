@@ -14,7 +14,7 @@
 
 This block can be found in [deep forests](Deep-Forest). It can drop between zero and two deepflowers item.
 
-| Item model |<img width="100" alt="deepflower" src="assets/blocks/deepflower.png">|
+| Item model |<img width="100" alt="deepflower" src="assets/items/deepflower.png">|
 | - | - |
 
 ## Usage

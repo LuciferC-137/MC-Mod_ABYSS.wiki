@@ -7,7 +7,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [radiance ingots](Radiance-Ingots). | <img width="238" alt="radiance_cristal_boots" src="assets/items/radiance_boots.png">|
+| Crafted from [radiance ingots](Radiance-Ingots). | <img width="238" alt="radiance_cristal_boots" src="assets/crafts/radiance_cristal_boots.png">|
 
 ## Usage
 

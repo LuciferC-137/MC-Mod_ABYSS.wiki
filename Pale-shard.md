@@ -15,6 +15,6 @@ Mining [Pale Cristal](Pale-Cristal) drops between 1 and 2 pale shards (+1 per le
 
 | Crafts | |
 | - | - |
-| [Pale Cristal Block](Pale-cristal-Block) | <img width="238" alt="pale_block" src="assets/items/pale_fragment.png"> |
-| [Pale Cristal](Pale-Cristal) | <img width="238" alt="pale_cristal" src="assets/items/pale_fragment.png"> |
-| [Black Lantern](Black-Lantern) | <img width="236" alt="black_lantern" src="assets/items/pale_fragment.png"> |
+| [Pale Cristal Block](Pale-cristal-Block) | <img width="238" alt="pale_block" src="assets/crafts/pale_block.png"> |
+| [Pale Cristal](Pale-Cristal) | <img width="238" alt="pale_cristal" src="assets/crafts/pale_cristal.png"> |
+| [Black Lantern](Black-Lantern) | <img width="236" alt="black_lantern" src="assets/crafts/black_lantern.png"> |

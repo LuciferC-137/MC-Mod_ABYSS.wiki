@@ -15,4 +15,4 @@ When consumed, it restores 2 points of hunger, has a saturation of 0.2 and gives
 
 | Crafts | |
 | - | - |
-| [Noctilure Treat](Noctilure-Treat) | <img width="237" alt="noctilure_treat" src="assets/items/deepfruit.png"> |
+| [Noctilure Treat](Noctilure-Treat) | <img width="237" alt="noctilure_treat" src="assets/crafts/noctilure_treat.png"> |

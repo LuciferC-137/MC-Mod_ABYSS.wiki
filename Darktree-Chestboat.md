@@ -9,7 +9,7 @@ When a darktree chestboat is broken, it drops an item of darktree chestboat.
 
 | Crafts | |
 | - | - |
-| Crafted from [darktree boat](Darktree-boat). | <img width="239" alt="darktree_chestboat" src="assets/items/darktree_chestboat.png">|
+| Crafted from [darktree boat](Darktree-boat). | <img width="239" alt="darktree_chestboat" src="assets/crafts/darktree_chestboat.png">|
 
 ## Usage
 

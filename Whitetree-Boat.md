@@ -9,7 +9,7 @@ When a whitetree boat is broken, it drops an item of whitetree boat.
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree planks](Whitetree-Planks). |<img width="239" alt="whitetree_boat" src="assets/items/whitetree_boat.png"> |
+| Crafted from [whitetree planks](Whitetree-Planks). |<img width="239" alt="whitetree_boat" src="assets/crafts/whitetree_boat.png"> |
 
 ## Usage
 
@@ -17,4 +17,4 @@ When this item is used, it will place a whitetree boat.
 
 | Crafts | |
 | - | - |
-| [Whitetree Chestboat](Whitetree-Chestboat) | <img width="239" alt="whitetree_chestboat" src="assets/items/whitetree_boat.png">|
+| [Whitetree Chestboat](Whitetree-Chestboat) | <img width="239" alt="whitetree_chestboat" src="assets/crafts/whitetree_chestboat.png">|

@@ -16,10 +16,10 @@ This block is generated naturally in the [Cristal Caves](Cristal-Cave).
 
 | Crafts | |
 | - | - |
-| Crafted from echo shards |<img width="236" alt="echo_block" src="assets/blocks/echo_block.png"> |
+| Crafted from echo shards |<img width="236" alt="echo_block" src="assets/crafts/echo_block.png"> |
 
 ## Usage
 
 | Crafts | |
 | - | - |
-| Used to obtain echo shards | <img width="238" alt="echo_shard" src="assets/blocks/echo_block.png"> |
+| Used to obtain echo shards | <img width="238" alt="echo_shard" src="assets/crafts/echo_shard.png"> |

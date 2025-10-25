@@ -9,7 +9,7 @@ When a whitetree chestboat is broken, it drops an item of whitetree chestboat.
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree boat](Whitetree-Boat). |<img width="239" alt="whitetree_chestboat" src="assets/items/whitetree_chestboat.png"> |
+| Crafted from [whitetree boat](Whitetree-Boat). |<img width="239" alt="whitetree_chestboat" src="assets/crafts/whitetree_chestboat.png"> |
 
 ## Usage
 

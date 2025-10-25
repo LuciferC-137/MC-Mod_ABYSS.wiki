@@ -7,11 +7,11 @@
 
 | Crafts | |
 | - | - |
-| Crafted from glass, [pale fragments](Pale-fragment) and [corrupted essence](Corrupted-Essence). | <img width="238" alt="corrupted_vessel" src="assets/items/corrupted_vessel.png">|
+| Crafted from glass, [pale fragments](Pale-fragment) and [corrupted essence](Corrupted-Essence). | <img width="238" alt="corrupted_vessel" src="assets/crafts/corrupted_vessel.png">|
 
 ## Usage
 
 | Crafts | |
 | - | - |
-|[Abyss Diver](Abyss-Diver) | <img width="238" alt="abyss_diver" src="assets/items/corrupted_vessel.png"> |
-| [Wind Whisperer](Wind-Whisperer) | <img width="238" alt="wind_whisperer" src="assets/items/corrupted_vessel.png"> |
+|[Abyss Diver](Abyss-Diver) | <img width="238" alt="abyss_diver" src="assets/crafts/abyss_diver.png"> |
+| [Wind Whisperer](Wind-Whisperer) | <img width="238" alt="wind_whisperer" src="assets/crafts/wind_whisperer.png"> |

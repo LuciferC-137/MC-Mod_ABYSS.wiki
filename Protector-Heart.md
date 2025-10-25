@@ -7,7 +7,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [pure essence](Pure-Essence) | <img width="238" alt="protector_heart" src="assets/items/protector_heart.png"> |
+| Crafted from [pure essence](Pure-Essence) | <img width="238" alt="protector_heart" src="assets/crafts/protector_heart.png"> |
 
 This heart can also be obtained by purifying a Warden Heart inside of a [Radiance Catalyst](Radiance-Catalyst) for a cost of 900 energies.
 

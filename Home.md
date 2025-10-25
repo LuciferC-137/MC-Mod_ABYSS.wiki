@@ -1,5 +1,5 @@
  # DIVE INTO THE ABYSS WIKI
-|<img width="100" alt="showcase_1" src="https://github.com/user-attachments/assets/9b9b492d-bb08-4a7e-ae2b-a1db84434f71"> | *Welcome on the wiki of the ABYSS Minecraft mod !* |
+|<img width="100" alt="showcase_1" src="assets/logo/Logo_final_gif_from_ezgif.com.gif"> | *Welcome on the wiki of the ABYSS Minecraft mod !* |
 | - | - |
 
 Those pages describe the dimension "Abyss" added through this mod and all the new features it includes.
@@ -10,7 +10,7 @@ Those pages describe the dimension "Abyss" added through this mod and all the ne
 |[Advancements](Advancements)| [Mob Effects](Mob-Effects) | [Weather Events](Weather-Events) | [Paintings](Paintings) | [Enchantments](Enchantments) | [Musics](Musics)|
 | - | - | - | - | - | - |
 
-<img width="790" alt="showcase_1" src="https://github.com/user-attachments/assets/e1f28834-b403-4a2b-87b4-a2ba25d0a15a">
+<img width="790" alt="showcase_1" src="assets/logo/mod_showcase_full.png">
 
 
 This mod adds a new dimension revolving around the ancient city ambiance, adding unique lore and
@@ -42,10 +42,11 @@ Will you choose to fight the darkness or to become a part of it ?
 | 1.20.6 | :white_check_mark: | :x: |
 | 1.20.4 | :white_check_mark: | :x: |
 
-**WARNING**: Only Abyss $\geq$ 1.0.3 for Neoforge 1.21.1 supports Minecraft servers. You can still play on local networks with other versions of the mod.
+**IMPORTANT**
+- Version 1.1.0 of Dive Into the Abyss will only be available for forge 1.21.1.
+- New updates of the mods will only be released on *Neoforge* from now on.
 
-**DISCLAIMER** Version 1.1.0 of Dive Into the Abyss will only be available for forge 1.21.1.
-New updates of the mods will only be released on *Neoforge* from now on.
+**SERVER COMPATIBILITY**: Only Abyss $\geq$ 1.0.3 for Neoforge 1.21.1 supports Minecraft servers. You can still play on local networks with other versions of the mod.
 
 **Available langages**: English ; Français
 

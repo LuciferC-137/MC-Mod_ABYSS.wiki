@@ -1,6 +1,6 @@
 # Whitetree Fence
 
-| Whitetree Fence is a fence crafted from [whitetree planks](Whitetree-Planks). |![whitetree_fence](assets/crafts/whitetree_fence.png)|
+| Whitetree Fence is a fence crafted from [whitetree planks](Whitetree-Planks). |![whitetree_fence](assets/blocks/whitetree_fence.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe

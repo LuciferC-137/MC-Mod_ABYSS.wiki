@@ -7,5 +7,5 @@ There are two forms of blue lightnings: the regular vanilla lightning but blue, 
 
 A blue storm can be summoned using the command `\weather thunder` or `\weather rain` in the [abyss](Abyss-Dimension). It can be stopped using `\weather clear`.
 
-<img width="800" alt="deepcristal helmet" src="assets/crafts/deepcristal_helmet.png">
+<img width="800" alt="storm" src="assets/screenshots/thunder.png">
 

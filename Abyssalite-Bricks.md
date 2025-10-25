@@ -15,12 +15,12 @@
 | Crafts  | |
 | - | - |
 | From the [abyssalite](Abyssalite) in stone-cutter | <img width="299" alt="abyssalite_stone_cutting" src="assets/crafts/abyssalite_stone_cutting.png">|
-| From the abyssalite in the crafting table | <img width="241" alt="abyssalite_to_bricks" src="assets/crafts/abyssalite_stone_cutting.png"> |
+| From the abyssalite in the crafting table | <img width="241" alt="abyssalite_to_bricks" src="assets/crafts/abyssalite_to_bricks.png"> |
 
 
 ## Usage
 
 Decorative block.
 
-| Can be used to craft other stone variants: |<img width="298" alt="bricks_stone_cutting" src="assets/crafts/abyssalite_stone_cutting.png"> |
+| Can be used to craft other stone variants: |<img width="298" alt="bricks_stone_cutting" src="assets/crafts/bricks_stone_cutting.png"> |
 | - | - |

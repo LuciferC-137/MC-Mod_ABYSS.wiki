@@ -1,6 +1,6 @@
 # Stripped Darktree Wood
 
-| Stripped Darktree Wood are decoratives wood obtained from [stripped darktree logs](Stripped-Darktree-Log). | ![stripped_darktree_wood](assets/crafts/stripped_darktree_wood.png)|
+| Stripped Darktree Wood are decoratives wood obtained from [stripped darktree logs](Stripped-Darktree-Log). | ![stripped_darktree_wood](assets/blocks/stripped_darktree_wood.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe

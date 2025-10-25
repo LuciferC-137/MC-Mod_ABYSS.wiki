@@ -16,10 +16,10 @@ This block is generated naturally in the [Cristal Caves](Cristal-Cave).
 
 | Crafts | |
 | - | - |
-| Crafted from [malachite fragments](Malachite-fragment) | <img width="237" alt="malachite_block" src="assets/blocks/malachite_block.png"> |
+| Crafted from [malachite fragments](Malachite-fragment) | <img width="237" alt="malachite_block" src="assets/crafts/malachite_block.png"> |
 
 ## Usage
 
 | Crafts | |
 | - | - |
-| Used to obtain [malachite fragments](Malachite-fragment) | <img width="237" alt="malachite_fragment" src="assets/blocks/malachite_block.png"> |
+| Used to obtain [malachite fragments](Malachite-fragment) | <img width="237" alt="malachite_fragment" src="assets/crafts/malachite_fragment.png"> |

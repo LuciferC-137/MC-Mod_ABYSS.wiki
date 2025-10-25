@@ -1,6 +1,6 @@
 # Darktree Button
 
-| Darktree buttons are like any other wood buttons and are crafted from [darktree planks](Darktree-Planks). | ![darktree_button](assets/crafts/darktree_button.png)|
+| Darktree buttons are like any other wood buttons and are crafted from [darktree planks](Darktree-Planks). | ![darktree_button](assets/blocks/darktree_button.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe

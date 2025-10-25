@@ -17,4 +17,4 @@ When consumed, this item restores 2 points of hunger, gives a saturation of 0.5 
 
 | Crafts | |
 | - | - |
-| Craft the [radiant core](Radiant-Core) | <img width="239" alt="radiant_core" src="assets/items/white_seed.png"> |
+| Craft the [radiant core](Radiant-Core) | <img width="239" alt="radiant_core" src="assets/crafts/radiant_core.png"> |

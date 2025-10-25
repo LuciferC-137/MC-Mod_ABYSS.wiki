@@ -11,4 +11,4 @@ This item is mainly obtained in a [Radiance Catalyst](Radiance-Catalyst) by puri
 
 | Crafts | |
 | - | - |
-| Used to craft a [Protector Heart](Protector-Heart) | <img width="238" alt="protector_heart" src="assets/items/pure_essence.png"> |
+| Used to craft a [Protector Heart](Protector-Heart) | <img width="238" alt="protector_heart" src="assets/crafts/pure_essence.png"> |

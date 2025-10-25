@@ -14,7 +14,7 @@
 
 This block can be found in [deep forest](Deep-Forest) and obtained using shears.
 
-| Item model | <img width="100" alt="tall dark grass" src="assets/blocks/tall_dark_grass.png">|
+| Item model | <img width="100" alt="tall dark grass" src="assets/items/tall_dark_grass.png">|
 | - | - |
 
 ## Usage

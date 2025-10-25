@@ -14,7 +14,7 @@
 
 This block can be found in [white forests](White-Forest) and are always dropped when broken.
 
-| Item model | <img width="100" alt="white torchflower" src="assets/blocks/white_torchflower.png">|
+| Item model | <img width="100" alt="white torchflower" src="assets/items/white_torchflower.png">|
 | - | - |
 
 ## Usage

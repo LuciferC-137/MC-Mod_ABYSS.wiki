@@ -25,6 +25,6 @@ The Catalyst is responsible for closing the gates and placing the [solid corrupt
 
 | Screen without crystals | Screen with crystals |
 | - | - |
-| <img width="250" alt="dysfunctionning_catalyst_menu_empty" src="assets/screenshots/dysfunctionning_catalyst_menu_empty.png">|<img width="250" alt="dysfunctionning_catalyst_menu" src="assets/screenshots/dysfunctionning_catalyst_menu_empty.png"> |
+| <img width="250" alt="dysfunctionning_catalyst_menu_empty" src="assets/screenshots/dysfunctionning_catalyst_menu_empty.png">|<img width="250" alt="dysfunctionning_catalyst_menu" src="assets/screenshots/dysfunctionning_catalyst_menu.png"> |
 
 

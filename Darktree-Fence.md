@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [darktree planks](Darktree-Planks) |<img width="239" alt="darktree_fence" src="assets/blocks/darktree_fence.png">|
+| Crafted from [darktree planks](Darktree-Planks) |<img width="239" alt="darktree_fence" src="assets/crafts/darktree_fence.png">|
 
 ## Usage
 

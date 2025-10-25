@@ -16,6 +16,6 @@ This effect deals 1 damage every second to the entity, +1 damage per level of ef
 When a player has this effect, an overlay fades in on the screen, then twinkles.
 
 ### Corrupted Overlay
-<img width="400" alt="Corrupted_effect" src="assets/effects/corrupted.png">
+<img width="400" alt="Corrupted_effect" src="assets/misc/corruption_outline_screen.png">
 
 

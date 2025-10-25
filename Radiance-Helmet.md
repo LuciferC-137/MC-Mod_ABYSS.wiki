@@ -7,7 +7,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [radiance ingots](Radiance-Ingots). | <img width="238" alt="radiance_cristal_helmet" src="assets/items/radiance_helmet.png"> |
+| Crafted from [radiance ingots](Radiance-Ingots). | <img width="238" alt="radiance_cristal_helmet" src="assets/crafts/radiance_cristal_helmet.png"> |
 
 ## Usage
 

@@ -22,4 +22,4 @@ This block is generated naturally in the [Cristal Caves](Cristal-Cave).
 
 | Crafts | |
 | - | - |
-| Used to obtain [pale shards](Pale-shard) | <img width="237" alt="pale_shard" src="assets/crafts/pale_block.png"> |
+| Used to obtain [pale shards](Pale-shard) | <img width="237" alt="pale_shard" src="assets/crafts/pale_shard.png"> |

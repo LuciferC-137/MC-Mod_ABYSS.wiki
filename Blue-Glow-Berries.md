@@ -13,4 +13,4 @@ When consumed, this item restores 4 points of hunger, gives a saturation of 3 an
 
 | Crafts | |
 | - | - |
-| Craft the [noctilure treat](Noctilure-Treat) | <img width="237" alt="noctilure_treat" src="assets/items/blue_glow_berries.png"> |
+| Craft the [noctilure treat](Noctilure-Treat) | <img width="237" alt="noctilure_treat" src="assets/crafts/noctilure_treat.png"> |

@@ -24,4 +24,4 @@ Decorative block. Randomly blinks, changing texture and light level.
 
 | Lit | Not lit |
 | - | - |
-| ![black_lantern_lit](assets/blocks/black_lantern_lit.png)| ![black_lantern](assets/crafts/black_lantern.png) |
+| ![black_lantern_lit](assets/blocks/black_lantern_lit.png)| ![black_lantern](assets/blocks/black_lantern.png) |

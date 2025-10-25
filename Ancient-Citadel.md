@@ -29,30 +29,30 @@ Many [Soul Spawners](Soul-Spawner) can be found in the Ancient Laboratory.
 ### Librairy
 
 
-<img width="290" alt="librairy" src="assets/structures/ancient_laboratory.png">
+<img width="290" alt="librairy" src="assets/structures/librairy.png>
 
 The Librairy is a part of the Ancient Citadel can can randomly generate. Inside, chests with interesting loot are found, such as crystals, enchanted books, diamonds tools and armors, corrupted essence, enchanted golden apple, etc.
 
 ### Tesseract
 
-<img width="290" alt="tesseract" src="assets/structures/ancient_laboratory.png">
+<img width="290" alt="tesseract" src="assets/structures/tesseract.png">
 
 The tesseract is a container for many crystals. It has many radiance and deep crystals inside it, but it is also filled with corruption. Some black lantern around it can be replaced by [Soul Spawners](Soul-Spawner).
 
 ### Hall of Glass
 
-<img width="290" alt="hall_of_glass" src="assets/structures/ancient_laboratory.png">
+<img width="290" alt="hall_of_glass" src="assets/structures/hall_of_glass.png">
 
 The Hall of glass is an interesting part of the Ancient Citadel that can randomly generate. It contains a variety of different modules, one among which is a lectern with some story about the ancients. In the center of the Hall of glass, a [Wind Whisperer](Wind-Whisperer) can always be found.
 
 ### Crystal Ring
 
-<img width="290" alt="crystal_ring" src="assets/structures/ancient_laboratory.png">
+<img width="290" alt="crystal_ring" src="assets/structures/crystal_ring.png">
 
 The crystal ring is a massive multicolored structure around which a ring drain power from it. The crystal tower is filled with [liquid corruption](Liquid-Corruption), and some [radiance cristals](Radiance-Cristal) or [deepcristals](Deepcristal) can be found on it.
 
 ### Hothouse
 
-<img width="290" alt="hothouse" src="assets/structures/ancient_laboratory.png">
+<img width="290" alt="hothouse" src="assets/structures/hothouse.png">
 
 The Hothouse is a half-sphere containing trees and vegetation. The crystal in its center is deeply corrupted, being filled with [liquid corruption](Liquid-Corruption) flowing from it. You can find some power crystals there ([deepcristal](Deepcristal) or [radiance cristal](Radiance-Cristal)).

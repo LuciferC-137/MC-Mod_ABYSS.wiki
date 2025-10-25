@@ -3,7 +3,7 @@
 | The wind whisperer is a block that displays messages in the chat from the "Wind" and gives the player quotes about the story of the [abyss](Abyss-Dimension).| ![WindWhisperer](assets/blocks/windwhisperer.png) |
 | - | - |
 
-| Item model | <img width="100" alt="wind whisperer" src="assets/crafts/wind_whisperer.png">  |
+| Item model | <img width="100" alt="wind whisperer" src="assets/items/wind_whisperer.png">  |
 | - | - |
 
 ## Obtaining

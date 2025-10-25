@@ -1,6 +1,6 @@
 # Darktree Wood
 
-| Darktree Wood is crafted from [darktree logs](Darktree-Log). | ![darktree_wood](assets/crafts/darktree_wood.png)|
+| Darktree Wood is crafted from [darktree logs](Darktree-Log). | ![darktree_wood](assets/blocks/darktree_wood.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe

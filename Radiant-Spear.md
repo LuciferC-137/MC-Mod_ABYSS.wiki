@@ -7,7 +7,7 @@
 | durability | 2031 | 
 
 
-| Item Model | <img width="100" alt="Radiant Spear" src="assets/crafts/radiant_spear.png" /> |
+| Item Model | <img width="100" alt="Radiant Spear" src="assets/items/radiant_spear.png" /> |
 | - | - |
 
 ## Obtaining

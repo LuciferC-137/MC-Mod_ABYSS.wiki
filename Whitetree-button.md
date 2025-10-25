@@ -1,6 +1,6 @@
 # Whitetree button
 
-| Whitetree button act like any other wooden button and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_button](assets/crafts/whitetree_button.png)|
+| Whitetree button act like any other wooden button and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_button](assets/blocks/whitetree_button.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe

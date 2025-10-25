@@ -1,6 +1,6 @@
 # Noctilure
 
-| Noctilures are great birds living in the [abyss](general/Abyss-Dimension.md). They are quiet, but defend themselves if they must. They can be tamed and ride to fly on their back. |![Noctilure](assets/mobs/noctilure.png) |
+| Noctilures are great birds living in the [abyss](general/Abyss-Dimension.md). They are quiet, but defend themselves if they must. They can be tamed and ride to fly on their back. |![Noctilure](../assets/mobs/noctilure.png) |
 | - | - |
 | | Health: 30
 | | Damage: 2
@@ -42,5 +42,5 @@ Noctilures can dash when they fly. Use the **Sprint key** _(`SHIFT` by default)_
 
 **Noctilure's energy bar**
 
-<img width="559" alt="noctilure_sprint_bar" src="assets/screenshots/noctilure_sprint_bar.png">
+<img width="559" alt="noctilure_sprint_bar" src="../assets/screenshots/noctilure_sprint_bar.png">
 

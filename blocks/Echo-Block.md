@@ -1,6 +1,6 @@
 # Echo Block
 
-| Echo Block is a crystal block found in the [Cristal Caves](../biomes/Cristal-Cave.md). |![echo_block](assets/blocks/echo_block.png) |
+| Echo Block is a crystal block found in the [Cristal Caves](../biomes/Cristal-Cave.md). |![echo_block](../assets/blocks/echo_block.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,10 +16,10 @@ This block is generated naturally in the [Cristal Caves](../biomes/Cristal-Cave.
 
 | Crafts | |
 | - | - |
-| Crafted from echo shards |<img width="236" alt="echo_block" src="assets/crafts/echo_block.png"> |
+| Crafted from echo shards |<img width="236" alt="echo_block" src="../assets/crafts/echo_block.png"> |
 
 ## Usage
 
 | Crafts | |
 | - | - |
-| Used to obtain echo shards | <img width="238" alt="echo_shard" src="assets/crafts/echo_shard.png"> |
+| Used to obtain echo shards | <img width="238" alt="echo_shard" src="../assets/crafts/echo_shard.png"> |

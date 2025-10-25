@@ -1,6 +1,6 @@
 # White Seed
 
-| The White seed is a food that gives a short regeneration effect when consumed and is used to craft the [radiant core](Radiant-Core.md). | <img width="100" alt="white seed" src="assets/items/white_seed.png">|
+| The White seed is a food that gives a short regeneration effect when consumed and is used to craft the [radiant core](Radiant-Core.md). | <img width="100" alt="white seed" src="../assets/items/white_seed.png">|
 | - | - |
 
 ## Obtaining
@@ -17,4 +17,4 @@ When consumed, this item restores 2 points of hunger, gives a saturation of 0.5 
 
 | Crafts | |
 | - | - |
-| Craft the [radiant core](Radiant-Core.md) | <img width="239" alt="radiant_core" src="assets/crafts/radiant_core.png"> |
+| Craft the [radiant core](Radiant-Core.md) | <img width="239" alt="radiant_core" src="../assets/crafts/radiant_core.png"> |

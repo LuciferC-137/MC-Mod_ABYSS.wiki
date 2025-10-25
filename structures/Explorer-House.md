@@ -1,6 +1,6 @@
 # Explorer House
 
-| The Explorer House is an abandonned structure with very valuable loot inside, with two sculk shrieker inside. |<img width="275" alt="ExplorerHouse" src="assets/structures/explorerhouse.png">|
+| The Explorer House is an abandonned structure with very valuable loot inside, with two sculk shrieker inside. |<img width="275" alt="ExplorerHouse" src="../assets/structures/explorerhouse.png">|
 | - | - |
 
 ## Generation

@@ -1,6 +1,6 @@
 # Darktree Pressure Plate
 
-| Darktree pressure plates are like any other wood pressure plates, and crafted from [darktree planks](Darktree-Planks.md). | ![darktree_pressure_plate](assets/blocks/darktree_pressure_plate.png)|
+| Darktree pressure plates are like any other wood pressure plates, and crafted from [darktree planks](Darktree-Planks.md). | ![darktree_pressure_plate](../assets/blocks/darktree_pressure_plate.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [darktree planks](Darktree-Planks.md) | <img width="237" alt="darktree_pressure_plate" src="assets/crafts/darktree_pressure_plate.png">|
+| Crafted from [darktree planks](Darktree-Planks.md) | <img width="237" alt="darktree_pressure_plate" src="../assets/crafts/darktree_pressure_plate.png">|
 
 ## Usage
 

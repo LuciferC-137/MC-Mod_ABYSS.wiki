@@ -1,6 +1,6 @@
 # Blue Bush
 
-| Blue bushes are part of the [Deep Forest](../biomes/Deep-Forest.md) Vegetation. | ![bluebush](assets/blocks/bluebush.png) |
+| Blue bushes are part of the [Deep Forest](../biomes/Deep-Forest.md) Vegetation. | ![bluebush](../assets/blocks/bluebush.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shears
@@ -14,7 +14,7 @@
 
 This block can be found in [deep forest](../biomes/Deep-Forest.md) and obtained using shears.
 
-| Item model | <img width="100" alt="blue bush" src="assets/items/blue_bush.png">|
+| Item model | <img width="100" alt="blue bush" src="../assets/items/blue_bush.png">|
 | - | - |
 
 ## Usage

@@ -1,6 +1,6 @@
 # Deepcristal
 
-| Deepcristal is a crystal found in some structures in the [abyss](../general/Abyss-Dimension.md) and that appears when the warden is killed. |![deepcristal](assets/blocks/deepcristal.png) |
+| Deepcristal is a crystal found in some structures in the [abyss](../general/Abyss-Dimension.md) and that appears when the warden is killed. |![deepcristal](../assets/blocks/deepcristal.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -10,7 +10,7 @@
 | | Transparent: No
 | | Flammable: No
 
-| Item Model |<img width="100" alt="deep cristal" src="assets/items/deep_cristal.png">|
+| Item Model |<img width="100" alt="deep cristal" src="../assets/items/deep_cristal.png">|
 | - | - |
 
 ## Obtaining
@@ -19,7 +19,7 @@ This block is generated in [Explorer House](../structures/Explorer-House.md). It
 
 | Crafts | |
 | - | - |
-| Crafted from [deep fragments](../items/Deep-fragment.md) |<img width="236" alt="deepcristal" src="assets/crafts/deepcristal.png"> |
+| Crafted from [deep fragments](../items/Deep-fragment.md) |<img width="236" alt="deepcristal" src="../assets/crafts/deepcristal.png"> |
 
 ## Usage
 
@@ -29,4 +29,4 @@ Used to obtain [deep ingots](../items/Deep-Ingots.md).
 
 | Craft ||
 | - | - |
-| Smelt into [deep ingots](../items/Deep-Ingots.md) |<img width="170" alt="deep_ingots_furnace" src="assets/crafts/deep_ingots_furnace.png"> | 
+| Smelt into [deep ingots](../items/Deep-Ingots.md) |<img width="170" alt="deep_ingots_furnace" src="../assets/crafts/deep_ingots_furnace.png"> | 

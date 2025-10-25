@@ -1,6 +1,6 @@
 # Deep Lurker
 
-| Deep Lurker are friendly animals walking the surface of the [abyss](general/Abyss-Dimension.md). They are silent and flee from danger | ![DeepLurker](assets/mobs/deeplurker.png)|
+| Deep Lurker are friendly animals walking the surface of the [abyss](general/Abyss-Dimension.md). They are silent and flee from danger | ![DeepLurker](../assets/mobs/deeplurker.png)|
 | - | - |
 | | Health: 10
 | | Damage: 2

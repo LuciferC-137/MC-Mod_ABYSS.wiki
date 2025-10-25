@@ -1,9 +1,9 @@
 # Wind Whisperer
 
-| The wind whisperer is a block that displays messages in the chat from the "Wind" and gives the player quotes about the story of the [abyss](../general/Abyss-Dimension.md).| ![WindWhisperer](assets/blocks/windwhisperer.png) |
+| The wind whisperer is a block that displays messages in the chat from the "Wind" and gives the player quotes about the story of the [abyss](../general/Abyss-Dimension.md).| ![WindWhisperer](../assets/blocks/windwhisperer.png) |
 | - | - |
 
-| Item model | <img width="100" alt="wind whisperer" src="assets/items/wind_whisperer.png">  |
+| Item model | <img width="100" alt="wind whisperer" src="../assets/items/wind_whisperer.png">  |
 | - | - |
 
 ## Obtaining
@@ -12,7 +12,7 @@ The Wind Whisperer can be found in the [Ancient Citadel](../structures/Ancient-C
 
 | Crafts | |
 | - | - |
-| Crafted from [darktree leaves](Darktree-Leaves.md) and a [corrupted vessel](../items/Corrupted-Vessel.md) |<img width="238" alt="wind_whisperer" src="assets/crafts/wind_whisperer.png"> |
+| Crafted from [darktree leaves](Darktree-Leaves.md) and a [corrupted vessel](../items/Corrupted-Vessel.md) |<img width="238" alt="wind_whisperer" src="../assets/crafts/wind_whisperer.png"> |
 
 ## Usage
 

@@ -1,6 +1,6 @@
 # Radiance fragment
 
-| Radiance fragment is dropped when mining [Radiance Cristal](../blocks/Radiance-Cristal.md).|<img width="100" alt="radiance fragment" src="assets/items/radiance_fragment.png"> |
+| Radiance fragment is dropped when mining [Radiance Cristal](../blocks/Radiance-Cristal.md).|<img width="100" alt="radiance fragment" src="../assets/items/radiance_fragment.png"> |
 | - | - |
 
 ## Obtaining
@@ -15,4 +15,4 @@ This fragment can be used in [Radiance Catalyst](../blocks/Radiance-Catalyst.md)
 
 | Crafts | |
 | - | - |
-| [Radiance Cristal](../blocks/Radiance-Cristal.md) | <img width="237" alt="radiance_cristal" src="assets/crafts/radiance_cristal.png"> |
+| [Radiance Cristal](../blocks/Radiance-Cristal.md) | <img width="237" alt="radiance_cristal" src="../assets/crafts/radiance_cristal.png"> |

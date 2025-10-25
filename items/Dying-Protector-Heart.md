@@ -1,6 +1,6 @@
 # Dying Protector Heart
 
-| The dying protector is produced in [Protector Invokers](../blocks/Protector-Invoker.md) when a [protector](../mobs/Protector.md) linked to that invoker dies. | <img width="100" alt="dying protector heart" src="assets/items/dying_protector_heart.png">|
+| The dying protector is produced in [Protector Invokers](../blocks/Protector-Invoker.md) when a [protector](../mobs/Protector.md) linked to that invoker dies. | <img width="100" alt="dying protector heart" src="../assets/items/dying_protector_heart.png">|
 | - | - |
 
 ## Obtaining

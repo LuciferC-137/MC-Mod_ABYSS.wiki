@@ -1,6 +1,6 @@
 # Corruption Vessel
 
-| The Corruption Vessel is given to a player wearing a full deepcristal armor. | <img width="200" alt="Corruption Vessel" src="assets/effects/corruption.png"> |
+| The Corruption Vessel is given to a player wearing a full deepcristal armor. | <img width="200" alt="Corruption Vessel" src="../assets/effects/corruption.png"> |
 | - | - |
 
 ## Trigger

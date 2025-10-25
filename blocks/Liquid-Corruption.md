@@ -1,6 +1,6 @@
 # Liquid Corruption
 
-| Liquid corruption is found under the level -54 and replace lava in the abyss. Every entity entering the liquid corruption will get the [Corrupted](../effects/Corrupted.md) effect and will be dealt an additional 3 damages per seconds as long as it stays inside. | ![liquid_corruption](assets/blocks/liquid_corruption.png) |
+| Liquid corruption is found under the level -54 and replace lava in the abyss. Every entity entering the liquid corruption will get the [Corrupted](../effects/Corrupted.md) effect and will be dealt an additional 3 damages per seconds as long as it stays inside. | ![liquid_corruption](../assets/blocks/liquid_corruption.png) |
 | - | - |
 | | Stackable: No
 | | Tool: None

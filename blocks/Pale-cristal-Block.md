@@ -1,6 +1,6 @@
 # Pale cristal Block
 
-| Pale Cristal Block is a crystal block found in the [Cristal Caves](../biomes/Cristal-Cave.md). | ![pale_cristal_block](assets/blocks/pale_cristal_block.png)|
+| Pale Cristal Block is a crystal block found in the [Cristal Caves](../biomes/Cristal-Cave.md). | ![pale_cristal_block](../assets/blocks/pale_cristal_block.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,10 +16,10 @@ This block is generated naturally in the [Cristal Caves](../biomes/Cristal-Cave.
 
 | Crafts | |
 | - | - |
-| Crafted from [pale shards](../items/Pale-shard.md) | <img width="238" alt="pale_block" src="assets/crafts/pale_block.png"> |
+| Crafted from [pale shards](../items/Pale-shard.md) | <img width="238" alt="pale_block" src="../assets/crafts/pale_block.png"> |
 
 ## Usage
 
 | Crafts | |
 | - | - |
-| Used to obtain [pale shards](../items/Pale-shard.md) | <img width="237" alt="pale_shard" src="assets/crafts/pale_shard.png"> |
+| Used to obtain [pale shards](../items/Pale-shard.md) | <img width="237" alt="pale_shard" src="../assets/crafts/pale_shard.png"> |

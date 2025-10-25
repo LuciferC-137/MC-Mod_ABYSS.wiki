@@ -1,6 +1,6 @@
 # Stripped Darktree Log
 
-| Stripped Darktree Log are decoratives wood obtained from [darktree logs](Darktree-Log.md). | ![stripped_darktree_log](assets/blocks/stripped_darktree_log.png)|
+| Stripped Darktree Log are decoratives wood obtained from [darktree logs](Darktree-Log.md). | ![stripped_darktree_log](../assets/blocks/stripped_darktree_log.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -18,5 +18,5 @@ Obtained using an axe on [Darktree Logs](Darktree-Log.md).
 
 | Crafts | |
 | - | - |
-| Used to craft [stripped darktree wood](Stripped-Darktree-Wood.md) |<img width="239" alt="stripped_darktree_wood" src="assets/crafts/stripped_darktree_wood.png"> |
+| Used to craft [stripped darktree wood](Stripped-Darktree-Wood.md) |<img width="239" alt="stripped_darktree_wood" src="../assets/crafts/stripped_darktree_wood.png"> |
 

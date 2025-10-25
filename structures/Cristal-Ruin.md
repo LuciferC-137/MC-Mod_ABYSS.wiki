@@ -1,6 +1,6 @@
 # Cristal Ruin
 
-| The Cristal Ruin is a small structure with three variants spawning in every biomes of the [abyss](../general/Abyss-Dimension.md). It always contains a single [Radiance Cristal](../blocks/Radiance-Cristal.md). |<img width="151" alt="CrystalRuin" src="assets/structures/crystalruin.png">|
+| The Cristal Ruin is a small structure with three variants spawning in every biomes of the [abyss](../general/Abyss-Dimension.md). It always contains a single [Radiance Cristal](../blocks/Radiance-Cristal.md). |<img width="151" alt="CrystalRuin" src="../assets/structures/crystalruin.png">|
 | - | - |
 
 ## Generation

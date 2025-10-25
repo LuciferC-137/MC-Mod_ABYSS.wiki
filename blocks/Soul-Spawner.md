@@ -1,6 +1,6 @@
 # Soul Spawner
 
-| A Soul Spawner is a non-obtainable block found in the Ancient Citadel. | <img width="290" alt="soul_spawner" src="assets/blocks/soul_spawner.png">|
+| A Soul Spawner is a non-obtainable block found in the Ancient Citadel. | <img width="290" alt="soul_spawner" src="../assets/blocks/soul_spawner.png">|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: None

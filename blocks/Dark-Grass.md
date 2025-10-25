@@ -1,6 +1,6 @@
 # Dark Grass
 
-| Dark Grass is part of the [Deep Forest](../biomes/Deep-Forest.md) Vegetation. | ![dark_grass](assets/blocks/dark_grass.png)|
+| Dark Grass is part of the [Deep Forest](../biomes/Deep-Forest.md) Vegetation. | ![dark_grass](../assets/blocks/dark_grass.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shears
@@ -14,7 +14,7 @@
 
 This block can be found in [deep forest](../biomes/Deep-Forest.md) and obtained using shears.
 
-| Item model |<img width="100" alt="dark grass" src="assets/blocks/dark_grass.png">|
+| Item model |<img width="100" alt="dark grass" src="../assets/blocks/dark_grass.png">|
 | - | - |
 
 ## Usage

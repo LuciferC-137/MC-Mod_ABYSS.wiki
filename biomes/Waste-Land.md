@@ -1,6 +1,6 @@
 # Waste Land
 
-| Waste Lands are a deserted biome covered with sculk. No structure spawns in waste lands, no animal or entity neither. |<img width="960" alt="WasteLand" src="assets/biomes/wasteland.png">|
+| Waste Lands are a deserted biome covered with sculk. No structure spawns in waste lands, no animal or entity neither. |<img width="960" alt="WasteLand" src="../assets/biomes/wasteland.png">|
 | - | - |
 
 # Description

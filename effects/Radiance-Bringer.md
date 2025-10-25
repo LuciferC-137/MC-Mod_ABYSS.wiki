@@ -1,6 +1,6 @@
 # Radiance Bringer
 
-| The Radiance Bringer Effect is the effect that the player have as long as they are wearing the full Radiance Armor and spawns allied [Temper](../mobs/Temper.md) around that player. | <img width="200" alt="Radiance Bringer" src="assets/effects/radiance_bringer.png">|
+| The Radiance Bringer Effect is the effect that the player have as long as they are wearing the full Radiance Armor and spawns allied [Temper](../mobs/Temper.md) around that player. | <img width="200" alt="Radiance Bringer" src="../assets/effects/radiance_bringer.png">|
 | - | - |
 
 ## Trigger

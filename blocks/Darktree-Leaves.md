@@ -1,6 +1,6 @@
 # Darktree Leaves
 
-| This block is the leaves of the darktrees | ![darktree_leaves](assets/blocks/darktree_leaves.png) |
+| This block is the leaves of the darktrees | ![darktree_leaves](../assets/blocks/darktree_leaves.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shears
@@ -27,4 +27,4 @@ Mainly decorative. Can be used to craft the [wind whisperer](Wind-Whisperer.md).
 
 | Craft | |
 | - | - |
-| [Wind Whisperer](Wind-Whisperer.md) | <img width="238" alt="wind_whisperer" src="assets/crafts/wind_whisperer.png"> |
+| [Wind Whisperer](Wind-Whisperer.md) | <img width="238" alt="wind_whisperer" src="../assets/crafts/wind_whisperer.png"> |

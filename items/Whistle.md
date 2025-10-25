@@ -1,6 +1,6 @@
 # Whistle
 
-| The Whistle is a tool used to call for tamed [Noctilures](../mobs/Noctilure.md) |<img width="100" alt="whistle" src="assets/items/whistle.png" /> |
+| The Whistle is a tool used to call for tamed [Noctilures](../mobs/Noctilure.md) |<img width="100" alt="whistle" src="../assets/items/whistle.png" /> |
 | - | - |
 
 
@@ -8,7 +8,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [Darktree Planks](../blocks/Darktree-Planks.md)  |<img width="238" alt="whistle" src="assets/crafts/whistle.png" /> |
+| Crafted from [Darktree Planks](../blocks/Darktree-Planks.md)  |<img width="238" alt="whistle" src="../assets/crafts/whistle.png" /> |
 
 ## Usage
 

@@ -1,6 +1,6 @@
 # Ruby
 
-| Ruby is a crystal found in the [Cristal Caves](../biomes/Cristal-Cave.md). |![ruby](assets/blocks/ruby.png) |
+| Ruby is a crystal found in the [Cristal Caves](../biomes/Cristal-Cave.md). |![ruby](../assets/blocks/ruby.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -10,7 +10,7 @@
 | | Transparent: No
 | | Flammable: No
 
-| Item Model |<img width="100" alt="ruby" src="assets/items/ruby.png">|
+| Item Model |<img width="100" alt="ruby" src="../assets/items/ruby.png">|
 | - | - |
 
 ## Obtaining
@@ -19,7 +19,7 @@ This block is generated naturally in the [Cristal Caves](../biomes/Cristal-Cave.
 
 | Crafts | |
 | - | - |
-| Crafted from [ruby fragments](../items/Ruby-fragment.md) |<img width="238" alt="ruby" src="assets/crafts/ruby.png">|
+| Crafted from [ruby fragments](../items/Ruby-fragment.md) |<img width="238" alt="ruby" src="../assets/crafts/ruby.png">|
 
 ## Usage
 

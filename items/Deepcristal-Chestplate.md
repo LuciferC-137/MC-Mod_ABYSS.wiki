@@ -1,6 +1,6 @@
 # Deepcristal Chestplate
 
-| Deepcristal Chestplate is crafted from [deep ingots](Deep-Ingots.md) |<img width="100" alt="deepcristal chestplate" src="assets/items/deepcristal_chestplate.png">  |
+| Deepcristal Chestplate is crafted from [deep ingots](Deep-Ingots.md) |<img width="100" alt="deepcristal chestplate" src="../assets/items/deepcristal_chestplate.png">  |
 | - | - |
 
 
@@ -8,7 +8,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [deep ingots](Deep-Ingots.md) | <img width="237" alt="deepcristal_chestplate" src="assets/crafts/deepcristal_chestplate.png">|
+| Crafted from [deep ingots](Deep-Ingots.md) | <img width="237" alt="deepcristal_chestplate" src="../assets/crafts/deepcristal_chestplate.png">|
 
 ## Usage
 

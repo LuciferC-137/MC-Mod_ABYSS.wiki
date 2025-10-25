@@ -1,6 +1,6 @@
 # White Forest
 
-| White Forest are rare friendly biomes in the abyss. |<img width="960" alt="WhiteForest" src="assets/biomes/whiteforest.png">|
+| White Forest are rare friendly biomes in the abyss. |<img width="960" alt="WhiteForest" src="../assets/biomes/whiteforest.png">|
 | - | - |
 
 # Description

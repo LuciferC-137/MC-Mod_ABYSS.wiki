@@ -1,6 +1,6 @@
 # Solid Corruption
 
-| The Solid Corruption block is created when water or lava touches [liquid corruption](Liquid-Corruption.md). It turns back into its liquid form randomly if it is not in contact with another fluid. | ![solid_corruption](assets/blocks/solid_corruption.png) |
+| The Solid Corruption block is created when water or lava touches [liquid corruption](Liquid-Corruption.md). It turns back into its liquid form randomly if it is not in contact with another fluid. | ![solid_corruption](../assets/blocks/solid_corruption.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe

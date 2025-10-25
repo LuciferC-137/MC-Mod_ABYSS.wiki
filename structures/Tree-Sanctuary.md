@@ -1,6 +1,6 @@
 # Tree Sanctuary
 
-| The Tree Sanctuary is an imposing structure spawning in [White Forests](../biomes/White-Forest.md). It has no loot except for two [radiance cristals](../blocks/Radiance-Cristal.md). |<img width="352" alt="SanctuaryTree" src="assets/structures/sanctuarytree.png">|
+| The Tree Sanctuary is an imposing structure spawning in [White Forests](../biomes/White-Forest.md). It has no loot except for two [radiance cristals](../blocks/Radiance-Cristal.md). |<img width="352" alt="SanctuaryTree" src="../assets/structures/sanctuarytree.png">|
 | - | - |
 
 ## Generation

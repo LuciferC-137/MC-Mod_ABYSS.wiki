@@ -1,6 +1,6 @@
 # Deepflower
 
-| Deepflowers are part of the [Deep Forest](../biomes/Deep-Forest.md) Vegetation. |![deepflower](assets/blocks/deepflower.png)|
+| Deepflowers are part of the [Deep Forest](../biomes/Deep-Forest.md) Vegetation. |![deepflower](../assets/blocks/deepflower.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: None
@@ -14,7 +14,7 @@
 
 This block can be found in [deep forests](../biomes/Deep-Forest.md). It can drop between zero and two deepflowers item.
 
-| Item model |<img width="100" alt="deepflower" src="assets/items/deepflower.png">|
+| Item model |<img width="100" alt="deepflower" src="../assets/items/deepflower.png">|
 | - | - |
 
 ## Usage

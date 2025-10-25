@@ -1,6 +1,6 @@
 # Shadow
 
-| A Shadow is a monster that is summoned when any entity (including players) dies from a corrupted source. |![Shadow](assets/mobs/shadow.png)|
+| A Shadow is a monster that is summoned when any entity (including players) dies from a corrupted source. |![Shadow](../assets/mobs/shadow.png)|
 | - | - |
 | | Health: 20
 | | Damage: 4
@@ -30,6 +30,6 @@ When a shadow is in stasis, it listens for surrounding noises. If a player in su
 
 **Example of shadows**
 
-<img width="788" alt="shadows" src="assets/screenshots/shadows.png">
+<img width="788" alt="shadows" src="../assets/screenshots/shadows.png">
 
 

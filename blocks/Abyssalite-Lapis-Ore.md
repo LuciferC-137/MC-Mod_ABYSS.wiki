@@ -1,6 +1,6 @@
 # Abyssalite Lapis Ore
 
-| This block is the lapis-lazuli ore found in the depths of the [abyss](../general/Abyss-Dimension.md). |<img width="290" alt="abyssalite_lapis_ore" src="assets/blocks/abyssalite_lapis_ore.png">|
+| This block is the lapis-lazuli ore found in the depths of the [abyss](../general/Abyss-Dimension.md). |<img width="290" alt="abyssalite_lapis_ore" src="../assets/blocks/abyssalite_lapis_ore.png">|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe

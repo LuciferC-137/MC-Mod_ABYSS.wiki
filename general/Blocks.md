@@ -120,7 +120,7 @@
 
 [Whitetree Fence Gate](../blocks/Whitetree-Fence-Gate.md)
 
-[Whitetree Button](Whitetree-button)
+[Whitetree Button](../blocks/Whitetree-button.md)
 
 [Whitetree Pressure Plate](../blocks/Whitetree-Pressure-Plate.md)
 

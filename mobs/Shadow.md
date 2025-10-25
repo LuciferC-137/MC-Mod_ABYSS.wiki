@@ -8,7 +8,7 @@
 
 ## Apparition
 
-Shadows can spawn naturally when an entity that is not a shadow is killed with a "corrupted" source. This includes [Liquid Corruption](blocks/Liquid-Corruption.md) damage, [Corrupted](effects/Corrupted.md) mob effect, and damages from Corruption Monsters ([Parasytes](Parasyte), [Contagion Incarnation](Contagion-Incarnation.md) and shadows are corruption monsters). They can be summoned using a spawn egg in the creative menu or using the command `\summon wardentools:shadow`
+Shadows can spawn naturally when an entity that is not a shadow is killed with a "corrupted" source. This includes [Liquid Corruption](blocks/Liquid-Corruption.md) damage, [Corrupted](effects/Corrupted.md) mob effect, and damages from Corruption Monsters ([Parasytes](Parasyte.md), [Contagion Incarnation](Contagion-Incarnation.md) and shadows are corruption monsters). They can be summoned using a spawn egg in the creative menu or using the command `\summon wardentools:shadow`
 
 In the [Ancient Citadel](structures/Ancient-Citadel.md), [Soul Spawners](blocks/Soul-Spawner.md) can generate and summon Shadows.
 

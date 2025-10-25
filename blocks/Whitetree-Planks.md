@@ -29,7 +29,7 @@ This block is used to obtain every wood derivatives. Such as any other planks, i
 | [Whitetree trapdoor](Whitetree-Trapdoor.md) | <img width="238" alt="whitetree_trapdoor" src="assets/crafts/whitetree_trapdoor.png">|
 | [Whitetree fence](Whitetree-Fence.md) | <img width="238" alt="whitetree_fence" src="assets/crafts/whitetree_fence.png">|
 | [Whitetree fence gate](Whitetree-Fence-Gate.md) | <img width="238" alt="whitetree_fence_gate" src="assets/crafts/whitetree_fence_gate.png"> |
-| [Whitetree button](Whitetree-button) |<img width="239" alt="whitetree_button" src="assets/crafts/whitetree_button.png"> |
+| [Whitetree button](Whitetree-button.md) |<img width="239" alt="whitetree_button" src="assets/crafts/whitetree_button.png"> |
 | [Whitetree pressure plate](Whitetree-Pressure-Plate.md) | <img width="238" alt="whitetree_pressure_plate" src="assets/crafts/whitetree_pressure_plate.png">|
 | [Whitetree boat](../items/Whitetree-Boat.md) | <img width="239" alt="whitetree_boat" src="assets/crafts/whitetree_boat.png">|
 | [Protector Invoker](Protector-Invoker.md) | <img width="240" alt="protector_invoker" src="assets/crafts/protector_invoker.png"> |

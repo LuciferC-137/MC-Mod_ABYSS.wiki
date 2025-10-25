@@ -6,7 +6,7 @@
 
 # Neutral Mob
 
-[Temper](Temper)
+[Temper](../mobs/Temper.md)
 
 [Protector](mobs/Protector.md)
 
@@ -16,7 +16,7 @@
 
 # Monster
 
-[Parasyte](Parasyte)
+[Parasyte](../mobs/Parasyte.md)
 
 [Shadow](mobs/Shadow.md)
 

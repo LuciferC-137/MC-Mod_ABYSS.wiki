@@ -20,7 +20,7 @@ Once summoned, the Incarnation will not dispawn unless it is killed.
 
 The Contagion Incarnation can perform two different attacks. The first one is a classic swing. It can only hit something that is in front of it and in reach of its arms. Once the swing is triggered, it is possible to dodge it by exiting the attack range of the Incarnation, even though it is hard. When hit, an entity has one chance in tenth to have the [corrupted](effects/Corrupted.md) mob effect during 100 ticks (5s).
 
-If the Incarnation has less than half its starting Health Points, it can randomly perform a sonic strike attack. The Incarnation stop moving and hit the ground with both arms, resulting in all players in a range of 30 blocks to obtain a blindness effect for 5s. It also spawns 10 [Parasytes](Parasyte) if there are less than 25 of them in a radius of 30 blocks.
+If the Incarnation has less than half its starting Health Points, it can randomly perform a sonic strike attack. The Incarnation stop moving and hit the ground with both arms, resulting in all players in a range of 30 blocks to obtain a blindness effect for 5s. It also spawns 10 [Parasytes](Parasyte.md) if there are less than 25 of them in a radius of 30 blocks.
 
 ## Death
 

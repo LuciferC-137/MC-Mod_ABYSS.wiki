@@ -11,4 +11,4 @@ White Forests are composed of White Trees and white vegetation. There is no scul
 
 # Spawns
 
-[Pale Wanderers](Pale-Wanderer) and Allays can spawn in the white forest.
+[Pale Wanderers](../mobs/Pale-Wanderer.md) and Allays can spawn in the white forest.

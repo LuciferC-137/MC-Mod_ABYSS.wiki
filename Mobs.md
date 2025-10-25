@@ -1,25 +1,25 @@
 # Animals
 
-[Deep Lurker](Deep-Lurker)
+[Deep Lurker](mobs/Deep-Lurker.md)
 
-[Pale Wanderer](Pale-Wanderer)
+[Pale Wanderer](mobs/Pale-Wanderer.md)
 
 # Neutral Mob
 
 [Temper](Temper)
 
-[Protector](Protector)
+[Protector](mobs/Protector.md)
 
 # Tamable
 
-[Noctilure](Noctilure)
+[Noctilure](mobs/Noctilure.md)
 
 # Monster
 
 [Parasyte](Parasyte)
 
-[Shadow](Shadow)
+[Shadow](mobs/Shadow.md)
 
 # Boss
 
-[Contagion Incarnation](Contagion-Incarnation)
+[Contagion Incarnation](mobs/Contagion-Incarnation.md)

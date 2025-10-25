@@ -18,8 +18,8 @@ This block is not obtainable in survival. When broken, it drops between 15 and 4
 
 ## Usage
 
-This block behave roughly like a mob spawner for [Shadows](Shadow). A miniature model of a shadow can be seen spinning inside it and it generates blue flame particles.
+This block behave roughly like a mob spawner for [Shadows](../mobs/Shadow.md). A miniature model of a shadow can be seen spinning inside it and it generates blue flame particles.
 
-On a random tick, the blocks checks if there is no more than 6 [shadows](Shadow)in a radius of 10 blocks around itself. If not, it search for a random position to spawn a new one in a radius of 6 blocks.
+On a random tick, the blocks checks if there is no more than 6 [shadows](../mobs/Shadow.md)in a radius of 10 blocks around itself. If not, it search for a random position to spawn a new one in a radius of 6 blocks.
 
 The shadows spawned by the Soul Spawner are always in stasis.

@@ -18,7 +18,7 @@ The surface is mainly covered with [Deep Forest](../biomes/Deep-Forest.md), and 
 
 You can encounter ancient cities on the surface, various ruins with some valuable treasures, secret sanctuaries, and more.
 
-Some creatures survived in the abyss, such as [Deep Lurkers](Deep-Lurker) or [Pale Wanderers](Pale-Wanderer). They learnt how to escape danger.
+Some creatures survived in the abyss, such as [Deep Lurkers](../mobs/Deep-Lurker.md) or [Pale Wanderers](../mobs/Pale-Wanderer.md). They learnt how to escape danger.
 
 To enter the Abyss, there are three way:
 * Jump into the Void

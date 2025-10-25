@@ -18,7 +18,7 @@ One way is to farm enchantments until you got enough stuff with [Stealth](Enchan
 
 ### Noctilure
 
-Another way is to tame local animals once in the abyss. The [Noctilure](Noctilure) is a flying mount that will enable you to reach the sky quietly. The [Noctilure](Noctilure) doesn't make any noise when it walk or fly. To tame a [Noctilure](Noctilure), you will need to craft a [Noctilure Treat](items/Noctilure-Treat.md). All the components to craft it are in the abyss, except for sugar, so make sure you bring some with you if you want to tame one.
+Another way is to tame local animals once in the abyss. The [Noctilure](mobs/Noctilure.md) is a flying mount that will enable you to reach the sky quietly. The [Noctilure](mobs/Noctilure.md) doesn't make any noise when it walk or fly. To tame a [Noctilure](mobs/Noctilure.md), you will need to craft a [Noctilure Treat](items/Noctilure-Treat.md). All the components to craft it are in the abyss, except for sugar, so make sure you bring some with you if you want to tame one.
 
 ### The way back
 
@@ -57,13 +57,13 @@ Deep underground, you can find [deep ore](blocks/Abyssalite-Deep-Ore.md). They g
 
 There is no ore to obtain [radiance fragment](items/Radiance-fragment.md), the radiance equivalent of the deep fragments. And you will need a lot of them to begin the purification.
 
-First, you can craft a [radiance catalyst](blocks/Radiance-Catalyst.md). This will be your most basic tool to purify all corrupted materials. You can see the list of what you can purify in the same page. You can for instance obtain a [Protector](Protector) to help you fight monsters.
+First, you can craft a [radiance catalyst](blocks/Radiance-Catalyst.md). This will be your most basic tool to purify all corrupted materials. You can see the list of what you can purify in the same page. You can for instance obtain a [Protector](mobs/Protector.md) to help you fight monsters.
 
 ### Defeat the Boss
 
 To follow and learn the story of the abyss, you will need to find an [Ancient Citadel](structures/Ancient-Citadel.md). They are generated in the depth, at the [Liquid Corruption](blocks/Liquid-Corruption.md) level (which replace lava in the abyss).
 
-There lies the final boss of the dimension: the [Contagion Incarnation](Contagion-Incarnation). It has more life than any monster in all of Vanilla Minecraft, so be prepared.
+There lies the final boss of the dimension: the [Contagion Incarnation](mobs/Contagion-Incarnation.md). It has more life than any monster in all of Vanilla Minecraft, so be prepared.
 
 You can also find a [Wind Whisperer](blocks/Wind-Whisperer.md) in the [Hall of Glass](Ancient-Citadel#hall-of-glass) of this structure. The Wind Whisperer allows you to hear the wind. From time to time, a piece of information about the story of the abyss will be displayed in the chat.
 

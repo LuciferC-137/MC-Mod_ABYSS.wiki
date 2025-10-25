@@ -1,6 +1,6 @@
 # Protector Invoker
 
-| The Protector Invoker is a special block that is used to summon a [Protector](Protector). | ![protector_invoker](assets/blocks/protector_invoker.png)|
+| The Protector Invoker is a special block that is used to summon a [Protector](../mobs/Protector.md). | ![protector_invoker](assets/blocks/protector_invoker.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -23,7 +23,7 @@ This block is always dropped when broken.
 | Crafted from a [pure vessel](../items/Pure-Vessel.md), [darksticks](../items/Darkstick.md) and [whitetree planks](Whitetree-Planks.md) | <img width="240" alt="protector_invoker" src="assets/crafts/protector_invoker.png"> |
 ## Usage
 
-Using a [protector heart](../items/Protector-Heart.md) on this block will place the heart inside it. Once a heart is inside, the Invoker emits lights rays and render the heart and the health of the protector summoned. If the health of the [Protector](Protector) decreases to 0, the [protector heart](../items/Protector-Heart.md) item is replaced with a [dying protector heart](../items/Dying-Protector-Heart.md) and the invoker does not emit light anymore.
+Using a [protector heart](../items/Protector-Heart.md) on this block will place the heart inside it. Once a heart is inside, the Invoker emits lights rays and render the heart and the health of the protector summoned. If the health of the [Protector](../mobs/Protector.md) decreases to 0, the [protector heart](../items/Protector-Heart.md) item is replaced with a [dying protector heart](../items/Dying-Protector-Heart.md) and the invoker does not emit light anymore.
 
 ## Protector Next to its Invoker
 

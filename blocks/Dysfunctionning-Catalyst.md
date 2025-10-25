@@ -16,8 +16,8 @@ This block is not obtainable. It can be found in the [Ancient Citadel](../struct
 
 ## Usage
 
-This block is used to summon the [Contagion Incarnation](Contagion-Incarnation).
-To do so, one of each neutral crystal must be placed inside it. When all progression bars from all crystals reach the center part, the [Contagion Incarnation](Contagion-Incarnation) awakes and rise from the center fountain under the room of the Catalyst.
+This block is used to summon the [Contagion Incarnation](../mobs/Contagion-Incarnation.md).
+To do so, one of each neutral crystal must be placed inside it. When all progression bars from all crystals reach the center part, the [Contagion Incarnation](../mobs/Contagion-Incarnation.md) awakes and rise from the center fountain under the room of the Catalyst.
 
 The Catalyst is responsible for closing the gates and placing the [solid corruption](Solid-Corruption.md) blocks in the fountain. Hence, placing and activating a Dysfunctionning Catalyst elsewhere than its intended place could cause some unwanted behavior.
 

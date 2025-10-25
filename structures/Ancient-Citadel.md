@@ -1,6 +1,6 @@
 # Ancient Citadel
 
-| The Ancient Citadel is a complex underground structure, home to the [abyss](../general/Abyss-Dimension.md) boss, the [Contagion Incarnation](Contagion-Incarnation) | ![AncientCitadel2](assets/structures/ancientcitadel2.png)|
+| The Ancient Citadel is a complex underground structure, home to the [abyss](../general/Abyss-Dimension.md) boss, the [Contagion Incarnation](../mobs/Contagion-Incarnation.md) | ![AncientCitadel2](assets/structures/ancientcitadel2.png)|
 | - | - |
 
 ## Generation
@@ -9,7 +9,7 @@ This structure can generate in [Deep Forests](../biomes/Deep-Forest.md) and [Was
 
 ## Mobs
 
-Numerous [Soul Spawner](../blocks/Soul-Spawner.md) can generate in the Ancient Citadel, in pathways and in the Ancient Laboratory. Therefore, many [shadows](Shadow) can be found there. The main room that is always generated in this structure is the Ancient Laboratory. It contains the [Dysfunctionning Catalyst](../blocks/Dysfunctionning-Catalyst.md) that can be used to summon the [Contagion Incarnation](Contagion-Incarnation).
+Numerous [Soul Spawner](../blocks/Soul-Spawner.md) can generate in the Ancient Citadel, in pathways and in the Ancient Laboratory. Therefore, many [shadows](../mobs/Shadow.md) can be found there. The main room that is always generated in this structure is the Ancient Laboratory. It contains the [Dysfunctionning Catalyst](../blocks/Dysfunctionning-Catalyst.md) that can be used to summon the [Contagion Incarnation](../mobs/Contagion-Incarnation.md).
 
 ## Structure
 
@@ -22,7 +22,7 @@ The center of this structure is the Ancient Laboratory. See a description of all
 <img width="290" alt="ancient_laboratory" src="assets/structures/ancient_laboratory.png">
 
 
-The Ancient Laboratory is the center of the Ancient Citadel. In the room of the tower at its center can be found the [Dysfunctionning Catalyst](../blocks/Dysfunctionning-Catalyst.md). Once it is filled with all crystal types, the gates of the Ancient Laboratory begin to close. Then, the fountain of [liquid corruption](../blocks/Liquid-Corruption.md) below the tower is covered with a layer of [Solid Corruption](../blocks/Solid-Corruption.md), and the [Contagion Incarnation](Contagion-Incarnation) emerge from it.
+The Ancient Laboratory is the center of the Ancient Citadel. In the room of the tower at its center can be found the [Dysfunctionning Catalyst](../blocks/Dysfunctionning-Catalyst.md). Once it is filled with all crystal types, the gates of the Ancient Laboratory begin to close. Then, the fountain of [liquid corruption](../blocks/Liquid-Corruption.md) below the tower is covered with a layer of [Solid Corruption](../blocks/Solid-Corruption.md), and the [Contagion Incarnation](../mobs/Contagion-Incarnation.md) emerge from it.
 
 Many [Soul Spawners](../blocks/Soul-Spawner.md) can be found in the Ancient Laboratory.
 

@@ -11,4 +11,4 @@ Structures such as [cristal ruins](../structures/Cristal-Ruin.md), [explorer hou
 
 # Spawns
 
-[Deep Lurkers](Deep-Lurker) and [Noctilure](Noctilure) can spawn in the deep forest.
+[Deep Lurkers](../mobs/Deep-Lurker.md) and [Noctilure](../mobs/Noctilure.md) can spawn in the deep forest.

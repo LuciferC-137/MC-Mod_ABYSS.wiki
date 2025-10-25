@@ -59,14 +59,14 @@
 |[Citrine fragment](Citrine-fragment)|<img width="50" alt="citrine fragment" src="assets/items/citrine_fragment.png">|
 |[Malachite fragment](Malachite-fragment)|<img width="50" alt="malachite fragment" src="assets/items/malachite_fragment.png">|
 |[Ruby fragment](Ruby-fragment)|<img width="50" alt="ruby fragment" src="assets/items/ruby_fragment.png">|
-|[Pale shard](Pale-shard)|<img width="50" alt="pale fragment" src="assets/items/pale_fragment.png">|
+|[Pale shard](Pale-shard)|<img width="50" alt="pale fragment" src="assets/items/pale_shard.png">|
 
 # Materials
 
 ## Ingots
 | | |
 | - | - |
-|[Deep ingots](Deep-Ingots)|<img width="50" alt="deep ingots" src="assets/items/deep_ingots.png">|
+|[Deep ingots](Deep-Ingots)|<img width="50" alt="deep ingots" src="assets/items/deepingots.png">|
 |[Radiance Ingots](Radiance-Ingots)|<img width="50" alt="radiance ingots" src="assets/items/radiance_ingots.png">|
 
 
@@ -133,7 +133,7 @@
 | | |
 | - | - |
 |[Darktree Boat](Darktree-boat)|<img width="50" alt="darktree boat" src="assets/items/darktree_boat.png">|
-|[Darktree Chestboat](Darktree-Chestboat)|<img width="50" alt="darktree chestboat" src="assets/items/darktree_chestboat.png">|
+|[Darktree Chestboat](Darktree-Chestboat)|<img width="50" alt="darktree chestboat" src="assets/items/darktree_chest_boat.png">|
 
 
 ## Whitetree
@@ -141,7 +141,7 @@
 | | |
 | - | - |
 |[Whitetree Boat](Whitetree-Boat)|<img width="50" alt="whitetree boat" src="assets/items/whitetree_boat.png">|
-|[Whitetree Chestboat](Whitetree-Chestboat)|<img width="50" alt="whitetree chestboat" src="assets/items/whitetree_chestboat.png">|
+|[Whitetree Chestboat](Whitetree-Chestboat)|<img width="50" alt="whitetree chestboat" src="assets/items/whitetree_chest_boat.png">|
 
 # Miscellaneous
 

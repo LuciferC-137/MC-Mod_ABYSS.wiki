@@ -1,6 +1,6 @@
 # Abyss Music Discs
 
-There are four discs available in the creative menu. Each has one on the four [musics of the abyss](Musics).
+There are four discs available in the creative menu. Each has one on the four [musics of the abyss](Musics.md).
 
 | Music| Disc |
 | - | - |

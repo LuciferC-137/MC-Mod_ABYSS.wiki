@@ -1,6 +1,6 @@
 # Corrupted
 
-| This effect is given to any entity that enters [Liquid Corruption](Liquid-Corruption) or stands on [Solid Corruption](Solid-Corruption) and deals damage as poison. | <img width="200" alt="Corrupted_effect" src="https://github.com/user-attachments/assets/0e9bb1c9-2a5b-47c1-bd6d-19c1bebf9c8f">|
+| This effect is given to any entity that enters [Liquid Corruption](Liquid-Corruption) or stands on [Solid Corruption](Solid-Corruption) and deals damage as poison. | <img width="200" alt="Corrupted_effect" src="assets/effects/corrupted.png">|
 | - | - |
 
 ## Trigger
@@ -16,6 +16,6 @@ This effect deals 1 damage every second to the entity, +1 damage per level of ef
 When a player has this effect, an overlay fades in on the screen, then twinkles.
 
 ### Corrupted Overlay
-<img width="400" alt="Corrupted_effect" src="https://github.com/user-attachments/assets/74b6bff6-ce1b-4045-899f-038abaaf9b75">
+<img width="400" alt="Corrupted_effect" src="assets/effects/corrupted.png">
 
 

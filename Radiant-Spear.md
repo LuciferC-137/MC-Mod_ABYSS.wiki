@@ -1,20 +1,20 @@
 # Radiant Spear
 
-| The Radiant Spear is a weapon crafted from [radiance ingots](Radiance-Ingots) |![Radiant Spear3D](https://github.com/user-attachments/assets/64c86e65-d106-40a0-847c-3ef5999f4cd3)|
+| The Radiant Spear is a weapon crafted from [radiance ingots](Radiance-Ingots) |![Radiant Spear3D](assets/items/radiant_spear3d.png)|
 | - | - |
 | damage | 11 |
 | attack speed | 1 |
 | durability | 2031 | 
 
 
-| Item Model | <img width="100" alt="Radiant Spear" src="https://github.com/user-attachments/assets/a224cd88-0b29-4710-a96e-b6a13c84e103" /> |
+| Item Model | <img width="100" alt="Radiant Spear" src="assets/crafts/radiant_spear.png" /> |
 | - | - |
 
 ## Obtaining
 
 | Crafts | |
 | - | - |
-| Crafted from [radiance ingots](Radiance-Ingots) | <img width="239" alt="radiant_spear" src="https://github.com/user-attachments/assets/9f08d082-4bd3-411f-b810-e96178564ccd" />|
+| Crafted from [radiance ingots](Radiance-Ingots) | <img width="239" alt="radiant_spear" src="assets/crafts/radiant_spear.png" />|
 
 ## Usage
 

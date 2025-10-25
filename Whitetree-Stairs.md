@@ -1,5 +1,5 @@
 # Whitetree Stairs
-| Whitetree Stairs are decorative blocks crafted from [whitetree planks](Whitetree-Planks). |![whitetree_stairs](https://github.com/user-attachments/assets/023553a5-de04-4ea1-94cb-2d6b10e73288)|
+| Whitetree Stairs are decorative blocks crafted from [whitetree planks](Whitetree-Planks). |![whitetree_stairs](assets/crafts/whitetree_stairs.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -13,7 +13,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree planks](Whitetree-Planks). |<img width="239" alt="whitetree_stairs" src="https://github.com/user-attachments/assets/9155ee8d-7bf0-4f90-97ed-d4c9c7d92127"> |
+| Crafted from [whitetree planks](Whitetree-Planks). |<img width="239" alt="whitetree_stairs" src="assets/crafts/whitetree_stairs.png"> |
 
 
 ## Usage

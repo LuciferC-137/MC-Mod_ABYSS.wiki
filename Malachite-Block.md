@@ -1,6 +1,6 @@
 # Malachite Block
 
-| Malachite Block is a crystal block found in the [Cristal Caves](Cristal-Cave). |![malachite_block](https://github.com/user-attachments/assets/101378b9-f783-4c9a-8f1b-e72c12e043ce)  |
+| Malachite Block is a crystal block found in the [Cristal Caves](Cristal-Cave). |![malachite_block](assets/crafts/malachite_block.png)  |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,10 +16,10 @@ This block is generated naturally in the [Cristal Caves](Cristal-Cave).
 
 | Crafts | |
 | - | - |
-| Crafted from [malachite fragments](Malachite-fragment) | <img width="237" alt="malachite_block" src="https://github.com/user-attachments/assets/cbb180e8-e5ea-4734-81b4-94b6f507df81"> |
+| Crafted from [malachite fragments](Malachite-fragment) | <img width="237" alt="malachite_block" src="assets/crafts/malachite_block.png"> |
 
 ## Usage
 
 | Crafts | |
 | - | - |
-| Used to obtain [malachite fragments](Malachite-fragment) | <img width="237" alt="malachite_fragment" src="https://github.com/user-attachments/assets/7dcdecb6-a45e-4f8d-ab9a-1be986e0523b"> |
+| Used to obtain [malachite fragments](Malachite-fragment) | <img width="237" alt="malachite_fragment" src="assets/crafts/malachite_block.png"> |

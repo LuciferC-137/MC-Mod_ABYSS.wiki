@@ -1,6 +1,6 @@
 # Stripped Whitetree Log
 
-| Stripped Whitetree Logs are decorative wood. |![stripped_whitetree_log](https://github.com/user-attachments/assets/350ecae3-e6cf-4afd-9847-e270acb97884)|
+| Stripped Whitetree Logs are decorative wood. |![stripped_whitetree_log](assets/blocks/stripped_whitetree_log.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -18,6 +18,6 @@ Obtained using an axe on a [Whitetree Log](Whitetree-Log).
 
 | Crafts | |
 | - | - |
-| Used to carft [Stripped Whitetree Wood](Stripped-Whitetree-Wood) |<img width="238" alt="stripped_whitetree_wood" src="https://github.com/user-attachments/assets/f1dcbd9e-e53d-4052-b6cb-eb49ab0cf9a5">|
+| Used to carft [Stripped Whitetree Wood](Stripped-Whitetree-Wood) |<img width="238" alt="stripped_whitetree_wood" src="assets/crafts/stripped_whitetree_wood.png">|
 
 

@@ -1,6 +1,6 @@
 # Citrine
 
-| Citrine is a crystal found in the [Cristal Cave](Cristal-Cave). |![citrine](https://github.com/user-attachments/assets/68762944-2307-4d5f-813e-adc57e4d79e8) |
+| Citrine is a crystal found in the [Cristal Cave](Cristal-Cave). |![citrine](assets/crafts/citrine.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,9 +16,9 @@ This block is generated naturally in the [Cristal Cave](Cristal-Cave). Silk Touc
 
 | Crafts | |
 | - | - |
-| Crafted from [citrine fragments](Citrine-fragment) |<img width="238" alt="citrine" src="https://github.com/user-attachments/assets/ecc20401-c711-4e4c-afb9-f35e417613d5">|
+| Crafted from [citrine fragments](Citrine-fragment) |<img width="238" alt="citrine" src="assets/crafts/citrine.png">|
 
-| Item Model |<img width="100" alt="citrine" src="https://github.com/user-attachments/assets/06c5edcb-a8e4-4635-8514-83384c588df0"> |
+| Item Model |<img width="100" alt="citrine" src="assets/crafts/citrine.png"> |
 | - | - |
 
 ## Usage

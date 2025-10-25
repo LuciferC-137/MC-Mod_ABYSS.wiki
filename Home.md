@@ -44,6 +44,9 @@ Will you choose to fight the darkness or to become a part of it ?
 
 **WARNING**: Only Abyss $\geq$ 1.0.3 for Neoforge 1.21.1 supports Minecraft servers. You can still play on local networks with other versions of the mod.
 
+**DISCLAIMER** Version 1.1.0 of Dive Into the Abyss will only be available for forge 1.21.1.
+New updates of the mods will only be released on *Neoforge* from now on.
+
 **Available langages**: English ; Français
 
 ## Links

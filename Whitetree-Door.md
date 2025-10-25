@@ -1,6 +1,6 @@
 # Whitetree Door
 
-| Whitetree Doors act like any other wooden door and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_door](https://github.com/user-attachments/assets/f16af6b8-5d12-49b1-96cb-f572509ba9da)|
+| Whitetree Doors act like any other wooden door and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_door](assets/crafts/whitetree_door.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -10,14 +10,14 @@
 | | Transparent: No
 | | Flammable: Yes
 
-| Item model | <img width="100" alt="whitetree door" src="https://github.com/user-attachments/assets/144e453c-8b98-4f3d-81d7-86cf3efcb711"> |
+| Item model | <img width="100" alt="whitetree door" src="assets/crafts/whitetree_door.png"> |
 | - | - |
 
 ## Obtaining
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree planks](Whitetree-Planks) | <img width="238" alt="whitetree_door" src="https://github.com/user-attachments/assets/a57d3593-783f-4952-aeab-2437c2fb3eec">|
+| Crafted from [whitetree planks](Whitetree-Planks) | <img width="238" alt="whitetree_door" src="assets/crafts/whitetree_door.png">|
 
 
 ## Usage

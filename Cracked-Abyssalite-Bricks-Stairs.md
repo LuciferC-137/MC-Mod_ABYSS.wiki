@@ -1,6 +1,6 @@
 # Abyssalite Bricks Slab
 
-| This block is a decorative block obtained from the [Cracked Abyssalite Bricks](Cracked-Abyssalite-Bricks) |![cracked_abyssalite_bricks_stairs](https://github.com/user-attachments/assets/e06a008f-65fd-4a96-ae32-4b32d65db701)|
+| This block is a decorative block obtained from the [Cracked Abyssalite Bricks](Cracked-Abyssalite-Bricks) |![cracked_abyssalite_bricks_stairs](assets/crafts/cracked_abyssalite_bricks_stairs.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [Cracked Abyssalite Bricks](Cracked-Abyssalite-Bricks)  | <img width="237" alt="cracked_abyssalite_bricks_stairs" src="https://github.com/user-attachments/assets/a85fd60d-58ea-45c0-bf8c-55b6abfe56fe">|
+| Crafted from [Cracked Abyssalite Bricks](Cracked-Abyssalite-Bricks)  | <img width="237" alt="cracked_abyssalite_bricks_stairs" src="assets/crafts/cracked_abyssalite_bricks_stairs.png">|
 
 ## Usage
 

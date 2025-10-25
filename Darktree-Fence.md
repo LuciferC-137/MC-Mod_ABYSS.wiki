@@ -1,6 +1,6 @@
 # Darktree Fence
 
-| Darktree fence are a decorative block crafted from [darktree planks](Darktree-Planks). |![darktree_fence](https://github.com/user-attachments/assets/3f6c2ae3-d89d-44cd-b48b-9f7e5186b8d5)|
+| Darktree fence are a decorative block crafted from [darktree planks](Darktree-Planks). |![darktree_fence](assets/crafts/darktree_fence.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [darktree planks](Darktree-Planks) |<img width="239" alt="darktree_fence" src="https://github.com/user-attachments/assets/e63c4d62-fd3d-4c7d-a087-da371acbe025">|
+| Crafted from [darktree planks](Darktree-Planks) |<img width="239" alt="darktree_fence" src="assets/crafts/darktree_fence.png">|
 
 ## Usage
 

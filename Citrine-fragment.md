@@ -1,6 +1,6 @@
 # Citrine fragment
 
-| Citrine fragment is dropped when mining [Citrine](Citrine).| <img width="100" alt="citrine fragment" src="https://github.com/user-attachments/assets/7c85cf3e-e326-4f4c-9cfc-bcfd06cd18ce"> |
+| Citrine fragment is dropped when mining [Citrine](Citrine).| <img width="100" alt="citrine fragment" src="assets/crafts/citrine_fragment.png"> |
 | - | - |
 
 ## Obtaining
@@ -9,12 +9,12 @@ Mining [Citrine](Citrine) drops between 1 and 2 citrine fragments (+1 per level 
 
 | Crafts | |
 | - | - |
-| Obtained from [Citrine Block](Citrine-Block) | <img width="239" alt="citrine_fragment" src="https://github.com/user-attachments/assets/90401763-c601-4bb8-8536-8198d5984ece"> |
-| Smelted from amethyst | <img width="170" alt="citrine_fragment_smelting" src="https://github.com/user-attachments/assets/f646c840-7f76-4c6e-ba1c-3b8fc86ccd30"> |
+| Obtained from [Citrine Block](Citrine-Block) | <img width="239" alt="citrine_fragment" src="assets/crafts/citrine_fragment.png"> |
+| Smelted from amethyst | <img width="170" alt="citrine_fragment_smelting" src="assets/crafts/citrine_fragment.png"> |
 
 ## Usage
 
 | Crafts | |
 | - | - |
-| [Citrine block](Citrine-Block) | <img width="239" alt="citrine_block" src="https://github.com/user-attachments/assets/4ce0a6a5-52b1-4819-8e79-06cdf132665c"> |
-| [Citrine](Citrine)| <img width="238" alt="citrine" src="https://github.com/user-attachments/assets/05e9c6d2-dc0f-4832-9a4d-92e46bec1ebe"> |
+| [Citrine block](Citrine-Block) | <img width="239" alt="citrine_block" src="assets/crafts/citrine_fragment.png"> |
+| [Citrine](Citrine)| <img width="238" alt="citrine" src="assets/crafts/citrine_fragment.png"> |

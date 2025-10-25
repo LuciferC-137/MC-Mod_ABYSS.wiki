@@ -1,6 +1,6 @@
 # Whitetree Log
 
-| Whitetree Log form of the trunk of whitetrees. |![whitetree_log](https://github.com/user-attachments/assets/fb093cdd-b99f-40f6-bf69-2af22f464436)|
+| Whitetree Log form of the trunk of whitetrees. |![whitetree_log](assets/blocks/whitetree_log.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -18,6 +18,6 @@ Obtained in [White Forest](White-Forest).
 
 | Crafts | |
 | - | - |
-| Used to obtain [whitetree planks](Whitetree-Planks)| <img width="237" alt="whitetree_planks" src="https://github.com/user-attachments/assets/7f1a0cf6-349a-434b-a662-67a84856702d">|
-| Used to craft [whitetree wood](Whitetree-Wood) | <img width="237" alt="whitetree_wood" src="https://github.com/user-attachments/assets/3f42c860-b1f7-41bd-b559-b4402aa3c9f8">|
+| Used to obtain [whitetree planks](Whitetree-Planks)| <img width="237" alt="whitetree_planks" src="assets/crafts/whitetree_planks.png">|
+| Used to craft [whitetree wood](Whitetree-Wood) | <img width="237" alt="whitetree_wood" src="assets/crafts/whitetree_planks.png">|
 

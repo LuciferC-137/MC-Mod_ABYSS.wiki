@@ -1,6 +1,6 @@
 # Darkdirt
 
-| Darkdirt is the dirt of the [abyss](Abyss-Dimension). |![darkdirt](https://github.com/user-attachments/assets/e9ad48dc-8aba-4608-8f93-510f4daf15ab) |
+| Darkdirt is the dirt of the [abyss](Abyss-Dimension). |![darkdirt](assets/blocks/darkdirt.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shovel

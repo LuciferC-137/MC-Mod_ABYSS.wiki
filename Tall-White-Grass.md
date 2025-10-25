@@ -1,6 +1,6 @@
 # Tall White Grass
 
-| Tall White Grass is part of the [white forest](White-Forest) vegetation. | ![tall_white_grass](https://github.com/user-attachments/assets/799d9d52-4e70-4e18-a84e-75a51700f898)|
+| Tall White Grass is part of the [white forest](White-Forest) vegetation. | ![tall_white_grass](assets/blocks/tall_white_grass.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shears
@@ -14,7 +14,7 @@
 
 This block can be found in [white forests](White-Forest) and obtained using shears.
 
-| Item model |<img width="100" alt="tall white grass" src="https://github.com/user-attachments/assets/db7e8d06-0108-4b1d-8932-215ad9a6c490">|
+| Item model |<img width="100" alt="tall white grass" src="assets/blocks/tall_white_grass.png">|
 | - | - |
 
 ## Usage

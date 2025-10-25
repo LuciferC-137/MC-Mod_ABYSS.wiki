@@ -1,6 +1,6 @@
 # Whitetree Trapdoor
 
-| Whitetree Trapdoors act like wooden trapdoors and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_trapdoor](https://github.com/user-attachments/assets/5fed8f15-b500-4dea-be6a-b788e822b1d9)|
+| Whitetree Trapdoors act like wooden trapdoors and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_trapdoor](assets/blocks/whitetree_trapdoor.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree planks](Whitetree-Planks). | <img width="238" alt="whitetree_trapdoor" src="https://github.com/user-attachments/assets/99cda1bf-45c8-4161-b791-84bb0bd9d12a">||
+| Crafted from [whitetree planks](Whitetree-Planks). | <img width="238" alt="whitetree_trapdoor" src="assets/blocks/whitetree_trapdoor.png">||
 
 
 ## Usage

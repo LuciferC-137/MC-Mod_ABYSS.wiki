@@ -1,6 +1,6 @@
 # White Grass
 
-| White Grass is part of the [white forest](White-Forest) vegetation. |![white_grass](https://github.com/user-attachments/assets/e14151dd-6bca-477d-bcc4-bbbc45221b41)|
+| White Grass is part of the [white forest](White-Forest) vegetation. |![white_grass](assets/blocks/white_grass.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shears
@@ -14,7 +14,7 @@
 
 This block can be found in [white forests](White-Forest) and obtained using shears.
 
-| Item model | <img width="100" alt="white grass" src="https://github.com/user-attachments/assets/8c5f5f41-75f7-4df3-bcbf-9c5374d4a9b7">|
+| Item model | <img width="100" alt="white grass" src="assets/blocks/white_grass.png">|
 | - | - |
 
 ## Usage

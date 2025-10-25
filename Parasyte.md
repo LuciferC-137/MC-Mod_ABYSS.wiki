@@ -1,6 +1,6 @@
 # Parasyte
 
-| A Parasyte is a monster. They do not spawn naturally yet. |![Parasyte](https://github.com/user-attachments/assets/7304c5e0-9724-414e-b6b7-67e51919716d)|
+| A Parasyte is a monster. They do not spawn naturally yet. |![Parasyte](assets/mobs/parasyte.png)|
 | - | - |
 | | Health: 8
 | | Damage: 1

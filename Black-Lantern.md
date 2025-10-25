@@ -1,6 +1,6 @@
 # Black Lantern
 
-| The Black Lantern is a light block found in the [Ancient Citadel](Ancient-Citadel)|![black_lantern_lit](https://github.com/user-attachments/assets/322621b8-0a61-42ab-8c77-f4bde07e4952)|
+| The Black Lantern is a light block found in the [Ancient Citadel](Ancient-Citadel)|![black_lantern_lit](assets/blocks/black_lantern_lit.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,7 +16,7 @@ This block is only drops when mined with silk touch. Otherwise, it drops 1-3 ech
 
 |Craft| |
 | - | - |
-| From echo shard, [pale shard](Pale-shard), and iron nugget | <img width="236" alt="black_lantern" src="https://github.com/user-attachments/assets/404c135a-ea68-4048-a168-39442ba8963e">|
+| From echo shard, [pale shard](Pale-shard), and iron nugget | <img width="236" alt="black_lantern" src="assets/crafts/black_lantern.png">|
 
 ## Usage
 
@@ -24,4 +24,4 @@ Decorative block. Randomly blinks, changing texture and light level.
 
 | Lit | Not lit |
 | - | - |
-| ![black_lantern_lit](https://github.com/user-attachments/assets/7b318f2a-52aa-4983-a77f-da9a8d6a1504)| ![black_lantern](https://github.com/user-attachments/assets/b35be446-93ea-43dc-84e6-5a6e0c182872) |
+| ![black_lantern_lit](assets/blocks/black_lantern_lit.png)| ![black_lantern](assets/crafts/black_lantern.png) |

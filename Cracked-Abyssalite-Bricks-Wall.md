@@ -1,6 +1,6 @@
 # Cracked Abyssalite Bricks Wall
 
-| This block is a decorative block obtained from the [cracked abyssalite bricks](Cracked-Abyssalite-Bricks) |![cracked_abyssalite_bricks_wall](https://github.com/user-attachments/assets/aaec29e5-2870-43a6-a59f-22f67cf4a6a4)|
+| This block is a decorative block obtained from the [cracked abyssalite bricks](Cracked-Abyssalite-Bricks) |![cracked_abyssalite_bricks_wall](assets/crafts/cracked_abyssalite_bricks_wall.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [cracked abyssalite bricks](Cracked-Abyssalite-Bricks) |<img width="236" alt="cracked_abyssalite_bricks_wall" src="https://github.com/user-attachments/assets/1e8be62d-b8b4-45db-b9ef-dfce2b7ae96a"> |
+| Crafted from [cracked abyssalite bricks](Cracked-Abyssalite-Bricks) |<img width="236" alt="cracked_abyssalite_bricks_wall" src="assets/crafts/cracked_abyssalite_bricks_wall.png"> |
 
 ## Usage
 

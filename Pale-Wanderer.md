@@ -2,7 +2,7 @@
 
 
 
-| Pale Wanderers are harmless animals living in the [White Forests](White-Forest). | ![PaleWanderer](https://github.com/user-attachments/assets/5fa90370-ca52-4958-8ce4-0a945f5daf6c)|
+| Pale Wanderers are harmless animals living in the [White Forests](White-Forest). | ![PaleWanderer](assets/mobs/palewanderer.png)|
 | - | - |
 | | Health: 10
 | | Damage: 2

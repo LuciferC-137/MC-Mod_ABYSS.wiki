@@ -1,6 +1,6 @@
 # Whitetree Wood
 
-| Whitetree wood is obtained from [whitetree logs](Whitetree-Log). |![whitetree_wood](https://github.com/user-attachments/assets/f2fb8b1a-2dae-4118-ad70-7fac75c831b6)|
+| Whitetree wood is obtained from [whitetree logs](Whitetree-Log). |![whitetree_wood](assets/crafts/whitetree_wood.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree logs](Whitetree-Log) | <img width="237" alt="whitetree_wood" src="https://github.com/user-attachments/assets/3f42c860-b1f7-41bd-b559-b4402aa3c9f8">|
+| Crafted from [whitetree logs](Whitetree-Log) | <img width="237" alt="whitetree_wood" src="assets/crafts/whitetree_wood.png">|
 
 
 ## Usage

@@ -1,6 +1,6 @@
 # Contagion Incarnation Skull
 
-| The Contagion Incarnation Skull is a trophy obtained from the [Contagion Incarnation](Contagion-Incarnation) |![ContagionIncarnationSkull](https://github.com/user-attachments/assets/d8e48fcb-79de-4127-af42-9e9ab8afe88a) |
+| The Contagion Incarnation Skull is a trophy obtained from the [Contagion Incarnation](Contagion-Incarnation) |![ContagionIncarnationSkull](assets/blocks/contagionincarnationskull.png) |
 | - | - |
 | | Stackable: No
 | | Tool: None
@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-| Item model | <img width="100" alt="contagion_incarnation_skull" src="https://github.com/user-attachments/assets/e66e3c23-62a8-495e-ad5a-3c7718504171"> |
+| Item model | <img width="100" alt="contagion_incarnation_skull" src="assets/items/contagion_incarnation_skull.png"> |
 | - | - |
 
 This block is dropped from the [Contagion Incarnation](Contagion-Incarnation) (when destroying its skeleton).

@@ -2,7 +2,7 @@
 
 
 
-| The Protectors are powerfull and rare creatures that attack hostile mobs. | ![Protector](https://github.com/user-attachments/assets/829747d9-2b80-43fa-92d4-658cf3985c29) |
+| The Protectors are powerfull and rare creatures that attack hostile mobs. | ![Protector](assets/mobs/protector.png) |
 | - | - |
 | | Health: 550
 | | Damage: 30
@@ -26,4 +26,4 @@ A Protector will never hurt the player.
 
 ## Protector Next to its Invoker
 
-<img width="640" alt="protector_and_invoker" src="https://github.com/user-attachments/assets/f1ce103b-6112-4e18-95fe-6a7364c3b218">
+<img width="640" alt="protector_and_invoker" src="assets/screenshots/protector_and_invoker.png">

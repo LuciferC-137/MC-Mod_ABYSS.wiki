@@ -1,6 +1,6 @@
 # Pale Cristal
 
-| Pale Cristal is a crystal found in the [Cristal Caves](Cristal-Cave). | ![pale_cristal](https://github.com/user-attachments/assets/d3fdd555-9aa3-46ba-9ccc-4bf137d6376f)|
+| Pale Cristal is a crystal found in the [Cristal Caves](Cristal-Cave). | ![pale_cristal](assets/crafts/pale_cristal.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,9 +16,9 @@ This block is generated naturally in the [Cristal Caves](Cristal-Cave). Silk Tou
 
 | Crafts | |
 | - | - |
-| Crafted from [pale shards](Pale-shard) |<img width="238" alt="pale_cristal" src="https://github.com/user-attachments/assets/7cb67345-6851-4482-8d04-0a37bd33cf92"> |
+| Crafted from [pale shards](Pale-shard) |<img width="238" alt="pale_cristal" src="assets/crafts/pale_cristal.png"> |
 
-| Item Model |<img width="100" alt="pale cristal" src="https://github.com/user-attachments/assets/199e1b31-5412-49ec-b327-cedfa0788913"> |
+| Item Model |<img width="100" alt="pale cristal" src="assets/crafts/pale_cristal.png"> |
 | - | - |
 
 ## Usage

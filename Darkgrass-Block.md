@@ -1,6 +1,6 @@
 # Darkgrass Block
 
-| Darkgrass is the grass block of the [abyss](Abyss-Dimension). |![darkgrass_block](https://github.com/user-attachments/assets/8d5a5740-bb7d-4f2d-9ff0-db3a6732f044) |
+| Darkgrass is the grass block of the [abyss](Abyss-Dimension). |![darkgrass_block](assets/blocks/darkgrass_block.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shovel

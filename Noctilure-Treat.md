@@ -1,13 +1,13 @@
 # Noctilure Treat
 
-| The Noctilure Treat is used to tame [Noctilures](Noctilure). It is crafted from [Blue Glow Berries](Blue-Glow-Berries), [Deepfruit](Deepfruit) and sugar. | <img width="100" alt="noctilure treat" src="https://github.com/user-attachments/assets/e7778660-22c1-49df-8d78-0dafadb887ab">|
+| The Noctilure Treat is used to tame [Noctilures](Noctilure). It is crafted from [Blue Glow Berries](Blue-Glow-Berries), [Deepfruit](Deepfruit) and sugar. | <img width="100" alt="noctilure treat" src="assets/crafts/noctilure_treat.png">|
 | - | - |
 
 ## Obtaining
 
 | Crafts | |
 | - | - |
-| Shapeless craft from [Blue Glow Berries](Blue-Glow-Berries), [Deepfruit](Deepfruit) and sugar. | <img width="237" alt="noctilure_treat" src="https://github.com/user-attachments/assets/c71a1751-0386-478e-ab2c-424765688164"> |
+| Shapeless craft from [Blue Glow Berries](Blue-Glow-Berries), [Deepfruit](Deepfruit) and sugar. | <img width="237" alt="noctilure_treat" src="assets/crafts/noctilure_treat.png"> |
 
 ## Usage
 

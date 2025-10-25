@@ -1,6 +1,6 @@
 # Abyssalite
 
-| Abyssalite is the stone from the depth of the [abyss](Abyss-Dimension), such as deepslate is for the overworld. | ![abyssalite](https://github.com/user-attachments/assets/073020da-26d0-4d37-895b-84176d286b9f)|
+| Abyssalite is the stone from the depth of the [abyss](Abyss-Dimension), such as deepslate is for the overworld. | ![abyssalite](assets/blocks/abyssalite.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -18,5 +18,5 @@ Abyssalite can be found anywhere on the [abyss](Abyss-Dimension) below the level
 
 Decorative block.
 
-| Can be used to craft other abyssalite variants: |<img width="299" alt="abyssalite_stone_cutting" src="https://github.com/user-attachments/assets/0180fa14-c82a-42e3-8e82-1cc682c4b074">|
+| Can be used to craft other abyssalite variants: |<img width="299" alt="abyssalite_stone_cutting" src="assets/crafts/abyssalite_stone_cutting.png">|
 |-|-|

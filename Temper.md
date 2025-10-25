@@ -2,7 +2,7 @@
 
 
 
-| A Temper is a battle Allay summoned when the player has the [Radiance Bringer](Radiance-Bringer) Effect. They will act as allies for that player, helping him to take down its targets and defending them against its attackers. | ![Temper](https://github.com/user-attachments/assets/0cb41037-4142-4f34-8c47-061156d4d52f)|
+| A Temper is a battle Allay summoned when the player has the [Radiance Bringer](Radiance-Bringer) Effect. They will act as allies for that player, helping him to take down its targets and defending them against its attackers. | ![Temper](assets/mobs/temper.png)|
 | - | - |
 | | Health: 20
 | | Damage: 4

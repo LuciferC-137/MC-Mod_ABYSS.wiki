@@ -1,6 +1,6 @@
 # Whitetree Fence Gate
 
-| Whitetree Fence gates act like wooden fence gates and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_fence_gate](https://github.com/user-attachments/assets/910d2552-7e1d-4c80-911c-2d1da004d855)|
+| Whitetree Fence gates act like wooden fence gates and are crafted from [whitetree planks](Whitetree-Planks). |![whitetree_fence_gate](assets/crafts/whitetree_fence_gate.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree planks](Whitetree-Planks) | <img width="238" alt="whitetree_fence_gate" src="https://github.com/user-attachments/assets/47b7946a-fa20-496e-a19a-6772491afed0"> |
+| Crafted from [whitetree planks](Whitetree-Planks) | <img width="238" alt="whitetree_fence_gate" src="assets/crafts/whitetree_fence_gate.png"> |
 
 
 ## Usage

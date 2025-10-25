@@ -1,6 +1,6 @@
 # Whitetree Leaves
 
-| This block is the leaves of the whitetrees | ![whitetree_leaves](https://github.com/user-attachments/assets/b5b27fff-06ae-49fd-9971-05a53b50ca60) |
+| This block is the leaves of the whitetrees | ![whitetree_leaves](assets/blocks/whitetree_leaves.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shears

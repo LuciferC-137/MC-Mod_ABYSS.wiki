@@ -1,6 +1,6 @@
 # Radiance Cristal
 
-| Radiance Cristal is a crystal found in some [structures](Structures) in the [abyss](Abyss-Dimension). It is very useful as it allows to access all radiant items. | ![radiance_cristal](https://github.com/user-attachments/assets/84b17624-ad26-4168-9c8d-bc084d99571a)|
+| Radiance Cristal is a crystal found in some [structures](Structures) in the [abyss](Abyss-Dimension). It is very useful as it allows to access all radiant items. | ![radiance_cristal](assets/crafts/radiance_cristal.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,9 +16,9 @@ This block is generated in [Cristal Ruins](Cristal-Ruin) and [Tree Sanctuaries](
 
 | Crafts | |
 | - | - |
-| Crafted from [radiance fragments](Radiance-fragment) |<img width="237" alt="radiance_cristal" src="https://github.com/user-attachments/assets/ac00b10d-6d15-4751-a40f-fcb66da59f3e"> |
+| Crafted from [radiance fragments](Radiance-fragment) |<img width="237" alt="radiance_cristal" src="assets/crafts/radiance_cristal.png"> |
 
-| Item Model |<img width="100" alt="radiance cristal" src="https://github.com/user-attachments/assets/ff7ce684-c1af-472e-a4c6-c33774ed09b6">|
+| Item Model |<img width="100" alt="radiance cristal" src="assets/crafts/radiance_cristal.png">|
 | - | - |
 
 ## Usage
@@ -31,4 +31,4 @@ Used to obtain [radiance ingots](Radiance-Ingots).
 
 | Craft ||
 | - | - |
-| Smelt into [radiance ingots](Radiance-Ingots) | <img width="170" alt="radiance_ingots_smelting" src="https://github.com/user-attachments/assets/bebbccaa-c957-46f1-9770-143fe0c915f1">| 
+| Smelt into [radiance ingots](Radiance-Ingots) | <img width="170" alt="radiance_ingots_smelting" src="assets/crafts/radiance_cristal.png">| 

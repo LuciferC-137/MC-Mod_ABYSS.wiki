@@ -1,6 +1,6 @@
 # Dysfunctionning Catalyst
 
-| The Dysfunctionning Catalyst is the corrupted version of the [Radiance Catalyst](Radiance-Catalyst). | ![dysfunctionning_catalyst](https://github.com/user-attachments/assets/b1857c8f-b1fd-4d7b-93e0-9ffcec0d2c6f) |
+| The Dysfunctionning Catalyst is the corrupted version of the [Radiance Catalyst](Radiance-Catalyst). | ![dysfunctionning_catalyst](assets/blocks/dysfunctionning_catalyst.png) |
 | - | - |
 | | Stackable: No
 | | Tool: None
@@ -25,6 +25,6 @@ The Catalyst is responsible for closing the gates and placing the [solid corrupt
 
 | Screen without crystals | Screen with crystals |
 | - | - |
-| <img width="250" alt="dysfunctionning_catalyst_menu_empty" src="https://github.com/user-attachments/assets/d08b79e1-6294-4896-8bba-2ac6537bc115">|<img width="250" alt="dysfunctionning_catalyst_menu" src="https://github.com/user-attachments/assets/ceab2c1d-b9d1-45e2-a32f-f8d63ccd45e9"> |
+| <img width="250" alt="dysfunctionning_catalyst_menu_empty" src="assets/screenshots/dysfunctionning_catalyst_menu_empty.png">|<img width="250" alt="dysfunctionning_catalyst_menu" src="assets/screenshots/dysfunctionning_catalyst_menu_empty.png"> |
 
 

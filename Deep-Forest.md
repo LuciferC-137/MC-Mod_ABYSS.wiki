@@ -1,6 +1,6 @@
 # Deep Forest
 
-| Deep Forests are the most common biome in the [abyss](Abyss-Dimension). | <img width="960" alt="DeepForest" src="https://github.com/user-attachments/assets/16864871-efd9-4ba1-8af0-5c87e0431160">|
+| Deep Forests are the most common biome in the [abyss](Abyss-Dimension). | <img width="960" alt="DeepForest" src="assets/biomes/deepforest.png">|
 | - | - |
 
 # Description

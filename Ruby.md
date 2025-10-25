@@ -1,6 +1,6 @@
 # Ruby
 
-| Ruby is a crystal found in the [Cristal Caves](Cristal-Cave). |![ruby](https://github.com/user-attachments/assets/4a792f67-9d67-48a6-b507-3280dfba308a) |
+| Ruby is a crystal found in the [Cristal Caves](Cristal-Cave). |![ruby](assets/crafts/ruby.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,9 +16,9 @@ This block is generated naturally in the [Cristal Caves](Cristal-Cave). Silk Tou
 
 | Crafts | |
 | - | - |
-| Crafted from [ruby fragments](Ruby-fragment) |<img width="238" alt="ruby" src="https://github.com/user-attachments/assets/3328f4f8-d359-472e-a284-eb41e8494d1a">|
+| Crafted from [ruby fragments](Ruby-fragment) |<img width="238" alt="ruby" src="assets/crafts/ruby.png">|
 
-| Item Model |<img width="100" alt="ruby" src="https://github.com/user-attachments/assets/350b1cc7-c0d5-430a-a376-66efd17dab79">|
+| Item Model |<img width="100" alt="ruby" src="assets/crafts/ruby.png">|
 | - | - |
 
 ## Usage

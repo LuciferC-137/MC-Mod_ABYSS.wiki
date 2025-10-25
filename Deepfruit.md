@@ -1,6 +1,6 @@
 # Deepfruit
 
-| Deepfruit is dropped from the [darktree leaves](Darktree-Leaves) and give night vision when consumed. | <img width="100" alt="deepfruit" src="https://github.com/user-attachments/assets/de36cc12-e5c2-4741-a78d-a9da3497364a">|
+| Deepfruit is dropped from the [darktree leaves](Darktree-Leaves) and give night vision when consumed. | <img width="100" alt="deepfruit" src="assets/items/deepfruit.png">|
 | - | - |
 
 ## Obtaining
@@ -15,4 +15,4 @@ When consumed, it restores 2 points of hunger, has a saturation of 0.2 and gives
 
 | Crafts | |
 | - | - |
-| [Noctilure Treat](Noctilure-Treat) | <img width="237" alt="noctilure_treat" src="https://github.com/user-attachments/assets/c71a1751-0386-478e-ab2c-424765688164"> |
+| [Noctilure Treat](Noctilure-Treat) | <img width="237" alt="noctilure_treat" src="assets/items/deepfruit.png"> |

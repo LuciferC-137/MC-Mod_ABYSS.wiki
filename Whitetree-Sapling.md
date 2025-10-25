@@ -1,6 +1,6 @@
 # Whitetree  Sapling
 
-| Whitetree Sapling are dropped from [whitetree leaves](Whitetree-Leaves) and can be planted to grow whitetrees. |![whitetree_sapling](https://github.com/user-attachments/assets/44de5649-93e4-4b03-b137-e240e7a054ee)|
+| Whitetree Sapling are dropped from [whitetree leaves](Whitetree-Leaves) and can be planted to grow whitetrees. |![whitetree_sapling](assets/blocks/whitetree_sapling.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: None
@@ -14,7 +14,7 @@
 
 Dropped from [whitetree leaves](Whitetree-Leaves) with a 5% chance (6.25% with Fortune I, 8,33% with Fortune II and 10% with Fortune III)
 
-| Item model |<img width="100" alt="whitetree sapling" src="https://github.com/user-attachments/assets/0f6bbcdd-eea3-49d5-b588-735c7ef99cbd">|
+| Item model |<img width="100" alt="whitetree sapling" src="assets/blocks/whitetree_sapling.png">|
 | - | - |
 
 ## Usage

@@ -1,13 +1,13 @@
 # Radiance Helmet
 
-| This Helmet is crafted from [radiance ingots](Radiance-Ingots). | <img width="100" alt="radiance helmet" src="https://github.com/user-attachments/assets/68662a68-822f-4055-9652-f3c5cf808fc6">|
+| This Helmet is crafted from [radiance ingots](Radiance-Ingots). | <img width="100" alt="radiance helmet" src="assets/items/radiance_helmet.png">|
 | - | - |
 
 ## Obtaining
 
 | Crafts | |
 | - | - |
-| Crafted from [radiance ingots](Radiance-Ingots). | <img width="238" alt="radiance_cristal_helmet" src="https://github.com/user-attachments/assets/81da3f16-97c6-40eb-8ee8-021f76ff08a8"> |
+| Crafted from [radiance ingots](Radiance-Ingots). | <img width="238" alt="radiance_cristal_helmet" src="assets/items/radiance_helmet.png"> |
 
 ## Usage
 

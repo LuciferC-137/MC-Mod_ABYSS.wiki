@@ -1,16 +1,16 @@
 # Radiant Staff
 
-| This staff is used to open the portals from the ancient city. | ![radiant_staff_3D](https://github.com/user-attachments/assets/6c985ef2-f47a-41da-a98b-abe270c7afee)|
+| This staff is used to open the portals from the ancient city. | ![radiant_staff_3D](assets/items/radiant_staff_3d.png)|
 | - | - |
 
-| Item Model |<img width="100" alt="radiant staff" src="https://github.com/user-attachments/assets/9ddb893d-d0d9-4000-8d3c-ebb164341d4c"> |
+| Item Model |<img width="100" alt="radiant staff" src="assets/crafts/radiant_staff.png"> |
 | - | - |
 
 ## Obtaining
 
 | Crafts | |
 | - | - |
-| Crafted from a [pure vessel](Pure-Vessel) and [dark sticks](Darkstick) | <img width="238" alt="radiant_staff" src="https://github.com/user-attachments/assets/0fac3474-8757-4cc5-9409-63012a8ce77b">|
+| Crafted from a [pure vessel](Pure-Vessel) and [dark sticks](Darkstick) | <img width="238" alt="radiant_staff" src="assets/crafts/radiant_staff.png">|
 
 ## Usage
 

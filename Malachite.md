@@ -1,6 +1,6 @@
 # Malachite
 
-| Malachite is a crystal found in the [Cristal Caves](Cristal-Cave). | ![malachite](https://github.com/user-attachments/assets/d041159f-6fe5-4583-a040-3ffe1b519b75)|
+| Malachite is a crystal found in the [Cristal Caves](Cristal-Cave). | ![malachite](assets/crafts/malachite.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -16,9 +16,9 @@ This block is generated naturally in the [Cristal Caves](Cristal-Cave). Silk Tou
 
 | Crafts | |
 | - | - |
-| Crafted from [malachite fragments](Malachite-fragment) |<img width="239" alt="malachite" src="https://github.com/user-attachments/assets/3bdb153b-e911-4400-9cbf-462c8cbf4973">|
+| Crafted from [malachite fragments](Malachite-fragment) |<img width="239" alt="malachite" src="assets/crafts/malachite.png">|
 
-| Item Model |<img width="100" alt="malachite" src="https://github.com/user-attachments/assets/7605592a-9f3c-4377-a145-0ce9b89e742d"> |
+| Item Model |<img width="100" alt="malachite" src="assets/crafts/malachite.png"> |
 | - | - |
 
 ## Usage

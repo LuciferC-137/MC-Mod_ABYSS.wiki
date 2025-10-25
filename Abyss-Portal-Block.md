@@ -1,6 +1,6 @@
 # Abyss Portal Block
 
-| The Abyss Portal Block is the block that forms the portal of ancient cities when turned on.|<img width="290" alt="portal_block" src="https://github.com/user-attachments/assets/f2e9477a-bda2-4239-860f-5f9bd7f7862b"> |
+| The Abyss Portal Block is the block that forms the portal of ancient cities when turned on.|<img width="290" alt="portal_block" src="assets/blocks/portal_block.png"> |
 | - | - |
 | | Stackable: No
 | | Tool: None

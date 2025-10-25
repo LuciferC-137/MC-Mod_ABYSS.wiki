@@ -1,20 +1,20 @@
 # Abyssal Scythe
 
-| The Abyssal Scythe is a weapon crafted from [deep ingots](Deep-Ingots) | ![abyssal_scythe_3d](https://github.com/user-attachments/assets/52a18cbb-d8ab-420c-8889-e338061b5de6) |
+| The Abyssal Scythe is a weapon crafted from [deep ingots](Deep-Ingots) | ![abyssal_scythe_3d](assets/items/abyssal_scythe_3d.png) |
 | - | - |
 | damage | 13 |
 | attack speed | 1 |
 | durability | 2031 | 
 
 
-| Item Model | <img width="100" alt="Abyssal Scythe" src="https://github.com/user-attachments/assets/7ee4107d-7676-476f-a3d1-64074e148e7f" /> |
+| Item Model | <img width="100" alt="Abyssal Scythe" src="assets/crafts/abyssal_scythe.png" /> |
 | - | - |
 
 ## Obtaining
 
 | Crafts | |
 | - | - |
-| Crafted from [deep ingots](Deep-Ingots) and [darksticks](Darkstick) | <img width="240" alt="abyssal scythe" src="https://github.com/user-attachments/assets/426cabd5-29f9-44a6-82ab-d785bcf0105d" />|
+| Crafted from [deep ingots](Deep-Ingots) and [darksticks](Darkstick) | <img width="240" alt="abyssal scythe" src="assets/crafts/abyssal_scythe.png" />|
 
 ## Usage
 

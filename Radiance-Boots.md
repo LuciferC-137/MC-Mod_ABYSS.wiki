@@ -1,13 +1,13 @@
 # Radiance Boots
 
-| Those boots are crafted from [radiance ingots](Radiance-Ingots). |<img width="100" alt="radiance boots" src="https://github.com/user-attachments/assets/f93ff15a-d058-4763-8851-ee60a80becd6">|
+| Those boots are crafted from [radiance ingots](Radiance-Ingots). |<img width="100" alt="radiance boots" src="assets/items/radiance_boots.png">|
 | - | - |
 
 ## Obtaining
 
 | Crafts | |
 | - | - |
-| Crafted from [radiance ingots](Radiance-Ingots). | <img width="238" alt="radiance_cristal_boots" src="https://github.com/user-attachments/assets/36b50dd4-d913-4aef-8f36-ff156b6d2b7e">|
+| Crafted from [radiance ingots](Radiance-Ingots). | <img width="238" alt="radiance_cristal_boots" src="assets/items/radiance_boots.png">|
 
 ## Usage
 

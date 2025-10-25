@@ -1,6 +1,6 @@
 # Cracked Abyssalite Bricks
 
-| This block is a decorative block obtained from the [abyssalite bricks](Abyssalite-Bricks). |![cracked_abyssalite](https://github.com/user-attachments/assets/7595a428-0e4b-47ff-b1b0-5d5c28fa2aab)|
+| This block is a decorative block obtained from the [abyssalite bricks](Abyssalite-Bricks). |![cracked_abyssalite](assets/blocks/cracked_abyssalite.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Smelted from [abyssalite bricks](Abyssalite-Bricks) |<img width="169" alt="cracked_brick_furnace" src="https://github.com/user-attachments/assets/6982df6d-5fc6-4919-ab16-197d3e4d763b">|
+| Smelted from [abyssalite bricks](Abyssalite-Bricks) |<img width="169" alt="cracked_brick_furnace" src="assets/crafts/cracked_brick_furnace.png">|
 
 ## Usage
 
@@ -22,6 +22,6 @@ Decorative block used to obtain other cracked variants.
 
 | Crafts | |
 | - | - |
-| [Cracked Abyssalite Bricks Slab](Cracked-Abyssalite-Bricks-Slab) | <img width="239" alt="cracked_abyssalite_bricks_slab" src="https://github.com/user-attachments/assets/642b2507-1d65-4560-80b4-36728ebcfa9d">|
-| [Cracked Abyssalite Bricks Stairs](Cracked-Abyssalite-Bricks-Stairs) | <img width="237" alt="cracked_abyssalite_bricks_stairs" src="https://github.com/user-attachments/assets/a85fd60d-58ea-45c0-bf8c-55b6abfe56fe">|
-| [Cracked Abyssalite Bricks Wall](Cracked-Abyssalite-Bricks-Wall) |<img width="236" alt="cracked_abyssalite_bricks_wall" src="https://github.com/user-attachments/assets/1e8be62d-b8b4-45db-b9ef-dfce2b7ae96a"> |
+| [Cracked Abyssalite Bricks Slab](Cracked-Abyssalite-Bricks-Slab) | <img width="239" alt="cracked_abyssalite_bricks_slab" src="assets/crafts/cracked_brick_furnace.png">|
+| [Cracked Abyssalite Bricks Stairs](Cracked-Abyssalite-Bricks-Stairs) | <img width="237" alt="cracked_abyssalite_bricks_stairs" src="assets/crafts/cracked_brick_furnace.png">|
+| [Cracked Abyssalite Bricks Wall](Cracked-Abyssalite-Bricks-Wall) |<img width="236" alt="cracked_abyssalite_bricks_wall" src="assets/crafts/cracked_brick_furnace.png"> |

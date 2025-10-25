@@ -7,23 +7,23 @@ For a starter guide on what you can do in the abyss, see the **[Game Tutorial](G
 *Explore the desolated lands of the abyss, dive into the depths of its caves and unravel the mysteries of this corrupted realm.*
 
 The Abyss is composed of three surface biomes:
-* The [Deep Forest](../biomes/Deep-Forest.md)
-* The [White Forest](../biomes/White-Forest.md)
-* The [Waste Lands](../biomes/Waste-Land.md)
+* The [Deep Forest](Deep-Forest)
+* The [White Forest](White-Forest)
+* The [Waste Lands](Waste-Land)
 
 And one underground biome:
-* The [Cristal Cave](../biomes/Cristal-Cave.md)
+* The [Cristal Cave](Cristal-Cave)
 
-The surface is mainly covered with [Deep Forest](../biomes/Deep-Forest.md), and [White Forests](../biomes/White-Forest.md) are very rare.
+The surface is mainly covered with [Deep Forest](Deep-Forest), and [White Forests](White-Forest) are very rare.
 
 You can encounter ancient cities on the surface, various ruins with some valuable treasures, secret sanctuaries, and more.
 
-Some creatures survived in the abyss, such as [Deep Lurkers](../mobs/Deep-Lurker.md) or [Pale Wanderers](../mobs/Pale-Wanderer.md). They learnt how to escape danger.
+Some creatures survived in the abyss, such as [Deep Lurkers](Deep-Lurker) or [Pale Wanderers](Pale-Wanderer). They learnt how to escape danger.
 
 To enter the Abyss, there are three way:
 * Jump into the Void
-* Use an [Abyss Diver](../items/Abyss-Diver.md)
-* Light up a portal with a [Radiant Staff](../items/Radiant-Staff.md)
+* Use an [Abyss Diver](Abyss-Diver)
+* Light up a portal with a [Radiant Staff](Radiant-Staff)
 
 To go inside the abyss for the first time, you will need to jump into the Void of any dimension. But be careful, this method is highly unstable and can teleport you high in the sky of the abyss.
 

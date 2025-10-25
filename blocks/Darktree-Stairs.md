@@ -1,6 +1,6 @@
 # Darktree Stairs
 
-| Darktree stairs are a decorative block crafted from [darktree planks](Darktree-Planks.md). |![darkplanks_stairs](../assets/blocks/darkplanks_stairs.png)|
+| Darktree stairs are a decorative block crafted from [darktree planks](Darktree-Planks). |![darkplanks_stairs](assets/blocks/darkplanks_stairs.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [darktree planks](Darktree-Planks.md) | <img width="238" alt="darktree_stairs" src="../assets/crafts/darktree_stairs.png">|
+| Crafted from [darktree planks](Darktree-Planks) | <img width="238" alt="darktree_stairs" src="assets/crafts/darktree_stairs.png">|
 
 ## Usage
 

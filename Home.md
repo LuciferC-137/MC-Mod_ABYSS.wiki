@@ -4,10 +4,10 @@
 
 Those pages describe the dimension "Abyss" added through this mod and all the new features it includes.
 
-|[Abyss Dimension](general/Abyss-Dimension.md)|[Biomes](general/Biomes.md) | [Mobs](general/Mobs.md) | [Structures](general/Structures.md) | [Blocks](Blocks) | [Items](general/Items.md) |
+|[Abyss Dimension](Abyss-Dimension)|[Biomes](Biomes) | [Mobs](Mobs) | [Structures](Structures) | [Blocks](Blocks) | [Items](Items) |
 | - | - | - | - | - | - |
 
-|[Advancements](general/Advancements.md)| [Mob Effects](general/Mob-Effects.md) | [Weather Events](general/Weather-Events.md) | [Paintings](general/Paintings.md) | [Enchantments](general/Enchantments.md) | [Musics](general/Musics.md)|
+|[Advancements](Advancements)| [Mob Effects](Mob-Effects) | [Weather Events](Weather-Events) | [Paintings](Paintings) | [Enchantments](Enchantments) | [Musics](Musics)|
 | - | - | - | - | - | - |
 
 <img width="790" alt="showcase_1" src="assets/logo/mod_showcase_full.png">
@@ -28,10 +28,10 @@ Will you choose to fight the darkness or to become a part of it ?
 
 ## Mod Versions
 
-| [First Release](patch/First-Release.md) | 1.0 |
+| [First Release](First-Release) | 1.0 |
 | - | - |
 
-[See all patch notes](patch/Patch-Notes.md)
+[See all patch notes](Patch-Notes)
 
 ## Specifications
 | Minecraft Version | Forge |Neoforge|

@@ -1,6 +1,6 @@
 # Darktree Trapdoor
 
-| Darktree trapdoors like any other wood trapdoor, and crafted from darktree planks. |![darktree_trapdoor](../assets/blocks/darktree_trapdoor.png)|
+| Darktree trapdoors like any other wood trapdoor, and crafted from darktree planks. |![darktree_trapdoor](assets/blocks/darktree_trapdoor.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from darktree planks | <img width="239" alt="darktree_trapdoor" src="../assets/crafts/darktree_trapdoor.png"> |
+| Crafted from darktree planks | <img width="239" alt="darktree_trapdoor" src="assets/crafts/darktree_trapdoor.png"> |
 
 ## Usage
 

@@ -1,6 +1,6 @@
 # White Torchflower
 
-| White torchflowers are part of the [white forest](../biomes/White-Forest.md) vegetation. |![white_torchflower](../assets/blocks/white_torchflower.png)|
+| White torchflowers are part of the [white forest](White-Forest) vegetation. |![white_torchflower](assets/blocks/white_torchflower.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shears
@@ -12,9 +12,9 @@
 
 ## Obtaining
 
-This block can be found in [white forests](../biomes/White-Forest.md) and are always dropped when broken.
+This block can be found in [white forests](White-Forest) and are always dropped when broken.
 
-| Item model | <img width="100" alt="white torchflower" src="../assets/items/white_torchflower.png">|
+| Item model | <img width="100" alt="white torchflower" src="assets/items/white_torchflower.png">|
 | - | - |
 
 ## Usage

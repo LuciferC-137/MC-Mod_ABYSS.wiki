@@ -1,6 +1,6 @@
 # Darktree Slab
 
-| Darktree slabs are a decorative block crafted from [darktree planks](Darktree-Planks.md). |![darktree_slab](../assets/blocks/darktree_slab.png)|
+| Darktree slabs are a decorative block crafted from [darktree planks](Darktree-Planks). |![darktree_slab](assets/blocks/darktree_slab.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [darktree planks](Darktree-Planks.md) | <img width="239" alt="darktree_slabs" src="../assets/crafts/darktree_slabs.png">|
+| Crafted from [darktree planks](Darktree-Planks) | <img width="239" alt="darktree_slabs" src="assets/crafts/darktree_slabs.png">|
 
 ## Usage
 

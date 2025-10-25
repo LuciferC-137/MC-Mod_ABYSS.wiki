@@ -1,6 +1,6 @@
 # Whitetree Slabs
 
-| Whitetree Slabs are decorative blocks crafted from [whitetree planks](Whitetree-Planks.md). |![whitetree_slab](../assets/blocks/whitetree_slab.png)|
+| Whitetree Slabs are decorative blocks crafted from [whitetree planks](Whitetree-Planks). |![whitetree_slab](assets/blocks/whitetree_slab.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [whitetree planks](Whitetree-Planks.md). |<img width="239" alt="whitetree_slabs" src="../assets/crafts/whitetree_slabs.png">|
+| Crafted from [whitetree planks](Whitetree-Planks). |<img width="239" alt="whitetree_slabs" src="assets/crafts/whitetree_slabs.png">|
 
 
 ## Usage

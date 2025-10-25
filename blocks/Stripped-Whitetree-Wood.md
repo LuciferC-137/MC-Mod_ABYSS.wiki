@@ -1,6 +1,6 @@
 # Stripped Whitetree Wood
 
-| Stripped Whitetree Wood is a decorative wood. |![stripped_whitetree_wood](../assets/blocks/stripped_whitetree_wood.png)|
+| Stripped Whitetree Wood is a decorative wood. |![stripped_whitetree_wood](assets/blocks/stripped_whitetree_wood.png)|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Axe
@@ -14,7 +14,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from [stripped whitetree logs](Stripped-Whitetree-Log.md) |<img width="238" alt="stripped_whitetree_wood" src="../assets/crafts/stripped_whitetree_wood.png">|
+| Crafted from [stripped whitetree logs](Stripped-Whitetree-Log) |<img width="238" alt="stripped_whitetree_wood" src="assets/crafts/stripped_whitetree_wood.png">|
 
 ## Usage
 

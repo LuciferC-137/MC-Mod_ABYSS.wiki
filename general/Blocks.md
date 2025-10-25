@@ -1,191 +1,191 @@
 # Dirt
 
-[Darkdirt](../blocks/Darkdirt.md)
+[Darkdirt](Darkdirt)
 
-[Darkgrass Block](../blocks/Darkgrass-Block.md)
+[Darkgrass Block](Darkgrass-Block)
 
 # Abyssalite blocks
 
 ## Abyssalite stone variants
 
-[Abyssalite](../blocks/Abyssalite.md)
+[Abyssalite](Abyssalite)
 
-[Abyssalite Bricks](../blocks/Abyssalite-Bricks.md)
+[Abyssalite Bricks](Abyssalite-Bricks)
 
-[Abyssalite Bricks Slabs](../blocks/Abyssalite-Bricks-Slab.md)
+[Abyssalite Bricks Slabs](Abyssalite-Bricks-Slab)
 
-[Abyssalite Bricks Stairs](../blocks/Abyssalite-Bricks-Stairs.md)
+[Abyssalite Bricks Stairs](Abyssalite-Bricks-Stairs)
 
-[Abyssalite Bricks Wall](../blocks/Abyssalite-Bricks-Wall.md)
+[Abyssalite Bricks Wall](Abyssalite-Bricks-Wall)
 
-[Chiseled Abyssalite](../blocks/Chiseled-Abyssalite.md)
+[Chiseled Abyssalite](Chiseled-Abyssalite)
 
-[Cracked Abyssalite Bricks](../blocks/Cracked-Abyssalite-Bricks.md)
+[Cracked Abyssalite Bricks](Cracked-Abyssalite-Bricks)
 
-[Cracked Abyssalite Bricks Slab](../blocks/Cracked-Abyssalite-Bricks-Slab.md)
+[Cracked Abyssalite Bricks Slab](Cracked-Abyssalite-Bricks-Slab)
 
-[Cracked Abyssalite Bricks Stairs](../blocks/Cracked-Abyssalite-Bricks-Stairs.md)
+[Cracked Abyssalite Bricks Stairs](Cracked-Abyssalite-Bricks-Stairs)
 
-[Cracked Abyssalite Bricks Wall](../blocks/Cracked-Abyssalite-Bricks-Wall.md)
+[Cracked Abyssalite Bricks Wall](Cracked-Abyssalite-Bricks-Wall)
 
 ## Abyssalite ores
 
-[Abyssalite Coal Ore](../blocks/Abyssalite-Coal-Ore.md)
+[Abyssalite Coal Ore](Abyssalite-Coal-Ore)
 
-[Abyssalite Deep Ore](../blocks/Abyssalite-Deep-Ore.md)
+[Abyssalite Deep Ore](Abyssalite-Deep-Ore)
 
-[Abyssalite Diamond Ore](../blocks/Abyssalite-Diamond-Ore.md)
+[Abyssalite Diamond Ore](Abyssalite-Diamond-Ore)
 
-[Abyssalite Lapis Ore](../blocks/Abyssalite-Lapis-Ore.md)
+[Abyssalite Lapis Ore](Abyssalite-Lapis-Ore)
 
 # Deep Forest Vegetation
 
 ## Vegetation
 
-[Blue Bush](../blocks/Blue-Bush.md)
+[Blue Bush](Blue-Bush)
 
-[Darkgrass](../blocks/Dark-Grass.md)
+[Darkgrass](Dark-Grass)
 
-[Tall Darkgrass](../blocks/Tall-Darkgrass.md)
+[Tall Darkgrass](Tall-Darkgrass)
 
-[Deepflower](../blocks/Deepflower.md)
+[Deepflower](Deepflower)
 
-[Darktree Sapling](../blocks/Darktree-Sapling.md)
+[Darktree Sapling](Darktree-Sapling)
 
-[Darktree Leaves](../blocks/Darktree-Leaves.md)
+[Darktree Leaves](Darktree-Leaves)
 
 ## Wood
 
-[Darktree Log](../blocks/Darktree-Log.md)
+[Darktree Log](Darktree-Log)
 
-[Darktree Wood](../blocks/Darktree-Wood.md)
+[Darktree Wood](Darktree-Wood)
 
-[Stripped Darktree Log](../blocks/Stripped-Darktree-Log.md)
+[Stripped Darktree Log](Stripped-Darktree-Log)
 
-[Stripped Darktree Wood](../blocks/Stripped-Darktree-Wood.md)
+[Stripped Darktree Wood](Stripped-Darktree-Wood)
 
-[Darktree Planks](../blocks/Darktree-Planks.md)
+[Darktree Planks](Darktree-Planks)
 
-[Darktree Slabs](../blocks/Darktree-Slab.md)
+[Darktree Slabs](Darktree-Slab)
 
-[Darktree Stairs](../blocks/Darktree-Stairs.md)
+[Darktree Stairs](Darktree-Stairs)
 
-[Darktree Door](../blocks/Darktree-Door.md)
+[Darktree Door](Darktree-Door)
 
-[Darktree Trapdoor](../blocks/Darktree-Trapdoor.md)
+[Darktree Trapdoor](Darktree-Trapdoor)
 
-[Darktree Fence](../blocks/Darktree-Fence.md)
+[Darktree Fence](Darktree-Fence)
 
-[Darktree Fence Gate](../blocks/Darktree-Fence-Gate.md)
+[Darktree Fence Gate](Darktree-Fence-Gate)
 
-[Darktree Button](../blocks/Darktree-Button.md)
+[Darktree Button](Darktree-Button)
 
-[Darktree Pressure Plate](../blocks/Darktree-Pressure-Plate.md)
+[Darktree Pressure Plate](Darktree-Pressure-Plate)
 
 # White Forest Vegetation
 
 ## Vegetation
 
-[White Grass](../blocks/White-Grass.md)
+[White Grass](White-Grass)
 
-[Tall White Grass](../blocks/Tall-White-Grass.md)
+[Tall White Grass](Tall-White-Grass)
 
-[White Torchflower](../blocks/White-Torchflower.md)
+[White Torchflower](White-Torchflower)
 
-[Whitetree Sapling](../blocks/Whitetree-Sapling.md)
+[Whitetree Sapling](Whitetree-Sapling)
 
-[Whitetree Leaves](../blocks/Whitetree-Leaves.md)
+[Whitetree Leaves](Whitetree-Leaves)
 
 ## Wood
 
-[Whitetree Log](../blocks/Whitetree-Log.md)
+[Whitetree Log](Whitetree-Log)
 
-[Whitetree Wood](../blocks/Whitetree-Wood.md)
+[Whitetree Wood](Whitetree-Wood)
 
-[Stripped Whitetree Log](../blocks/Stripped-Whitetree-Log.md)
+[Stripped Whitetree Log](Stripped-Whitetree-Log)
 
-[Stripped Whitetree Wood](../blocks/Stripped-Whitetree-Wood.md)
+[Stripped Whitetree Wood](Stripped-Whitetree-Wood)
 
-[Whitetree Planks](../blocks/Whitetree-Planks.md)
+[Whitetree Planks](Whitetree-Planks)
 
-[Whitetree Slabs](../blocks/Whitetree-Slabs.md)
+[Whitetree Slabs](Whitetree-Slabs)
 
-[Whitetree Stairs](../blocks/Whitetree-Stairs.md)
+[Whitetree Stairs](Whitetree-Stairs)
 
-[Whitetree Door](../blocks/Whitetree-Door.md)
+[Whitetree Door](Whitetree-Door)
 
-[Whitetree Trapdoor](../blocks/Whitetree-Trapdoor.md)
+[Whitetree Trapdoor](Whitetree-Trapdoor)
 
-[Whitetree Fence](../blocks/Whitetree-Fence.md)
+[Whitetree Fence](Whitetree-Fence)
 
-[Whitetree Fence Gate](../blocks/Whitetree-Fence-Gate.md)
+[Whitetree Fence Gate](Whitetree-Fence-Gate)
 
-[Whitetree Button](../blocks/Whitetree-button.md)
+[Whitetree Button](Whitetree-button)
 
-[Whitetree Pressure Plate](../blocks/Whitetree-Pressure-Plate.md)
+[Whitetree Pressure Plate](Whitetree-Pressure-Plate)
 
 # Crystals
 
 ## Crystal Blocks
 
-[Echo Block](../blocks/Echo-Block.md)
+[Echo Block](Echo-Block)
 
-[Pale cristal Block](../blocks/Pale-cristal-Block.md)
+[Pale cristal Block](Pale-cristal-Block)
 
-[Citrine Block](../blocks/Citrine-Block.md)
+[Citrine Block](Citrine-Block)
 
-[Malachite Block](../blocks/Malachite-Block.md)
+[Malachite Block](Malachite-Block)
 
-[Ruby Block](../blocks/Ruby-Block.md)
+[Ruby Block](Ruby-Block)
 
 ## Crystal buds
 
 ### Neutral Crystals
 
-[Echo Cristal](../blocks/Echo-Cristal.md)
+[Echo Cristal](Echo-Cristal)
 
-[Pale Cristal](../blocks/Pale-Cristal.md)
+[Pale Cristal](Pale-Cristal)
 
-[Citrine](../blocks/Citrine.md)
+[Citrine](Citrine)
 
-[Malachite](../blocks/Malachite.md)
+[Malachite](Malachite)
 
-[Ruby](../blocks/Ruby.md)
+[Ruby](Ruby)
 
 ### Power Crystals
 
-[Radiance Cristal](../blocks/Radiance-Cristal.md)
+[Radiance Cristal](Radiance-Cristal)
 
-[Deepcristal](../blocks/Deepcristal.md)
+[Deepcristal](Deepcristal)
 
 # Other
 
 ## Functional Blocks
 
-[Protector Invoker](../blocks/Protector-Invoker.md)
+[Protector Invoker](Protector-Invoker)
 
-[Radiance Catalyst](../blocks/Radiance-Catalyst.md)
+[Radiance Catalyst](Radiance-Catalyst)
 
 ## Miscellaneous
 
-[Deepblock](../blocks/Deepblock.md)
+[Deepblock](Deepblock)
 
-[Solid Corruption](../blocks/Solid-Corruption.md)
+[Solid Corruption](Solid-Corruption)
 
-[Black Lantern](../blocks/Black-Lantern.md)
+[Black Lantern](Black-Lantern)
 
-[Reinforced Glass](../blocks/Reinforced-Glass.md)
+[Reinforced Glass](Reinforced-Glass)
 
-[Contagion Incarnation Skull](../blocks/Contagion-Incarnation-Skull.md)
+[Contagion Incarnation Skull](Contagion-Incarnation-Skull)
 
-[Wind Whisperer](../blocks/Wind-Whisperer.md)
+[Wind Whisperer](Wind-Whisperer)
 
 ## Not obtainable
 
-[Dysfunctionning Catalyst](../blocks/Dysfunctionning-Catalyst.md)
+[Dysfunctionning Catalyst](Dysfunctionning-Catalyst)
 
-[Liquid Corruption](../blocks/Liquid-Corruption.md)
+[Liquid Corruption](Liquid-Corruption)
 
-[Abyss Portal Block](../blocks/Abyss-Portal-Block.md)
+[Abyss Portal Block](Abyss-Portal-Block)
 
-[Soul Spawner](../blocks/Soul-Spawner.md)
+[Soul Spawner](Soul-Spawner)

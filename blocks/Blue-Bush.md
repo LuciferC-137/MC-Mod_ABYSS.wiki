@@ -1,6 +1,6 @@
 # Blue Bush
 
-| Blue bushes are part of the [Deep Forest](../biomes/Deep-Forest.md) Vegetation. | ![bluebush](../assets/blocks/blue_bush.png) |
+| Blue bushes are part of the [Deep Forest](Deep-Forest) Vegetation. | ![bluebush](assets/blocks/blue_bush.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shears
@@ -12,9 +12,9 @@
 
 ## Obtaining
 
-This block can be found in [deep forest](../biomes/Deep-Forest.md) and obtained using shears.
+This block can be found in [deep forest](Deep-Forest) and obtained using shears.
 
-| Item model | <img width="100" alt="blue bush" src="../assets/items/blue_bush.png">|
+| Item model | <img width="100" alt="blue bush" src="assets/items/blue_bush.png">|
 | - | - |
 
 ## Usage
@@ -23,4 +23,4 @@ Produce berries when bonemeal is used on it. Berries can be harvest by interacti
 
 | Blue bush without berries | Blue bush with berries |
 | - | - |
-|![bluebush](../assets/blocks/blue_bush.png) |![bluebush](../assets/blocks/blue_bush_berry.png) |
+|![bluebush](assets/blocks/blue_bush.png) |![bluebush](assets/blocks/blue_bush_berry.png) |

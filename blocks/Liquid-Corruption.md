@@ -1,6 +1,6 @@
 # Liquid Corruption
 
-| Liquid corruption is found under the level -54 and replace lava in the abyss. Every entity entering the liquid corruption will get the [Corrupted](../effects/Corrupted.md) effect and will be dealt an additional 3 damages per seconds as long as it stays inside. | ![liquid_corruption](../assets/blocks/liquid_corruption.png) |
+| Liquid corruption is found under the level -54 and replace lava in the abyss. Every entity entering the liquid corruption will get the [Corrupted](Corrupted) effect and will be dealt an additional 3 damages per seconds as long as it stays inside. | ![liquid_corruption](assets/blocks/liquid_corruption.png) |
 | - | - |
 | | Stackable: No
 | | Tool: None
@@ -26,11 +26,11 @@
 
 ## Obtaining
 
-Cannot be obtained. However, a block of [Solid Corruption](Solid-Corruption.md) will randomly turned into Liquid Corruption if its not in contact with another fluid (Water or Lava).
+Cannot be obtained. However, a block of [Solid Corruption](Solid-Corruption) will randomly turned into Liquid Corruption if its not in contact with another fluid (Water or Lava).
 
 Cannot be harvested in a bucket or any fluid holder.
 
-When exposed to Water or Lava, Liquid Corruption instantly turns into [Solid Corruption](Solid-Corruption.md).
+When exposed to Water or Lava, Liquid Corruption instantly turns into [Solid Corruption](Solid-Corruption).
 
 ## Usage
 

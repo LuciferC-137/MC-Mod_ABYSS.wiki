@@ -1,6 +1,6 @@
 # Cristal Cave
 
-| Cristal Caves are underground biomes generating widely in the [abyss](../general/Abyss-Dimension.md). | <img width="960" alt="CristalCave" src="../assets/biomes/cristalcave.png">|
+| Cristal Caves are underground biomes generating widely in the [abyss](Abyss-Dimension). | <img width="960" alt="CristalCave" src="assets/biomes/cristalcave.png">|
 | - | - |
 
 # Description

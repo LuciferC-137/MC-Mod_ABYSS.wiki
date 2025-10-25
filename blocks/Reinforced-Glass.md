@@ -1,6 +1,6 @@
 # Reinforced Glass
 
-| Reinforced Glass is a strong translucent block found in the Ancient Citadel. | <img width="290" alt="reinforced_glass" src="../assets/blocks/reinforced_glass.png"> |
+| Reinforced Glass is a strong translucent block found in the Ancient Citadel. | <img width="290" alt="reinforced_glass" src="assets/blocks/reinforced_glass.png"> |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: None
@@ -12,7 +12,7 @@
 
 ## Obtaining
 
-This block is generated naturally in the Ancient Citadel. Silk Touch must be used to drop this block, otherwise it drops from 0 to 2 [pale shards](../items/Pale-shard.md), 0 to 2 echo shards, and 0 to 3 iron nuggets.
+This block is generated naturally in the Ancient Citadel. Silk Touch must be used to drop this block, otherwise it drops from 0 to 2 [pale shards](Pale-shard), 0 to 2 echo shards, and 0 to 3 iron nuggets.
 
 It can also be obtained from the chests in the librairy of the Ancient Citadel.
 

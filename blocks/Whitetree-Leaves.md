@@ -1,6 +1,6 @@
 # Whitetree Leaves
 
-| This block is the leaves of the whitetrees | ![whitetree_leaves](../assets/blocks/whitetree_leaves.png) |
+| This block is the leaves of the whitetrees | ![whitetree_leaves](assets/blocks/whitetree_leaves.png) |
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Shears
@@ -16,8 +16,8 @@ Obtained be using shears of a silk touch tool. Otherwise, it will drop:
 
 | Drop | Fortune I | Fortune II | Fortune III | Fortune IV |
 | - | - | - | - | - |
-| [whitetree sapling](Whitetree-Sapling.md) | 5% | 6.25% | 8.33% | 10% |
-| [white seed](../items/White-Seed.md) | 2% | 2.2% | 2.5% | 3.3% | 10% |
+| [whitetree sapling](Whitetree-Sapling) | 5% | 6.25% | 8.33% | 10% |
+| [white seed](White-Seed) | 2% | 2.2% | 2.5% | 3.3% | 10% |
 
 
 

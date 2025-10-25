@@ -1,11 +1,11 @@
 ## Surface biomes
 
-[Waste Land](../biomes/Waste-Land.md)
+[Waste Land](Waste-Land)
 
-[Deep Forest](../biomes/Deep-Forest.md)
+[Deep Forest](Deep-Forest)
 
-[White Forest](../biomes/White-Forest.md)
+[White Forest](White-Forest)
 
 ## Underground biomes
 
-[Cristal Cave](../biomes/Cristal-Cave.md)
+[Cristal Cave](Cristal-Cave)

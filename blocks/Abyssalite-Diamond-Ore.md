@@ -1,6 +1,6 @@
 # Abyssalite Diamond Ore
 
-| This block is the diamond ore found in the depths of the [abyss](../general/Abyss-Dimension.md). | <img width="290" alt="abyssalite_diamond_ore" src="../assets/blocks/abyssalite_diamond_ore.png">|
+| This block is the diamond ore found in the depths of the [abyss](Abyss-Dimension). | <img width="290" alt="abyssalite_diamond_ore" src="assets/blocks/abyssalite_diamond_ore.png">|
 | - | - |
 | | Stackable: Yes (64)
 | | Tool: Pickaxe
@@ -12,8 +12,8 @@
 
 ## Obtaining
 
-This block can be found in the abyss under the level 64 where the [abyssalite](Abyssalite.md) begins to generate. Diamond Ore is more frequent in the [abyss](../general/Abyss-Dimension.md) than in the overworld. This block requires silk touch to obtain, otherwise it will drop one diamond, (between 1-2 with Fortune I, between 1-3 with Fortune II, etc).
+This block can be found in the abyss under the level 64 where the [abyssalite](Abyssalite) begins to generate. Diamond Ore is more frequent in the [abyss](Abyss-Dimension) than in the overworld. This block requires silk touch to obtain, otherwise it will drop one diamond, (between 1-2 with Fortune I, between 1-3 with Fortune II, etc).
 
 ## Usage
 
-Used as a source for diamonds in the [abyss](../general/Abyss-Dimension.md).
+Used as a source for diamonds in the [abyss](Abyss-Dimension).

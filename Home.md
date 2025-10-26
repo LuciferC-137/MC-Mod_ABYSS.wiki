@@ -4,6 +4,8 @@
 
 Those pages describe the dimension "Abyss" added through this mod and all the new features it includes.
 
+**WIKI CURRENTLY UPDATING** for 1.1.0 new content
+
 |[Abyss Dimension](Abyss-Dimension)|[Biomes](Biomes) | [Mobs](Mobs) | [Structures](Structures) | [Blocks](Blocks) | [Items](Items) |
 | - | - | - | - | - | - |
 

@@ -1,0 +1,17 @@
+This wiki uses grouped folder to organize things. Sadly, Github does not support subfolders for links.
+Therefore, the python script wiki-link-converter.py is used to convert all links to local subfolder to root.
+This allows git to properly detect links. The link restoration to subfolder architecture is performed using mapping.json
+
+CONVERT TO ROOT:
+python3 ./wiki-link-convert.py --wiki-dir . --direction to-root --write-mapping mapping.json
+
+
+CONVERT TO LOCAL
+python3 ./wiki-link-convert.py --wiki-dir . --direction to-local
+
+Examples of performed modifications:
+to-root  : filesystem-style -> root-based (Blocks.md -> Blocks, ../assets/x.png -> assets/x.png)
+to-local : root-based -> filesystem-style, computed per file (Blocks -> ../general/Blocks.md, assets/x.png -> relative path)
+
+Additionnaly, the script import_item_textures.py (with corresponding executable import_item_textures.sh) is used to
+import textures from the item assets of the repo into the wiki asset folder and expand the images.

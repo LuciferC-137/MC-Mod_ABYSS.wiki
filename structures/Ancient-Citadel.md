@@ -5,7 +5,7 @@
 
 ## Generation
 
-This structure can generate in [Deep Forests](Deep-Forest) and [Waste Land](Waste-Land). It is found deep underground, its pillars touching the level -53.
+This structure can generate in caves with no special biomes under [Deep Forests](Deep-Forest) and [Waste Land](Waste-Land) or in cave biomes [Blinding Depth](Blinding-Depth) and [Echo Caves](Echo-Cave). It is found deep underground, its pillars touching the level -53.
 
 ## Mobs
 

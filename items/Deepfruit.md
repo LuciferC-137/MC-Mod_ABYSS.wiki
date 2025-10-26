@@ -1,6 +1,6 @@
 # Deepfruit
 
-| Deepfruit is dropped from the [darktree leaves](Darktree-Leaves) and give night vision when consumed. | <img width="100" alt="deepfruit" src="assets/items/deepfruit.png">|
+| Deepfruit is dropped from the [darktree leaves](Darktree-Leaves) and give night vision when consumed. | <img width="100" alt="deepfruit" src="assets/items/deep_fruit.png">|
 | - | - |
 
 ## Obtaining

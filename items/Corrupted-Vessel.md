@@ -7,7 +7,7 @@
 
 | Crafts | |
 | - | - |
-| Crafted from glass, [pale fragments](Pale-fragment) and [corrupted essence](Corrupted-Essence). | <img width="238" alt="corrupted_vessel" src="assets/crafts/corrupted_vessel.png">|
+| Crafted from glass, [pale fragments](Pale-shard) and [corrupted essence](Corrupted-Essence). | <img width="238" alt="corrupted_vessel" src="assets/crafts/corrupted_vessel.png">|
 
 ## Usage
 

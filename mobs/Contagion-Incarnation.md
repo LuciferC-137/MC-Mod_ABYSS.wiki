@@ -1,6 +1,6 @@
 # Contagion Incarnation
 
-| The Contagion Incarnation is the final boss of the [abyss](Abyss-Dimension). It can be invoked through the [Dysfunctionning Catalyst](Dysfunctionning-Catalyst) found in a [Ancient Citadel](Ancient-Citadel) |![ContagionIncarnation](assets/mobs/contagionincarnation.png)|
+| The Contagion Incarnation is the final boss of the [abyss](Abyss-Dimension). It can be invoked through the [Dysfunctionning Catalyst](Dysfunctionning-Catalyst) found in an [Ancient Citadel](Ancient-Citadel) |![ContagionIncarnation](assets/mobs/contagionincarnation.png)|
 | - | - |
 | | Health: 1000
 | | Damage: 10
@@ -10,11 +10,11 @@
 
 The Contagion Incarnation does not spawn naturally. It can be summoned using a spawn egg from the creative menu or using the command `\summon wardentools:contagion_incarnation`.
 
-In survival, the Incarnation can be summoned using a [Dysfunctionning Catalyst](Dysfunctionning-Catalyst) found in a [Ancient Citadel](Ancient-Citadel).
+In survival, the Incarnation can be summoned using a [Dysfunctionning Catalyst](Dysfunctionning-Catalyst) found in an [Ancient Citadel](Ancient-Citadel).
 
-Once the catalyst is filled with a crystals, the contagion will be summoned, emerging from the fountain of [liquid corruption](Liquid-Corruption) under the central tower of the [Ancient Laboratory](Ancient-Citadel#ancient-laboratory).
+Once the catalyst is filled with all jewelery items, the contagion will be summoned, emerging from the fountain of [liquid corruption](Liquid-Corruption) under the central tower of the [Ancient Laboratory](Ancient-Citadel#ancient-laboratory).
 
-Once summoned, the Incarnation will not dispawn unless it is killed.
+Once summoned, the Incarnation does not dispawn unless it is killed.
 
 ## Fight
 

@@ -9,11 +9,13 @@ Each temple is generated above its corresponding crystal cave. Therefore, they c
 
 ## Mobs
 
-Crystal Temples all have Crystal Golems in them. Those creatures are the mechanical guardians of those sacred places. They take care of the temple. They will attack the player if provoked or if the jewel is stolen.
+Crystal Temples all have [Crystal Golems](Crystal-Golem) in them. Those creatures are the mechanical guardians of those sacred places. They take care of the temple. They will attack the player if provoked or if the [jewel](Jewelry) is stolen.
 
 ## Structure
 
 Each Temple has the same outside layout, but each type has a specific challenge inside. There is one special interior for each type of crystal, but different temples of the same crystal will have the same interior (exept for chest placement that can vary).
+
+Each Temple has a resonance chamber, a room with a huge round glass. This room always has one [Crystal Infuser](Crystal-Infuser) that can be used to find the next temple in the order below:
 
 | Crystal Temples | |
 | - | - |

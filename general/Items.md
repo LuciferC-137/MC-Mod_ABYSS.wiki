@@ -35,10 +35,12 @@
 | [Abyssal Scythe](Abyssal-Scythe) | <img width="50" alt="Abyssal Scythe" src="assets/items/abyssal_scythe.png" /> |
 | [Radiant Spear](Radiant-Spear) | <img width="50" alt="Radiant Spear" src="assets/items/radiant_spear.png" />|
 
-## Other
+## Other tools
 
 | | |
 | - | - |
+| [Wind Journal](Wind-Journal) | <img width="50" alt="journal" src="assets/items/wind_journal.png">|
+| [Crystal Resonator](Crystal-Resonator) | <img width="50" alt="resonator" src="assets/items/crystal_resonator.png">|
 | [Whistle](Whistle) | <img width="50" alt="whistle" src="assets/items/whistle.png" /> |
 
 
@@ -52,14 +54,25 @@
 |[Radiance fragment](Radiance-fragment)|<img width="50" alt="radiance fragment" src="assets/items/radiance_fragment.png">|
 
 
-## Neutral crystals
+## Natural crystals
 
 | | |
 | - | - |
+|[Ruby fragment](Ruby-fragment)|<img width="50" alt="ruby fragment" src="assets/items/ruby_fragment.png">|
 |[Citrine fragment](Citrine-fragment)|<img width="50" alt="citrine fragment" src="assets/items/citrine_fragment.png">|
 |[Malachite fragment](Malachite-fragment)|<img width="50" alt="malachite fragment" src="assets/items/malachite_fragment.png">|
-|[Ruby fragment](Ruby-fragment)|<img width="50" alt="ruby fragment" src="assets/items/ruby_fragment.png">|
 |[Pale shard](Pale-shard)|<img width="50" alt="pale fragment" src="assets/items/pale_shard.png">|
+
+# Jewelry
+
+| | |
+| - | - |
+| [Pendant of Balance](Pendant-of-Balance) | <img width="50" alt="pendant" src="assets/items/pendant_of_balance.png">|
+| [Strength Bracelet](Strength-Bracelet) | <img width="50" alt="bracelet" src="assets/items/strength_bracelet.png">|
+| [Mind Tiara](Mind-Tiara) | <img width="50" alt="tiara" src="assets/items/mind_tiara.png">|
+| [Ring of Will](Ring-of-Will) | <img width="50" alt="ring" src="assets/items/ring_of_will.png">|
+| [Shadow Ornament](Shadow-Ornament) | <img width="50" alt="shadow" src="assets/items/shadow_ornament.png">|
+| [Light Ornament](Light-Ornament) | <img width="50" alt="light" src="assets/items/light_ornament.png">|
 
 # Materials
 
@@ -110,13 +123,21 @@
 |[Radiant Core](Radiant-Core)|<img width="50" alt="radiant core" src="assets/items/radiant_core.png">|
 |[Wind Whisperer](Wind-Whisperer)|<img width="50" alt="wind whisperer" src="assets/items/wind_whisperer.png">|
 
+# Entity Drops
+
+| | |
+| - | - |
+| [Noctilure Feather](Noctilure-Feather) | <img width="50" alt="feather" src="assets/items/noctilure_feather.png">|
+| [Lurker's Eye](Lurker-Eye) | <img width="50" alt="eye" src="assets/items/lurker_eye.png">|
+| [Wanderer's Paw](Wanderer-Paw) | <img width="50" alt="paw" src="assets/items/wanderer_paw.png">|
+
 # Foods
 
 ## Player consumable
 
 | | |
 | - | - |
-| [Deepfruit](Deepfruit) | <img width="50" alt="deepfruit" src="assets/items/deepfruit.png"> |
+| [Deepfruit](Deepfruit) | <img width="50" alt="deepfruit" src="assets/items/deep_fruit.png"> |
 | [White Seed](White-Seed) | <img width="50" alt="white seed" src="assets/items/white_seed.png"> |
 | [Blue Glow Berries](Blue-Glow-Berries) | <img width="50" alt="blue glow berries" src="assets/items/blue_glow_berries.png">
 
@@ -144,6 +165,8 @@
 |[Whitetree Chestboat](Whitetree-Chestboat)|<img width="50" alt="whitetree chestboat" src="assets/items/whitetree_chest_boat.png">|
 
 # Miscellaneous
+
+## Discs
 
 | | |
 | - | - |

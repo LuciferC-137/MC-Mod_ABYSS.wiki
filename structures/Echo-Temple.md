@@ -5,11 +5,13 @@
 
 ## Generation
 
-Echo Temples are generated above Echo Caves. They can be found using a Crystal Resonator infused with Echo.
+Echo Temples are generated above [Echo Caves](Echo-Cave). They can be found using a [Crystal Resonator](Crystal-Resonator) infused with Echo shards.
 
 ## Mobs
 
-Crystal Golems appear in those Temples. Those creatures are the mechanical guardians of those sacred places. They take care of the temple. They will attack the player if provoked or if the jewel is stolen. It is the only place where they are generated with sculk layers on them. It does not affect any of their mechanics.
+[Crystal Golems](Crystal-Golem) appear in those Temples. Those creatures are the mechanical guardians of those sacred places. They take care of the temple. They will attack the player if provoked or if the [jewel](Jewelry) is stolen. It is the only place where they are generated with sculk layers on them. It does not affect any of their mechanics.
+
+Some [Soul Spawners](Soul-Spawner) can be found in this temples.
 
 ## Structure
 

@@ -42,7 +42,7 @@
 | - | - |
 | [Blue Bush](Blue-Bush) | <img width="50"  src="assets/blocks/blue_bush.png">|
 |[Darkgrass](Dark-Grass) | <img width="50"  src="assets/blocks/dark_grass.png">|
-| [Tall Darkgrass](Tall-Darkgrass) | <img width="50"  src="assets/blocks/tall_dark_grass.png">|
+| [Tall Darkgrass](Tall-Dark-Grass) | <img width="50"  src="assets/blocks/tall_dark_grass.png">|
 | [Deepflower](Deepflower) | <img width="50"  src="assets/blocks/deepflower.png">|
 | [Darktree Sapling](Darktree-Sapling) | <img width="50"  src="assets/blocks/darktree_sapling.png">|
 | [Darktree Leaves](Darktree-Leaves) | <img width="50"  src="assets/blocks/darktree_leaves.png">|

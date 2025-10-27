@@ -21,3 +21,6 @@ This block is not obtainable.
 ## Usage
 
 It is purely decorative and enhance sculk patches everywhere in the [Abysss](Abyss-Dimension). They are sculk-like block that can have different shape depending on their connection to form tendril-like structures.
+
+***Sculk Tendril generated in the Deep Forest***
+![sculk_tendril](assets/screenshots/sculk_tendril.png)

@@ -1,3 +1,11 @@
+# Crystal Temple Update 1.1
+
+## 1.1.0
+**Only available for 1.21.1**
+
+The huge ***Crystal Temple*** Update is here ! Go check what's new in the full patch-note: [Crystal Temple Patch Note](Crystal-Temple-Update)
+
+
 # First Release 1.0
 
 ## 1.0.3

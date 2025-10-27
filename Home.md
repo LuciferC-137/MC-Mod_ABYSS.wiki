@@ -4,7 +4,7 @@
 
 Those pages describe the dimension "Abyss" added through this mod and all the new features it includes.
 
-**WIKI CURRENTLY UPDATING** for 1.1.0 new content
+**CRYSTAL TEMPLE UPDATE IS HERE!** Go check what's new: **[1.1 patch note](Crystal-Temple-Update)**
 
 |[Abyss Dimension](Abyss-Dimension)|[Biomes](Biomes) | [Mobs](Mobs) | [Structures](Structures) | [Blocks](Blocks) | [Items](Items) |
 | - | - | - | - | - | - |
@@ -30,8 +30,10 @@ Will you choose to fight the darkness or to become a part of it ?
 
 ## Mod Versions
 
-| [First Release](First-Release) | 1.0 |
-| - | - |
+| Release Name | Mod Version | Available Minecraft version |
+| - | - | - |
+| [Crystal Temple Update](Crystal-Temple-Update) | 1.1 | 1.21.1 |
+|[First Release](First-Release) | 1.0 | 1.20.4 / 1.20.6 / 1.21 / 1.21 / 1.21.1 |
 
 [See all patch notes](Patch-Notes)
 

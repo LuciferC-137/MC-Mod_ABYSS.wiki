@@ -37,3 +37,8 @@
 
 ---
 
+## License
+
+- [See the terms](Liscence)
+
+---

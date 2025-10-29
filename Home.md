@@ -61,3 +61,9 @@ Will you choose to fight the darkness or to become a part of it ?
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dive-into-the-abyss) |[Planet Minecraft](https://www.planetminecraft.com/mod/dive-into-the-abyss/) |
 | [Modrinth](https://modrinth.com/mod/dive-into-the-abyss) | [Minecraft.fr](https://minecraft.fr/forum/threads/mod-1-0-0-dive-into-the-abyss.276752/)|
 
+## License
+
+The code in this repository is available is available under the GPL-3.0 license.
+The textures and musics in this repository are not covered by the GPL-3.0 license and remain the property of their author.
+
+You want to use any part of this repository in another case than playing the Mod ? **[See the terms](Liscence)**

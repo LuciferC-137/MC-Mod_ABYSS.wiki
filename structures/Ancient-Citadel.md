@@ -29,7 +29,13 @@ Many [Soul Spawners](Soul-Spawner) can be found in the Ancient Laboratory.
 ### Librairy
 
 
-<img width="290" alt="librairy" src="assets/structures/librairy.png>The Librairy is a part of the Ancient Citadel can can randomly generate. Inside, chests with interesting loot are found, such as crystals, enchanted books, diamonds tools and armors, corrupted essence, enchanted golden apple, etc.### Tesseract<img width="290" alt="tesseract" src="assets/structures/tesseract.png">
+<img width="290" alt="librairy" src="assets/structures/librairy.png">
+
+The Librairy is a part of the Ancient Citadel can randomly generate. Inside, chests with interesting loot are found, such as crystals, enchanted books, diamonds tools and armors, corrupted essence, enchanted golden apple, etc.
+
+### Tesseract
+
+<img width="290" alt="tesseract" src="assets/structures/tesseract.png">
 
 The tesseract is a container for many crystals. It has many radiance and deep crystals inside it, but it is also filled with corruption. Some black lantern around it can be replaced by [Soul Spawners](Soul-Spawner).
 

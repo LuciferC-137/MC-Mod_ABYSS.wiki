@@ -5,7 +5,7 @@
 - [Home](Home)
 - [Read the Game Tutorial](Game-Tutorial)
 - [Patch Notes](Patch-Notes)
-- [Crystal Temple Update (v1.1)](Crystal-Temple-Update) 
+- [Crystal Temple Update (v1.1)](Crystal-Temple-Update)
 - [First Release (v1.0)](First-Release)
 
 ---
@@ -39,6 +39,6 @@
 
 ## License
 
-- [See the terms](Liscence)
+- [See the terms](License)
 
 ---

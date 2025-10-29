@@ -12,7 +12,7 @@ There are many exclusive musics in the abyss mod. Each has an associated disc.
 
 ## RIGHTS
 
-Those terms are also available [here](Liscence).
+Those terms are also available [here](License).
 
 **Copyright (c) 2025 Fenrir C-137. All rights reserved.**
 

@@ -66,4 +66,4 @@ Will you choose to fight the darkness or to become a part of it ?
 The code in this repository is available under the GPL-3.0 license.
 The textures and musics in this repository are not covered by the GPL-3.0 license and remain the property of their author.
 
-You want to use any part of this repository in another case than playing the Mod ? **[See the terms](Liscence)**
+You want to use any part of this repository in another case than playing the Mod ? **[See the terms](License)**

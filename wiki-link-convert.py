@@ -132,7 +132,7 @@ def process_file(md_abs_path: str, wiki_dir: str, direction: str, page_index: di
         content = f.read()
 
     if direction == 'to-root':
-        base_transform = to_root_transform
+        base_transform = to_root_transform # type: ignore
     else:
         def base_transform(u):
             return to_local_transform(u, wiki_dir, md_abs_path, page_index)

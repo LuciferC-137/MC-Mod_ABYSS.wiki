@@ -20,6 +20,8 @@ Each temple contains one piece of [jewelry](Jewelry), unique items that can be u
 
 # Visual overhaul and flora
 
+***To see comparisons between old and new textures, check out the [Graphic Overhaul page](Graphic-Overhaul) !***
+
 This update also reworks most of the visuals in the Abyss. Crystals, stone and plants textures, sky rendering, fog effect, colored grass, and many other visuals have been improved. New particles also make the exploration more immersive. Further enhancing the immersion in the abyss, new plants and features have been added to the [Deep Forest.](Deep-Forest) Depth Vines now grow beneath the Dark Trees foliage and [Sculk Tendrils](Sculk-Tendril) rise from sculk patches.
 
 

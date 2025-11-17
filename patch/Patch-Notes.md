@@ -1,5 +1,9 @@
 # Crystal Temple Update 1.1
 
+## 1.1.1
+
+- Fixed an issue that could cause incompatibility with other mods trying to access potion registries.
+
 ## 1.1.0
 **Only available for 1.21.1**
 

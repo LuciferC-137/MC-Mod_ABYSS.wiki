@@ -15,3 +15,4 @@ One [Crystal Golems](Crystal-Golem) appears in those Temples. Those creatures ar
 
 Pale Temples are the last temples encountered in the Abyss. The [jewel](Jewelry) is at the top of the main room, at the end of a simple jump using [Sonic Blasters](Sonic-Blaster).
 
+In resonance chamber of this temple, a chest with an ancient citadel map can be found. This map will guide you to the [Ancient Citadel](Ancient-Citadel) where the final boss of the Abyss is located.

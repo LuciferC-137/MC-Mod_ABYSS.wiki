@@ -18,13 +18,23 @@ One way is to farm enchantments until you got enough stuff with [Stealth](Enchan
 
 ### Noctilure
 
-Another way is to tame local animals once in the abyss. The [Noctilure](Noctilure) is a flying mount that will enable you to reach the sky quietly. The [Noctilure](Noctilure) doesn't make any noise when it walk or fly. To tame a [Noctilure](Noctilure), you will need to craft a [Noctilure Treat](Noctilure-Treat). All the components to craft it are in the abyss, except for sugar, so make sure you bring some with you if you want to tame one.
+Another way is to tame local animals once in the abyss. The [Noctilure](Noctilure) is a flying mount that will enable you to reach the sky quietly. The [Noctilure](Noctilure) doesn't make any noise when it walk or fly. To tame a [Noctilure](Noctilure), you will need to craft a [Noctilure Treat](Noctilure-Treat). All the components to craft it are in the abyss.
 
 ### The way back
 
 To come back from the abyss, you need to have an [abyss diver](Abyss-Diver) or a [radiant staff](Radiant-Staff). The easiest to get is the first. To craft it, you need glass (that you **MUST** bring from the overworld), [pale cristal](Pale-Cristal) and [corrupted essence](Corrupted-Essence). The crystals are found in the crystal biome discussed below, and the essence can be obtained from killing a Warden. You will probably want to kill the warden *before* going to the abyss, it would be easier to get your stuff back if you die in the overworld fighting the Warden.
 
 # What to do in the Abyss
+
+## The Three items to craft
+
+When you arrive in the abyss, there are three items you should try to craft as soon as possible. First, the [Abyss Diver](Abyss-Diver) <img width="20" alt="abyss diver" src="assets/items/abyss_diver.png"> to be able to come back safely. Second, the [Crystal Resonator](Crystal-Resonator) <img width="20" alt="dark stick" src="assets/items/crystal_resonator.png"> to be able to find your way in the abyss and locate the [Crystal Temples](Crystal-Temple). Third, the [Wind Whisperer](Wind-Whisperer) <img width="20" alt="wind whisperer" src="assets/items/wind_whisperer.png"> to learn about the lore of the abyss.
+
+## The Path of the Crystals
+
+To follow the story of the abyss, you will have to find the [Crystal Temples](Crystal-Temple). You can craft a [Crystal Resonator](Crystal-Resonator) to guide you to each temple one after another. Each temple gives you a new piece of [Jewelry](Jewelry) that is used to summon the final boss of the dimension in the [Ancient Citadel](Ancient-Citadel).
+
+Each type of Temple has a different challenge.
 
 ## Biome overview
 
@@ -43,11 +53,22 @@ The most common one is the [Deep Forest](Deep-Forest). You can found ancient cit
 There is nothing to do in [wastelands](Waste-Land), it's rather difficult to progress in them, and there is almost no light. Avoid them if you can.
 
 
-### Cristal Caves
+### Crystal Caves
 
-The biome [Cristal Cave](Cristal-Cave) is common in the depth. Neutral crystals are generated everywhere there. This biome is interesting as it can give you those neutral cristals. They are useful only in [Ancient Citadels](Ancient-Citadel), but you need very few of them, so you'll probably have some when you need them anyway.
+The biome [Crystal Cave](Cristal-Cave) is common in the depth. Neutral crystals are generated everywhere there. This biome is interesting as it can give you those neutral cristals. They are useful only in [Ancient Citadels](Ancient-Citadel), but you need very few of them, so you'll probably have some when you need them anyway.
 
-## The Goal in the Abyss
+There are also six variant of this biome, each one corresponding to one of the crystal types.
+- [Amethyst Cave](Amethyst-Cave)
+- [Ruby Cave](Ruby-Cave)
+- [Citrine Cave](Citrine-Cave)
+- [Malachite Cave](Malachite-Cave)
+- [Echo Cave](Echo-Cave)
+- [Pale Cave](Pale-Cave)
+
+They don't have anything special except that they generate their respective crystal type in large quantity. [Crystal Temples](Crystal-Temple) always spawn above the corresponding cave.
+
+
+## The Power Crystals
 
 ### The path of the Corruption
 
@@ -59,11 +80,12 @@ There is no ore to obtain [radiance fragment](Radiance-fragment), the radiance e
 
 First, you can craft a [radiance catalyst](Radiance-Catalyst). This will be your most basic tool to purify all corrupted materials. You can see the list of what you can purify in the same page. You can for instance obtain a [Protector](Protector) to help you fight monsters.
 
-### Defeat the Boss
+## Defeat the Boss
 
-To follow and learn the story of the abyss, you will need to find an [Ancient Citadel](Ancient-Citadel). They are generated in the depth, at the [Liquid Corruption](Liquid-Corruption) level (which replace lava in the abyss).
+To follow and learn the story of the abyss, you will need to find an [Ancient Citadel](Ancient-Citadel). They are generated in the depth, at the [Liquid Corruption](Liquid-Corruption) level which replace lava in the abyss. A map to an ancient citadel can be found in the last of the [Crystal Temples](Crystal-Temple), the [Pale-Temple](Pale-Temple).
 
 There lies the final boss of the dimension: the [Contagion Incarnation](Contagion-Incarnation). It has more life than any monster in all of Vanilla Minecraft, so be prepared.
 
-You can also find a [Wind Whisperer](Wind-Whisperer) in the [Hall of Glass](Ancient-Citadel#hall-of-glass) of this structure. The Wind Whisperer allows you to hear the wind. From time to time, a piece of information about the story of the abyss will be displayed in the chat.
+## The Whispers of the Wind
 
+You can also find a [Wind Whisperer](Wind-Whisperer) in the [Hall of Glass](Ancient-Citadel#hall-of-glass) of an [Ancient Citadel](Ancient-Citadel) or craft it. The Wind Whisperer allows you to hear the wind. From time to time, a piece of information about the story of the abyss will be displayed in the chat. All this lore is available to you in your [Wind Journal](Wind-Journal) once you have heard it.

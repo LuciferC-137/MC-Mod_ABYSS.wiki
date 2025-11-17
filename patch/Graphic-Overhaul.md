@@ -14,8 +14,8 @@ A lot of work was put into crystal textures to make them feel more natural and f
 
 | | Old Texture | New Texture |
 | - | - | - |
-| [Absysalite](Absysalite) | <img width="200" src="assets/legacy/blocks/abyssalite.png" alt="old_abyssalite"> | <img width="200" src="assets/blocks/abyssalite.png" alt="new_abyssalite"> |
-| [Absysalite Bricks](Absysalite-Bricks) | <img width="200" src="assets/legacy/blocks/abyssalite_bricks.png" alt="old_abyssalite_bricks"> | <img width="200" src="assets/blocks/abyssalite_bricks.png" alt="new_abyssalite_bricks"> |
+| [Absysalite](Abyssalite) | <img width="200" src="assets/legacy/blocks/abyssalite.png" alt="old_abyssalite"> | <img width="200" src="assets/blocks/abyssalite.png" alt="new_abyssalite"> |
+| [Absysalite Bricks](Abyssalite-Bricks) | <img width="200" src="assets/legacy/blocks/abyssalite_bricks.png" alt="old_abyssalite_bricks"> | <img width="200" src="assets/blocks/abyssalite_bricks.png" alt="new_abyssalite_bricks"> |
 | [Deep Ore](Abyssalite-Deep-Ore) | <img width="200" src="assets/legacy/blocks/abyssalite_deep_ore.png" alt="old_deep_ore"> | <img width="200" src="assets/blocks/abyssalite_deep_ore.png" alt="new_deep_ore"> |
 
 ### Crystals
@@ -40,7 +40,7 @@ A lot of work was put into crystal textures to make them feel more natural and f
 | | Old Texture | New Texture |
 | - | - | - |
 | [Dark Tree Leaves](Darktree-Leaves) | <img width="200" src="assets/legacy/blocks/darktree_leaves.png" alt="old_dark_tree_leaves"> | <img width="200" src="assets/blocks/darktree_leaves.png" alt="new_dark_tree_leaves"> |
-| [White Tree Leaves](White-Tree-Leaves) | <img width="200" src="assets/legacy/blocks/whitetree_leaves.png" alt="old_white_tree_leaves"> | <img width="200" src="assets/blocks/whitetree_leaves.png" alt="new_white_tree_leaves"> |
+| [White Tree Leaves](Whitetree-Leaves) | <img width="200" src="assets/legacy/blocks/whitetree_leaves.png" alt="old_white_tree_leaves"> | <img width="200" src="assets/blocks/whitetree_leaves.png" alt="new_white_tree_leaves"> |
 | [Blue Bush](Blue-Bush) | <img width="200" src="assets/legacy/blocks/bluebush.png" alt="old_blue_bush"> | <img width="200" src="assets/blocks/blue_bush.png" alt="new_blue_bush"> |
 
 ### Other
@@ -57,7 +57,7 @@ A lot of work was put into crystal textures to make them feel more natural and f
 
 ## Sky & Ambiance
 
-The sky has been entirely reworked, now featuring a dynamic procedural star rendering system that makes the Abyss feel more alive and immersive. The [Depth Vines](Depth-Vines) has also been added below dark tree foliage, providing a more dense vegetation look and better light and shadows inside this biome. The [Sculk Tendrils](Sculk-Tendrils) have also been added, contributing to enforce the sculk invasion theme in the Abyss.
+The sky has been entirely reworked, now featuring a dynamic procedural star rendering system that makes the Abyss feel more alive and immersive. The [Depth Vines](Depth-Vines) has also been added below dark tree foliage, providing a more dense vegetation look and better light and shadows inside this biome. The [Sculk Tendrils](Sculk-Tendril) have also been added, contributing to enforce the sculk invasion theme in the Abyss.
 
 | | Old Sky | New Sky |
 | - | - | - |

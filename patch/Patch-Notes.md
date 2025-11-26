@@ -1,5 +1,11 @@
 # Crystal Temple Update 1.1
 
+## 1.1.2
+
+- Fixed portal not breaking when breaking its frame
+- Fixed Warden Heart not performing the laser attack correctly
+- Fixed Temper visual flaping and maxed number spawned by the Radiance Bringer effect
+
 ## 1.1.1
 
 - Fixed an issue that could cause incompatibility with other mods trying to access potion registries.

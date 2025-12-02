@@ -1,5 +1,17 @@
 # Crystal Temple Update 1.1
 
+## 1.1.3
+
+- Weapons are now enchantable again. Both can have Unbreaking, Mending and Looting. The [Scyth](Abyssal-Scythe) can also have Sweeping Edge and the [Spear](Radiant-Spear) can have Piercing.
+- Added a recipe for the [Sonic Blaster](Sonic-Blaster).
+- Fixed a lot of spelling mistakes and grammar issues thanks to `koro0o1`.
+- Fixed [darkdirt](Darkdirt) not be mineable with a shovel. Fixed [darkgrass block](Darkgrass-Block) to only drop when using silk touch.
+- Fixed [Shadow](Shadow) not jumping.
+- Fixed [Contagion Incarnation](Contagion-Incarnation) getting stuck in walls.
+- Fixed [Darktree Leaves](Darktree-Leaves) decaying even on trees when too for away from logs (decaying distance increased).
+- Fixed plant stems glitching when interacting with sculk during world generation.
+- Added back loot in [explorer house](Explorer-House) chests.
+
 ## 1.1.2
 
 - Fixed portal not breaking when breaking its frame

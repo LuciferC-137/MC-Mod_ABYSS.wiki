@@ -13,6 +13,10 @@
 
 Sonic Blasters can only be found in [Pale Temples](Pale-Temple).
 
+| Crafts | |
+| - | - |
+| Crafted from [pale shards](Pale-shard), [abyssalite](Abyssalite) and redstone |<img width="238" alt="ruby" src="assets/crafts/sonic_blaster.png">|
+
 ## Usage
 
 When next to any Crystal Block, the Sonic Blasters is powered. While powered, a redstone input creates a harmless sonic blast, only applying knockback to every entity in the direction of the sonic blaster.

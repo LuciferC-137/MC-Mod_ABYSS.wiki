@@ -2,6 +2,7 @@
 
 ## 1.1.3
 
+- Fixed an incompatibility issue that could arise when parsing empty commands.
 - Weapons are now enchantable again. Both can have Unbreaking, Mending and Looting. The [Scyth](Abyssal-Scythe) can also have Sweeping Edge and the [Spear](Radiant-Spear) can have Piercing.
 - Added a recipe for the [Sonic Blaster](Sonic-Blaster).
 - Fixed a lot of spelling mistakes and grammar issues thanks to `koro0o1`.
@@ -11,6 +12,7 @@
 - Fixed [Darktree Leaves](Darktree-Leaves) decaying even on trees when too for away from logs (decaying distance increased).
 - Fixed plant stems glitching when interacting with sculk during world generation.
 - Added back loot in [explorer house](Explorer-House) chests.
+Update 1.1.3
 
 ## 1.1.2
 

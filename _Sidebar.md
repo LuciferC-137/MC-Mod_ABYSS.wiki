@@ -7,6 +7,7 @@
 - [Patch Notes](Patch-Notes)
 - [Crystal Temple Update (v1.1)](Crystal-Temple-Update)
 - [First Release (v1.0)](First-Release)
+- [Configuration](Configuration)
 
 ---
 

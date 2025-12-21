@@ -1,6 +1,6 @@
 # Armors
 
- ## Deepcristal
+## Deepcristal
 | | |
 | - | - |
 | [Deepcristal Helmet](Deepcristal-Helmet) | <img width="50" alt="deepcristal helmet" src="assets/items/deepcristal_helmet.png"> |
@@ -171,4 +171,3 @@
 | | |
 | - | - |
 | [Discs](Discs)|<img width="50" alt="Music Disc Abyss" src="assets/items/music_disc_abyss.png" /><img width="50" alt="Music Disc DeepForest" src="assets/items/music_disc_deepforest.png" /><img width="50" alt="Music Disc Incarnation" src="assets/items/music_disc_incarnation.png" /><img width="50" alt="Music Disc WhiteForest" src="assets/items/music_disc_whiteforest.png" />|
-

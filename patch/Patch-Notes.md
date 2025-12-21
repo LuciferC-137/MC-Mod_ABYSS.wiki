@@ -1,5 +1,33 @@
 # Crystal Temple Update 1.1
 
+## 1.1.4 Quality Of Life
+
+This update includes new features to improve your experience with the mod, especially new settings and better compatibility.
+
+**Available config options:**
+
+- Configurable [Armor](Items#Armors) Values
+- Configurable [Warden Heart](Warden-Heart) Laser damage
+- Toggle [wind](The-Whispers-of-the-Wind) messages
+- Toggle the fall into the void teleporting to the Abyss
+- Configurable Fog Distance
+- Toggle [Weather](Weather-Events) in the Abyss
+
+[See the full configuration documentation here](Configuration)
+
+**Shader compability improvements**
+
+Shaders are still not perfect, and a lot of them break the ambiance in the Abyss. But at least, Complementary should work a bit! (With right settings, like disabling the clouds). No more strange light rays in the Abyss!
+
+**Music Manager**
+
+The mod now has a custom music manager for the Abyss. It changes almost nothing for now, except fade-in and out for most musics. More musics improvements are still to come!
+
+**Other changes**
+
+- New wood textures for [Darktrees](Darktree-Log) and [Whitetrees](Whitetree-Log).
+- New [sapling](Darktree-Sapling) texture for Darktree.
+
 ## 1.1.3
 
 - Fixed an incompatibility issue that could arise when parsing empty commands.

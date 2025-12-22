@@ -38,6 +38,10 @@ Will you choose to fight the darkness or to become a part of it ?
 [See all patch notes](Patch-Notes)
 
 ## Specifications
+
+:warning: **It is highly recommended to play on Neoforge 1.21.1 for the best experience.**
+**Other minecraft versions and mod loaders will not receive updates anymore.**
+
 | Minecraft Version | Forge |Neoforge|
 | - | - | - |
 | 1.21.3 | :white_check_mark: | :x: |

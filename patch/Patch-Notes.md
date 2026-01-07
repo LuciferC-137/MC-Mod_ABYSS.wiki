@@ -15,7 +15,7 @@ This update includes new features to improve your experience with the mod, espec
 
 [See the full configuration documentation here](Configuration)
 
-**Shader compability improvements**
+**Shader compatibility improvements**
 
 Shaders are still not perfect, and a lot of them break the ambiance in the Abyss. But at least, Complementary should work a bit! (With right settings, like disabling the clouds). No more strange light rays in the Abyss!
 
